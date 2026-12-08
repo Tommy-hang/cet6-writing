@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CET-6 WritingStudio · 六级高分写作与翻译语料精背馆</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%233730a3'/><stop offset='100%' stop-color='%23c2410c'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='700' font-size='28'>W6</text></svg>" />
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --surface-2: #f4f1eb;
+      --surface-3: #ece7dd;
+      --border: #e5dfd5;
+      --text: #1c1917;
+      --text-2: #44403c;
+      --muted: #78716c;
+      --indigo: #3730a3;
+      --indigo-soft: #eef2ff;
+      --indigo-hover: #312e81;
+      --terra: #c2410c;
+      --terra-soft: #fff7ed;
+      --emerald: #047857;
+      --emerald-soft: #ecfdf5;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --rose: #be123c;
+      --rose-soft: #fff1f2;
+      --serif: Georgia, "Times New Roman", "Songti SC", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      --mono: Consolas, "SFMono-Regular", monospace;
+      --shadow: 0 12px 32px -14px rgba(28, 25, 23, 0.12);
+      --radius: 16px;
+    }
+    [data-theme="dark"] {
+      --bg: #0f1117;
+      --surface: #171a23;
+      --surface-2: #1f2430;
+      --surface-3: #282e3d;
+      --border: #2c3344;
+      --text: #f3f1ec;
+      --text-2: #d6d3cd;
+      --muted: #9ca3af;
+      --indigo: #818cf8;
+      --indigo-soft: rgba(129, 140, 248, 0.14);
+      --indigo-hover: #6366f1;
+      --terra: #fb923c;
+      --terra-soft: rgba(251, 146, 60, 0.14);
+      --emerald: #34d399;
+      --emerald-soft: rgba(52, 211, 153, 0.14);
+      --amber: #fbbf24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+      --rose: #fb7185;
+      --rose-soft: rgba(251, 113, 133, 0.14);
+      --shadow: 0 16px 38px -14px rgba(0, 0, 0, 0.6);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      transition: background 0.25s, color 0.25s;
+    }
+
+    /* Sticky Editorial Header */
+    header {
+      position: sticky; top: 0; z-index: 60;
+      background: color-mix(in srgb, var(--surface) 90%, transparent);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1240px; margin: 0 auto; padding: 11px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; letter-spacing: -0.3px; }
+    .brand-mark {
+      background: linear-gradient(135deg, #3730a3, #c2410c);
+      color: #fff; font-family: var(--serif); font-size: 13px; font-weight: 700;
+      padding: 4px 10px; border-radius: 9px; letter-spacing: 0.4px;
+    }
+    .nav-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+    .nav-tab {
+      border: 1px solid transparent; background: transparent; color: var(--muted);
+      padding: 7px 13px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
+      cursor: pointer; transition: all 0.16s; display: inline-flex; align-items: center; gap: 5px;
+    }
+    .nav-tab:hover { background: var(--surface-2); color: var(--text); }
+    .nav-tab.active {
+      background: var(--indigo-soft); color: var(--indigo);
+      border-color: color-mix(in srgb, var(--indigo) 26%, transparent);
+    }
+    .badge-mini {
+      font-size: 11px; padding: 1px 6px; border-radius: 999px;
+      background: var(--terra-soft); color: var(--terra); font-weight: 800;
+    }
+    .nav-actions { display: flex; gap: 7px; align-items: center; }
+    .icon-btn {
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      padding: 6px 10px; border-radius: 9px; font-size: 12.5px; font-weight: 600;
+      cursor: pointer; transition: all 0.15s; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .icon-btn:hover { border-color: var(--indigo); color: var(--indigo); }
+
+    main { max-width: 1240px; margin: 0 auto; padding: 22px 20px 72px; }
+    .view { display: none; animation: fadeIn 0.22s ease; }
+    .view.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Shared UI primitives */
+    .btn {
+      border: none; border-radius: 10px; padding: 9px 16px; font-size: 13.5px; font-weight: 700;
+      cursor: pointer; transition: all 0.15s; display: inline-flex; align-items: center; gap: 6px;
+      text-decoration: none;
+    }
+    .btn-primary { background: var(--indigo); color: #fff; }
+    .btn-primary:hover { background: var(--indigo-hover); transform: translateY(-1px); }
+    .btn-terra { background: var(--terra); color: #fff; }
+    .btn-terra:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .btn-outline:hover { border-color: var(--indigo); color: var(--indigo); }
+    .btn-sm { padding: 5px 11px; font-size: 12.5px; border-radius: 8px; }
+    .btn-xs { padding: 3px 8px; font-size: 12px; border-radius: 7px; }
+
+    .pill {
+      display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 700;
+    }
+    .pill-indigo { background: var(--indigo-soft); color: var(--indigo); }
+    .pill-terra { background: var(--terra-soft); color: var(--terra); }
+    .pill-emerald { background: var(--emerald-soft); color: var(--emerald); }
+    .pill-amber { background: var(--amber-soft); color: var(--amber); }
+    .pill-rose { background: var(--rose-soft); color: var(--rose); }
+
+    .bar-track { height: 7px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--indigo), var(--emerald)); transition: width 0.35s ease; }
+
+    /* Hero Banner + KPIs */
+    .hero-strip {
+      background: linear-gradient(135deg, color-mix(in srgb, var(--indigo) 10%, var(--surface)), color-mix(in srgb, var(--terra) 8%, var(--surface)));
+      border: 1px solid color-mix(in srgb, var(--indigo) 22%, var(--border));
+      border-radius: 20px; padding: 20px 24px; margin-bottom: 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+    }
+    .hero-title { font-size: 21px; font-weight: 850; letter-spacing: -0.4px; }
+    .hero-sub { font-size: 13.5px; color: var(--text-2); margin-top: 3px; }
+    .kpi-row { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+    .kpi { text-align: left; }
+    .kpi-num { font-size: 24px; font-weight: 850; line-height: 1.1; }
+    .kpi-lbl { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+
+    /* Topic Selector Grid */
+    .topic-strip {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+      gap: 10px; margin-bottom: 20px;
+    }
+    .topic-chip {
+      background: var(--surface); border: 1.5px solid var(--border); border-radius: 13px;
+      padding: 11px 13px; cursor: pointer; transition: all 0.16s; text-align: left;
+      display: flex; flex-direction: column; gap: 5px;
+    }
+    .topic-chip:hover { border-color: var(--indigo); transform: translateY(-1px); }
+    .topic-chip.active {
+      border-color: var(--indigo); background: var(--indigo-soft);
+      box-shadow: 0 6px 18px -10px color-mix(in srgb, var(--indigo) 45%, transparent);
+    }
+    .topic-chip-top { display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; font-weight: 800; color: var(--indigo); }
+    .topic-chip-name { font-size: 14px; font-weight: 800; color: var(--text); }
+
+    /* Sub-workspace Container */
+    .studio-panel {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      box-shadow: var(--shadow); padding: 22px 24px;
+    }
+    .studio-head {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+      padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
+    }
+    .studio-title { font-size: 20px; font-weight: 850; }
+    .sub-tabs {
+      display: flex; gap: 6px; flex-wrap: wrap; background: var(--surface-2);
+      padding: 5px; border-radius: 12px; margin-bottom: 16px;
+    }
+    .sub-tab {
+      border: none; background: transparent; color: var(--muted); padding: 7px 14px;
+      border-radius: 9px; font-size: 13.5px; font-weight: 700; cursor: pointer; transition: all 0.15s;
+    }
+    .sub-tab:hover { color: var(--text); }
+    .sub-tab.active { background: var(--surface); color: var(--indigo); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+
+    /* Control / Filter Bar */
+    .ctrl-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      background: var(--surface-2); border-radius: 12px; padding: 10px 14px; margin-bottom: 16px;
+    }
+    .ctrl-group { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .toggle-lbl {
+      font-size: 13px; font-weight: 600; color: var(--text-2);
+      display: inline-flex; align-items: center; gap: 5px; cursor: pointer; user-select: none;
+    }
+    .input-box, .select-box {
+      padding: 7px 12px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 13.5px; outline: none;
+    }
+    .input-box:focus, .select-box:focus { border-color: var(--indigo); }
+
+    /* Collocation Cards */
+    .colloc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+    .item-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 15px 16px; transition: all 0.16s; position: relative;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+    }
+    .item-card:hover { border-color: color-mix(in srgb, var(--indigo) 55%, var(--border)); }
+    .item-card.mastered { border-left: 4px solid var(--emerald); }
+    .en-phrase {
+      font-family: var(--serif); font-size: 17px; font-weight: 700; color: var(--indigo);
+      line-height: 1.35;
+    }
+    .zh-meaning { font-size: 14px; font-weight: 700; color: var(--text); }
+    .ex-line {
+      font-family: var(--serif); font-size: 14px; color: var(--text-2); font-style: italic;
+      background: var(--surface-2); padding: 8px 11px; border-radius: 9px; line-height: 1.55;
+    }
+    .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 4px; flex-wrap: wrap; }
+    .act-btn {
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2);
+      padding: 3px 9px; border-radius: 7px; font-size: 12px; font-weight: 700; cursor: pointer;
+      transition: all 0.14s;
+    }
+    .act-btn:hover { border-color: var(--indigo); color: var(--indigo); }
+    .act-btn.on-emerald { background: var(--emerald-soft); color: var(--emerald); border-color: color-mix(in srgb, var(--emerald) 35%, transparent); }
+    .act-btn.on-amber { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in srgb, var(--amber) 35%, transparent); }
+
+    /* Blur-to-Recall Mechanics */
+    .blur-mask {
+      filter: blur(6px); user-select: none; cursor: pointer;
+      transition: filter 0.2s ease; border-radius: 6px;
+    }
+    .revealed .blur-mask, .blur-mask.unblurred { filter: none; user-select: text; }
+
+    /* Golden Sentence Cards */
+    .sent-list { display: flex; flex-direction: column; gap: 14px; }
+    .sent-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 15px;
+      padding: 18px 20px; border-left: 4px solid var(--indigo); transition: all 0.15s;
+    }
+    .sent-card.star-sent { border-left-color: var(--terra); }
+    .sent-card.mastered { border-left-color: var(--emerald); }
+    .sent-en {
+      font-family: var(--serif); font-size: 18px; line-height: 1.65; color: var(--text);
+      margin: 10px 0 8px; cursor: pointer;
+    }
+    .sent-zh { font-size: 14.5px; color: var(--text-2); font-weight: 500; }
+    .sent-note {
+      margin-top: 8px; font-size: 13px; color: var(--terra); background: var(--terra-soft);
+      padding: 7px 11px; border-radius: 9px; font-weight: 600;
+    }
+    .cloze-gap {
+      display: inline-block; padding: 0 7px; margin: 0 2px; border-radius: 6px;
+      background: var(--indigo-soft); color: transparent; border-bottom: 2px solid var(--indigo);
+      cursor: pointer; transition: all 0.18s; user-select: none;
+    }
+    .cloze-gap.shown, .revealed .cloze-gap { color: var(--indigo); background: var(--emerald-soft); border-color: var(--emerald); }
+
+    /* 4D Arguments Quadrant */
+    .quad-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .quad-card {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 15px;
+      padding: 16px 18px; border-top: 4px solid var(--indigo);
+    }
+    .quad-card.q1 { border-top-color: var(--emerald); }
+    .quad-card.q2 { border-top-color: var(--indigo); }
+    .quad-card.q3 { border-top-color: var(--terra); }
+    .quad-card.q4 { border-top-color: var(--amber); }
+    .quad-head { font-size: 15px; font-weight: 850; margin-bottom: 10px; }
+    .quad-pt { font-size: 13.5px; color: var(--text-2); margin-bottom: 8px; line-height: 1.6; }
+
+    /* Editorial Model Essay Lab */
+    .essay-box {
+      background: color-mix(in srgb, var(--surface-2) 55%, var(--surface));
+      border: 1px solid var(--border); border-radius: 18px; padding: 26px 30px; margin-bottom: 18px;
+    }
+    .essay-prompt {
+      font-size: 13.5px; color: var(--text-2); background: var(--surface);
+      border: 1px dashed var(--border); border-radius: 11px; padding: 12px 15px; margin-bottom: 18px;
+    }
+    .essay-para {
+      font-family: var(--serif); font-size: 18.5px; line-height: 1.85; color: var(--text);
+      margin-bottom: 16px; text-indent: 1.6em;
+    }
+    .essay-sent {
+      cursor: pointer; border-radius: 5px; padding: 1px 2px; transition: background 0.15s;
+    }
+    .essay-sent:hover { background: var(--indigo-soft); }
+    .hl-kw {
+      background: color-mix(in srgb, var(--amber) 22%, transparent);
+      border-bottom: 2px solid var(--amber); padding: 0 3px; border-radius: 4px; font-weight: 700;
+    }
+    .dissect-list { display: flex; flex-direction: column; gap: 9px; }
+    .dissect-item {
+      background: var(--surface-2); border-radius: 11px; padding: 11px 14px;
+      font-size: 13.5px; color: var(--text-2); border-left: 3.5px solid var(--emerald);
+    }
+
+    /* Anti-Cliche Upgrade Cards */
+    .upgrade-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 14px; margin-bottom: 26px; }
+    .upgrade-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 15px;
+      padding: 16px 18px; cursor: pointer; transition: all 0.16s;
+    }
+    .upgrade-card:hover { border-color: var(--indigo); box-shadow: var(--shadow); }
+    .up-bad {
+      background: var(--rose-soft); color: var(--rose); padding: 9px 12px; border-radius: 9px;
+      font-family: var(--serif); font-size: 14.5px; text-decoration: line-through; margin: 8px 0;
+    }
+    .up-good {
+      background: var(--emerald-soft); color: var(--emerald); padding: 10px 12px; border-radius: 9px;
+      font-family: var(--serif); font-size: 15px; font-weight: 700; margin: 8px 0;
+    }
+
+    /* Immersive Flashcard Drill */
+    .drill-stage { max-width: 780px; margin: 0 auto; }
+    .drill-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 22px;
+      box-shadow: var(--shadow); padding: 32px 34px; min-height: 390px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .drill-front { font-size: 23px; font-weight: 800; line-height: 1.5; margin: 18px 0; }
+    .drill-front.serif { font-family: var(--serif); font-size: 24px; color: var(--indigo); }
+    .drill-reveal-zone {
+      border: 1.5px dashed var(--border); background: var(--surface-2); border-radius: 14px;
+      padding: 28px; text-align: center; cursor: pointer; margin: 16px 0;
+    }
+    .drill-reveal-zone:hover { border-color: var(--indigo); }
+    .drill-back {
+      border-top: 1px solid var(--border); padding-top: 18px; margin-top: 10px;
+    }
+    .rate-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+    .rate-btn {
+      border: 1.5px solid transparent; border-radius: 12px; padding: 11px 10px;
+      font-weight: 800; font-size: 14px; cursor: pointer; transition: all 0.15s;
+    }
+    .rate-hard { background: var(--rose-soft); color: var(--rose); border-color: color-mix(in srgb, var(--rose) 28%, transparent); }
+    .rate-hard:hover { background: var(--rose); color: #fff; }
+    .rate-mid { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in srgb, var(--amber) 28%, transparent); }
+    .rate-mid:hover { background: var(--amber); color: #fff; }
+    .rate-ok { background: var(--emerald-soft); color: var(--emerald); border-color: color-mix(in srgb, var(--emerald) 28%, transparent); }
+    .rate-ok:hover { background: var(--emerald); color: #fff; }
+
+    /* Translation Practice Workbench */
+    .trans-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 20px 22px; margin-bottom: 16px;
+    }
+    .trans-src {
+      background: var(--surface-2); border-left: 4px solid var(--terra); border-radius: 10px;
+      padding: 13px 16px; font-size: 15px; line-height: 1.75; margin: 10px 0;
+    }
+    .trans-area {
+      width: 100%; min-height: 92px; padding: 12px 14px; border-radius: 11px;
+      border: 1.5px solid var(--border); background: var(--bg); color: var(--text);
+      font-family: var(--serif); font-size: 15.5px; line-height: 1.65; resize: vertical; outline: none;
+    }
+    .trans-area:focus { border-color: var(--indigo); }
+    .trans-ref {
+      margin-top: 12px; background: var(--emerald-soft); border: 1px solid color-mix(in srgb, var(--emerald) 25%, transparent);
+      border-radius: 12px; padding: 14px 16px; display: none;
+    }
+    .trans-ref.open { display: block; }
+
+    /* Tables */
+    table.clean-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 8px; }
+    table.clean-tbl th, table.clean-tbl td {
+      border-bottom: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top;
+    }
+    table.clean-tbl th { background: var(--surface-2); font-weight: 800; color: var(--text-2); }
+
+    kbd {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 5px;
+      padding: 1px 6px; font-family: var(--mono); font-size: 11.5px;
+    }
+    .toast {
+      position: fixed; bottom: 24px; right: 24px; z-index: 100;
+      background: var(--text); color: var(--surface); padding: 10px 18px; border-radius: 11px;
+      font-size: 13.5px; font-weight: 700; opacity: 0; transform: translateY(10px);
+      pointer-events: none; transition: all 0.22s;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 680px) {
+      .studio-panel, .essay-box, .drill-card { padding: 18px 16px; }
+      .colloc-grid, .upgrade-grid { grid-template-columns: 1fr; }
+      .rate-grid { grid-template-columns: 1fr; }
+      .essay-para { font-size: 16.5px; text-indent: 1.2em; }
+    }
+    @media print {
+      header, .ctrl-bar, .no-print, .act-btn { display: none !important; }
+      body { background: #fff; color: #000; }
+      .studio-panel, .item-card, .sent-card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <div class="brand">
+        <span class="brand-mark">W6</span>
+        <span>CET-6 WritingStudio</span>
+      </div>
+      <nav class="nav-tabs">
+        <button class="nav-tab active" data-view="topics">十大主题精背</button>
+        <button class="nav-tab" data-view="drill">沉浸抽认卡</button>
+        <button class="nav-tab" data-view="phrasebank">反模板 &amp; 乐高积木</button>
+        <button class="nav-tab" data-view="translation">段落翻译总攻</button>
+        <button class="nav-tab" data-view="sprint48">48h 考前速查</button>
+        <button class="nav-tab" data-view="favorites">★ 本命库 <span class="badge-mini" id="fav-badge">0</span></button>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://tommy-hang.github.io/cet6-vocabulary/" target="_blank" rel="noopener" title="配套六级1600词库">1600词库</a>
+        <button class="icon-btn" id="btn-export" title="导出背诵进度与本命库">导出</button>
+        <button class="icon-btn" id="btn-import" title="恢复进度 JSON">导入</button>
+        <input type="file" id="import-file" accept=".json" style="display:none" />
+        <button class="icon-btn" id="btn-theme" title="切换日间纸感 / 夜间护眼主题">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO PROGRESS STRIP (visible on Topics view) -->
+    <section id="view-topics" class="view active">
+      <div class="hero-strip">
+        <div>
+          <div class="hero-title">六级高分写作 &amp; 翻译语料精背馆</div>
+          <div class="hero-sub">反模板学术表达 · 10 大主题 × 211 词伙 × 90 论证句 × 10 篇 14 分范文 × 204 翻译热词</div>
+        </div>
+        <div class="kpi-row">
+          <div class="kpi">
+            <div class="kpi-num" style="color:var(--emerald)"><span id="kpi-mastered">0</span><span style="font-size:13px;color:var(--muted);font-weight:600"> / <span id="kpi-total">0</span></span></div>
+            <div class="kpi-lbl">语料已背熟</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-num" style="color:var(--terra)" id="kpi-favs">0</div>
+            <div class="kpi-lbl">收入本命库</div>
+          </div>
+          <button class="btn btn-primary" id="btn-quick-drill">⚡ 开启沉浸背诵抽认卡</button>
+        </div>
+      </div>
+
+      <div class="topic-strip" id="topic-strip"></div>
+
+      <div class="studio-panel">
+        <div class="studio-head">
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+              <span class="pill pill-indigo" id="topic-badge">主题 01</span>
+              <span class="pill pill-amber" id="topic-heat">★★★★★</span>
+            </div>
+            <h2 class="studio-title" id="topic-title">加载中...</h2>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-terra btn-sm" id="btn-drill-this-topic">🎯 专刷本主题抽认卡</button>
+          </div>
+        </div>
+
+        <div class="sub-tabs" id="topic-subtabs">
+          <button class="sub-tab active" data-sub="collocs">1. 高分词伙</button>
+          <button class="sub-tab" data-sub="sentences">2. 9 句学术论证句</button>
+          <button class="sub-tab" data-sub="arguments">3. 四维论点 &amp; 论据</button>
+          <button class="sub-tab" data-sub="essay">4. 14 分范文精读</button>
+          <button class="sub-tab" data-sub="translation">5. 本主题翻译联动</button>
+        </div>
+
+        <div id="topic-stage"></div>
+      </div>
+    </section>
+
+    <!-- 2. IMMERSIVE ACTIVE-RECALL FLASHCARD DRILL -->
+    <section id="view-drill" class="view">
+      <div class="ctrl-bar" style="margin-bottom:18px;">
+        <div class="ctrl-group">
+          <select class="select-box" id="drill-deck">
+            <option value="all_collocs">全部 211 条高分词伙</option>
+            <option value="all_sents">全部 90 句学术论证句</option>
+            <option value="golden24">考前 48h · 24 句黄金功能积木</option>
+            <option value="upgrades15">15 组反模板「低分→14分」升级</option>
+            <option value="all_trans">全部 204 组六级翻译高频词</option>
+            <option value="favorites">★ 我的本命收藏夹</option>
+          </select>
+          <select class="select-box" id="drill-dir">
+            <option value="zh2en">看中背英（推荐考场输出）</option>
+            <option value="en2zh">看英想中（快速识别强化）</option>
+          </select>
+          <label class="toggle-lbl"><input type="checkbox" id="drill-only-unmastered" /> 仅刷未背熟</label>
+          <label class="toggle-lbl"><input type="checkbox" id="drill-shuffle" /> 随机乱序</label>
+        </div>
+        <button class="btn btn-primary btn-sm" id="btn-restart-drill">重新洗牌开刷</button>
+      </div>
+
+      <div class="drill-stage">
+        <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--muted);font-weight:700;margin-bottom:6px;">
+          <span id="drill-counter">第 1 / 1 张</span>
+          <span id="drill-session-info">本轮背熟 0 · 需回炉 0</span>
+        </div>
+        <div class="bar-track" style="margin-bottom:14px;"><div class="bar-fill" id="drill-bar" style="width:0%"></div></div>
+        <div class="drill-card" id="drill-card"></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px;flex-wrap:wrap;">
+          <button class="btn btn-outline btn-sm" id="drill-prev">← 上一张</button>
+          <div style="font-size:12px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;">
+            <span><kbd>Space</kbd> 揭晓答案</span>
+            <span><kbd>1</kbd> 需再背</span>
+            <span><kbd>2</kbd> 模糊</span>
+            <span><kbd>3</kbd> 已背熟</span>
+            <span><kbd>S</kbd> 朗读英文</span>
+            <span><kbd>F</kbd> 收藏</span>
+          </div>
+          <button class="btn btn-outline btn-sm" id="drill-next">下一张 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ANTI-CLICHE UPGRADES & ACADEMIC PHRASEBANK -->
+    <section id="view-phrasebank" class="view">
+      <div class="sub-tabs" id="pb-tabs">
+        <button class="sub-tab active" data-pb="upgrades">反模板红黑榜（15 组升级）</button>
+        <button class="sub-tab" data-pb="lego">7 大学术功能“乐高积木”</button>
+        <button class="sub-tab" data-pb="words">词品升级表 &amp; 6 大零失误句式</button>
+        <button class="sub-tab" data-pb="blueprints">四大题型蓝图 &amp; 30 分钟 SOP</button>
+      </div>
+      <div id="pb-stage"></div>
+    </section>
+
+    <!-- 4. PARAGRAPH TRANSLATION ARENA -->
+    <section id="view-translation" class="view">
+      <div class="sub-tabs" id="tr-tabs">
+        <button class="sub-tab active" data-tr="passages">3 篇真题级段落精译实战台</button>
+        <button class="sub-tab" data-tr="themes">五大中国主题核心热词表</button>
+        <button class="sub-tab" data-tr="techniques">汉译英 5 大救命技法 &amp; 10 句串联模板</button>
+      </div>
+      <div id="tr-stage"></div>
+    </section>
+
+    <!-- 5. 48-HOUR EMERGENCY ONE-PAGER -->
+    <section id="view-sprint48" class="view">
+      <div id="sprint-stage"></div>
+    </section>
+
+    <!-- 6. PERSONALIZED FAVORITES EXAM SHEET -->
+    <section id="view-favorites" class="view">
+      <div class="hero-strip no-print">
+        <div>
+          <div class="hero-title">★ 我的考场本命语料库</div>
+          <div class="hero-sub">你在十大主题、功能积木与翻译库中点击 ★ 收藏的精华内容都会自动汇总在这里，支持专刷抽认卡或一键打印成考前 2 页纸。</div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-primary" id="btn-drill-favs">⚡ 专刷我的本命库</button>
+          <button class="btn btn-outline" onclick="window.print()">🖨 打印考前本命纸</button>
+        </div>
+      </div>
+      <div id="fav-stage"></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="./data/writing_corpus_bundle.js"></script>
+  <script>
+  (function () {
+    const STORAGE_KEY = "cet6_writing_studio_v1";
+    const DATA = window.CET6_WRITING_STUDIO || { topics: [], guide: {}, phrasebank: {}, translationArena: {}, sprint48: {} };
+
+    function defaultState() {
+      return {
+        theme: "light",
+        mastered: {},     // id -> true
+        favs: {},         // id -> { id, type, label, en, zh, extra }
+        checklist: {},    // idx -> true
+        lastTopic: 0,
+      };
+    }
+
+    let state = (() => {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? Object.assign(defaultState(), JSON.parse(raw)) : defaultState();
+      } catch { return defaultState(); }
+    })();
+
+    const save = () => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {} };
+
+    let curTopicIdx = Math.min(state.lastTopic || 0, Math.max(0, DATA.topics.length - 1));
+    let curTopicSub = "collocs";
+    let curPbTab = "upgrades";
+    let curTrTab = "passages";
+
+    // Topic sub-controls
+    let maskEn = false;
+    let maskZh = false;
+    let onlyUnmastered = false;
+    let sentMode = "read"; // read | zh2en | cloze
+    let essayHighlight = true;
+    let essayCloze = false;
+    let upMaskGood = true;
+
+    // Drill state
+    let drillQueue = [];
+    let drillPos = 0;
+    let drillFlipped = false;
+    let drillSession = { ok: 0, retry: 0 };
+
+    function esc(s) {
+      return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
+    }
+
+    function mdInline(s) {
+      let h = esc(s);
+      h = h.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
+      h = h.replace(/`([^`]+)`/g, "<code style='background:var(--surface-2);padding:1px 5px;border-radius:5px;font-family:var(--mono);font-size:90%;color:var(--indigo)'>$1</code>");
+      h = h.replace(/\*([^*]+)\*/g, "<i style='font-family:var(--serif)'>$1</i>");
+      return h;
+    }
+
+    function toast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.remove("show"), 1900);
+    }
+
+    function speak(text, rate = 0.94) {
+      if (!("speechSynthesis" in window)) { toast("当前浏览器不支持语音朗读"); return; }
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = "en-GB";
+        u.rate = rate;
+        window.speechSynthesis.speak(u);
+      } catch {}
+    }
+
+    function copyText(txt) {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(() => toast("已复制到剪贴板")).catch(() => toast("复制失败"));
+      }
+    }
+
+    function toggleMastered(id) {
+      if (state.mastered[id]) delete state.mastered[id];
+      else state.mastered[id] = true;
+      save();
+      updateKpis();
+    }
+
+    function toggleFav(itemObj) {
+      if (state.favs[itemObj.id]) {
+        delete state.favs[itemObj.id];
+        toast("已从本命库移除");
+      } else {
+        state.favs[itemObj.id] = itemObj;
+        toast("★ 已收入考场本命库");
+      }
+      save();
+      updateKpis();
+    }
+
+    // Build master item count
+    function getTotalTrackableCount() {
+      let n = 0;
+      for (const t of DATA.topics) {
+        n += t.collocations.length + t.sentences.length + t.translations.length;
+      }
+      n += (DATA.guide.upgrades || []).length;
+      n += (DATA.sprint48.golden24 || []).reduce((a, g) => a + g.sentences.length, 0);
+      return n;
+    }
+
+    function updateKpis() {
+      const mCount = Object.keys(state.mastered).length;
+      const fCount = Object.keys(state.favs).length;
+      document.getElementById("kpi-mastered").textContent = mCount;
+      document.getElementById("kpi-total").textContent = getTotalTrackableCount();
+      document.getElementById("kpi-favs").textContent = fCount;
+      document.getElementById("fav-badge").textContent = fCount;
+    }
+
+    // Theme
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      document.getElementById("btn-theme").textContent = state.theme === "dark" ? "☀️" : "🌙";
+    }
+    document.getElementById("btn-theme").onclick = () => {
+      state.theme = state.theme === "dark" ? "light" : "dark";
+      save(); applyTheme();
+    };
+    applyTheme();
+
+    // Export / Import
+    document.getElementById("btn-export").onclick = () => {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "CET6_WritingStudio_进度与本命库.json";
+      a.click();
+      toast("已导出背诵进度与本命库");
+    };
+    document.getElementById("btn-import").onclick = () => document.getElementById("import-file").click();
+    document.getElementById("import-file").onchange = (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      const r = new FileReader();
+      r.onload = () => {
+        try {
+          const obj = JSON.parse(r.result);
+          state = Object.assign(defaultState(), obj);
+          save(); applyTheme(); updateKpis(); renderTopicStrip(); renderTopicStage();
+          toast("进度恢复成功！");
+        } catch { toast("导入失败：JSON 格式无效"); }
+      };
+      r.readAsText(f);
+    };
+
+    // Navigation
+    function switchView(name) {
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      document.getElementById(`view-${name}`).classList.add("active");
+      document.querySelectorAll(".nav-tab").forEach(b => b.classList.toggle("active", b.dataset.view === name));
+      if (name === "topics") { renderTopicStrip(); renderTopicStage(); }
+      if (name === "drill" && drillQueue.length === 0) initDrill();
+      if (name === "phrasebank") renderPhrasebank();
+      if (name === "translation") renderTranslation();
+      if (name === "sprint48") renderSprint48();
+      if (name === "favorites") renderFavorites();
+    }
+    document.querySelectorAll(".nav-tab").forEach(b => b.onclick = () => switchView(b.dataset.view));
+
+    // ================= 1. 10-TOPIC STUDIO =================
+    function renderTopicStrip() {
+      const box = document.getElementById("topic-strip");
+      box.innerHTML = "";
+      DATA.topics.forEach((t, idx) => {
+        const ids = [...t.collocations.map(x => x.id), ...t.sentences.map(x => x.id), ...t.translations.map(x => x.id)];
+        const done = ids.filter(id => state.mastered[id]).length;
+        const pct = ids.length ? Math.round(done / ids.length * 100) : 0;
+        const el = document.createElement("button");
+        el.className = `topic-chip ${idx === curTopicIdx ? "active" : ""}`;
+        el.innerHTML = `
+          <div class="topic-chip-top">
+            <span>TOPIC ${String(t.index).padStart(2, "0")}</span>
+            <span>${pct}%</span>
+          </div>
+          <div class="topic-chip-name">${esc(t.shortTitle)}</div>
+          <div class="bar-track" style="height:5px;"><div class="bar-fill" style="width:${pct}%"></div></div>
+        `;
+        el.onclick = () => {
+          curTopicIdx = idx;
+          state.lastTopic = idx;
+          save();
+          renderTopicStrip();
+          renderTopicStage();
+        };
+        box.appendChild(el);
+      });
+    }
+
+    document.querySelectorAll("#topic-subtabs .sub-tab").forEach(b => {
+      b.onclick = () => {
+        curTopicSub = b.dataset.sub;
+        document.querySelectorAll("#topic-subtabs .sub-tab").forEach(x => x.classList.toggle("active", x === b));
+        renderTopicStage();
+      };
+    });
+
+    function clozeSentenceHtml(en) {
+      // Blank meaningful academic words (>= 6 chars, skipping first word)
+      const tokens = en.split(/(\s+)/);
+      let blanked = 0;
+      return tokens.map((tok, i) => {
+        const m = tok.match(/^([A-Za-z-]+)([.,;:!?'"—]*)$/);
+        if (m && i > 2 && m[1].length >= 6 && blanked < 5 && (i % 4 === 0 || m[1].length >= 9)) {
+          blanked++;
+          return `<span class="cloze-gap" title="点击揭晓该词" onclick="this.classList.toggle('shown')">${esc(m[1])}</span>${esc(m[2])}`;
+        }
+        return esc(tok);
+      }).join("");
+    }
+
+    function renderTopicStage() {
+      const t = DATA.topics[curTopicIdx];
+      if (!t) return;
+      document.getElementById("topic-badge").textContent = `主题 ${String(t.index).padStart(2, "0")}`;
+      document.getElementById("topic-heat").textContent = t.heat.replace(/（.*）/, "").trim() || "★★★★★";
+      document.getElementById("topic-title").textContent = t.title;
+
+      const stage = document.getElementById("topic-stage");
+      stage.innerHTML = "";
+
+      if (curTopicSub === "collocs") {
+        stage.innerHTML = `
+          <div class="ctrl-bar">
+            <div class="ctrl-group">
+              <label class="toggle-lbl"><input type="checkbox" id="c-mask-en" ${maskEn ? "checked" : ""} /> 遮挡英文（看中背英）</label>
+              <label class="toggle-lbl"><input type="checkbox" id="c-mask-zh" ${maskZh ? "checked" : ""} /> 遮挡中文（看英想中）</label>
+              <label class="toggle-lbl"><input type="checkbox" id="c-unmastered" ${onlyUnmastered ? "checked" : ""} /> 仅看未背熟</label>
+            </div>
+            <span style="font-size:12.5px;color:var(--muted);">提示：开启遮挡后，点击卡片即可揭晓自查</span>
+          </div>
+          <div class="colloc-grid" id="c-grid"></div>
+        `;
+        document.getElementById("c-mask-en").onchange = (e) => { maskEn = e.target.checked; if (maskEn) maskZh = false; renderTopicStage(); };
+        document.getElementById("c-mask-zh").onchange = (e) => { maskZh = e.target.checked; if (maskZh) maskEn = false; renderTopicStage(); };
+        document.getElementById("c-unmastered").onchange = (e) => { onlyUnmastered = e.target.checked; renderTopicStage(); };
+
+        const grid = document.getElementById("c-grid");
+        const list = onlyUnmastered ? t.collocations.filter(x => !state.mastered[x.id]) : t.collocations;
+        if (!list.length) {
+          grid.innerHTML = `<div style="padding:28px;color:var(--emerald);font-weight:700;">🎉 本主题高分词伙已全部标记背熟！</div>`;
+          return;
+        }
+        list.forEach(c => {
+          const isM = !!state.mastered[c.id];
+          const isF = !!state.favs[c.id];
+          const card = document.createElement("div");
+          card.className = `item-card ${isM ? "mastered" : ""}`;
+          card.innerHTML = `
+            <div>
+              <div class="en-phrase ${maskEn ? "blur-mask" : ""}">${esc(c.en)}</div>
+              <div class="zh-meaning ${maskZh ? "blur-mask" : ""}" style="margin-top:4px;">${esc(c.zh)}</div>
+            </div>
+            <div class="ex-line ${maskEn ? "blur-mask" : ""}">${esc(c.ex)}</div>
+            <div class="card-foot">
+              <div style="display:flex;gap:5px;">
+                <button class="act-btn" data-say="${esc(c.en)}" title="朗读词伙">🔊 词伙</button>
+                <button class="act-btn" data-say="${esc(c.ex)}" title="朗读例句">🔊 例句</button>
+                <button class="act-btn" data-copy="${esc(c.en)}">复制</button>
+              </div>
+              <div style="display:flex;gap:5px;">
+                <button class="act-btn ${isF ? "on-amber" : ""}" data-fav="1">${isF ? "★ 已藏" : "☆ 收藏"}</button>
+                <button class="act-btn ${isM ? "on-emerald" : ""}" data-done="1">${isM ? "✓ 已熟" : "标熟"}</button>
+              </div>
+            </div>
+          `;
+          card.onclick = (e) => {
+            if (e.target.closest("button")) return;
+            card.classList.toggle("revealed");
+          };
+          card.querySelectorAll("[data-say]").forEach(b => b.onclick = (e) => { e.stopPropagation(); speak(b.dataset.say); });
+          card.querySelector("[data-copy]").onclick = (e) => { e.stopPropagation(); copyText(c.en); };
+          card.querySelector("[data-fav]").onclick = (e) => {
+            e.stopPropagation();
+            toggleFav({ id: c.id, type: "高分词伙", label: t.shortTitle, en: c.en, zh: c.zh, extra: c.ex });
+            renderTopicStage();
+          };
+          card.querySelector("[data-done]").onclick = (e) => {
+            e.stopPropagation();
+            toggleMastered(c.id);
+            renderTopicStrip();
+            renderTopicStage();
+          };
+          grid.appendChild(card);
+        });
+      } else if (curTopicSub === "sentences") {
+        stage.innerHTML = `
+          <div class="ctrl-bar">
+            <div class="ctrl-group">
+              <button class="btn btn-sm ${sentMode === "read" ? "btn-primary" : "btn-outline"}" data-sm="read">完整精读模式</button>
+              <button class="btn btn-sm ${sentMode === "zh2en" ? "btn-primary" : "btn-outline"}" data-sm="zh2en">看中背英（遮挡英文）</button>
+              <button class="btn btn-sm ${sentMode === "cloze" ? "btn-primary" : "btn-outline"}" data-sm="cloze">关键词挖空默背</button>
+            </div>
+            <span style="font-size:12.5px;color:var(--muted);">点击模糊句或蓝色空格即可局部/整句揭晓</span>
+          </div>
+          <div class="sent-list" id="s-list"></div>
+        `;
+        stage.querySelectorAll("[data-sm]").forEach(b => b.onclick = () => { sentMode = b.dataset.sm; renderTopicStage(); });
+        const listEl = document.getElementById("s-list");
+        t.sentences.forEach((s, i) => {
+          const isM = !!state.mastered[s.id];
+          const isF = !!state.favs[s.id];
+          const isStar = s.tag.includes("★") || s.tag.includes("让步");
+          const card = document.createElement("div");
+          card.className = `sent-card ${isStar ? "star-sent" : ""} ${isM ? "mastered" : ""}`;
+          const enContent = sentMode === "cloze" ? clozeSentenceHtml(s.en) : esc(s.en);
+          card.innerHTML = `
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="pill ${isStar ? "pill-terra" : "pill-indigo"}">${i + 1}. ${esc(s.tag)}</span>
+              <div style="display:flex;gap:5px;">
+                <button class="act-btn" data-say="1">🔊 朗读</button>
+                <button class="act-btn" data-slow="1">🐢 慢速</button>
+                <button class="act-btn" data-copy="1">复制</button>
+                <button class="act-btn ${isF ? "on-amber" : ""}" data-fav="1">${isF ? "★ 本命句" : "☆ 收本命"}</button>
+                <button class="act-btn ${isM ? "on-emerald" : ""}" data-done="1">${isM ? "✓ 已背熟" : "标熟"}</button>
+              </div>
+            </div>
+            <div class="sent-en ${sentMode === "zh2en" ? "blur-mask" : ""}">${enContent}</div>
+            <div class="sent-zh">${esc(s.zh)}</div>
+            ${s.note ? `<div class="sent-note">★ 亮点拆解：${mdInline(s.note)}</div>` : ""}
+          `;
+          card.querySelector(".sent-en").onclick = (e) => {
+            if (e.target.classList.contains("cloze-gap")) return;
+            card.classList.toggle("revealed");
+          };
+          card.querySelector("[data-say]").onclick = () => speak(s.en, 0.94);
+          card.querySelector("[data-slow]").onclick = () => speak(s.en, 0.76);
+          card.querySelector("[data-copy]").onclick = () => copyText(s.en);
+          card.querySelector("[data-fav]").onclick = () => {
+            toggleFav({ id: s.id, type: "高分论证句", label: `${t.shortTitle} · ${s.tag}`, en: s.en, zh: s.zh, extra: s.note });
+            renderTopicStage();
+          };
+          card.querySelector("[data-done]").onclick = () => {
+            toggleMastered(s.id); renderTopicStrip(); renderTopicStage();
+          };
+          listEl.appendChild(card);
+        });
+      } else if (curTopicSub === "arguments") {
+        const quadHtml = t.arguments.map((a, idx) => `
+          <div class="quad-card q${(idx % 4) + 1}">
+            <div class="quad-head">${esc(a.dimension)}</div>
+            ${a.points.map(p => `<div class="quad-pt">${mdInline(p.replace(/^\d+\.\s*/, "• "))}</div>`).join("")}
+          </div>
+        `).join("");
+
+        const evHtml = t.evidence.map((ev, i) => `
+          <div class="item-card" style="margin-bottom:10px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <div style="font-weight:800;font-size:14.5px;color:var(--indigo);">论据 ${i + 1} · ${esc(ev.title)}</div>
+              <button class="act-btn" data-say="${esc(ev.text)}">🔊 朗读</button>
+            </div>
+            <div style="font-family:var(--serif);font-size:15.5px;color:var(--text-2);line-height:1.7;">${esc(ev.text)}</div>
+          </div>
+        `).join("");
+
+        const trendHtml = t.trends.map(tr => `<div style="font-size:13.5px;color:var(--text-2);margin-bottom:5px;">${mdInline(tr)}</div>`).join("");
+
+        stage.innerHTML = `
+          <h3 style="font-size:15.5px;font-weight:800;margin-bottom:12px;">考场 30 秒出提纲：多维分论点卡片</h3>
+          <div class="quad-grid">${quadHtml}</div>
+          <h3 style="font-size:15.5px;font-weight:800;margin:18px 0 10px;">现代精炼论据素材库（直接嵌入主体段）</h3>
+          <div>${evHtml}</div>
+          <div style="margin-top:18px;background:var(--surface-2);padding:15px 18px;border-radius:14px;">
+            <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--terra);">近 5 年真题映射与高潜命题切入点</div>
+            ${trendHtml}
+          </div>
+        `;
+        stage.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say));
+      } else if (curTopicSub === "essay") {
+        const es = t.essay;
+        const fullText = es.paragraphs.map(p => p.replace(/\*\*/g, "")).join(" ");
+        const kwRegex = /\b(Foremost among|Equally concerning|Equally noteworthy|Admittedly|Ultimately|Only when|Only by|Not only|Rather than|Meanwhile|Conversely|Nevertheless|However|Furthermore|Consequently|In stark contrast|calls for concerted efforts|plays a pivotal role|indispensable|counterproductive|eroding|fostering|cultivating|sustainable|resilience|accountability|alleviate|mitigate)\b/gi;
+
+        const renderPara = (p) => {
+          const clean = p.replace(/\*\*/g, "");
+          if (essayCloze) return clozeSentenceHtml(clean);
+          // Split into clickable TTS sentences
+          const sents = clean.match(/[^.!?]+[.!?]+(\s|$)/g) || [clean];
+          return sents.map(sent => {
+            let htmlS = esc(sent);
+            if (essayHighlight) {
+              htmlS = htmlS.replace(kwRegex, m => `<span class="hl-kw">${m}</span>`);
+            }
+            return `<span class="essay-sent" data-say="${esc(sent.trim())}" title="点击朗读此句">${htmlS}</span>`;
+          }).join("");
+        };
+
+        stage.innerHTML = `
+          <div class="ctrl-bar">
+            <div class="ctrl-group">
+              <button class="btn btn-primary btn-sm" id="es-read-all">🔊 通篇朗读范文</button>
+              <button class="btn btn-outline btn-sm" id="es-stop">⏹ 停止朗读</button>
+              <button class="btn btn-outline btn-sm" id="es-copy">📋 复制范文</button>
+            </div>
+            <div class="ctrl-group">
+              <label class="toggle-lbl"><input type="checkbox" id="es-hl" ${essayHighlight ? "checked" : ""} /> 高亮高级衔接与学术词</label>
+              <label class="toggle-lbl"><input type="checkbox" id="es-cloze" ${essayCloze ? "checked" : ""} /> 挖空背诵模式</label>
+              <span class="pill pill-emerald">${esc(es.wordCount || "~195 words")}</span>
+            </div>
+          </div>
+          <div class="essay-box">
+            <div class="essay-prompt">${mdInline(es.prompt)}</div>
+            ${es.paragraphs.map(p => `<p class="essay-para">${renderPara(p)}</p>`).join("")}
+            <div style="font-size:12px;color:var(--muted);text-align:right;">提示：点击范文中任意一句即可单句朗读跟读；勾选「挖空背诵模式」测试整篇回想。</div>
+          </div>
+          <h3 style="font-size:15.5px;font-weight:800;margin-bottom:10px;">逐段 14 分亮点拆解</h3>
+          <div class="dissect-list">
+            ${es.dissection.map(d => `<div class="dissect-item">${mdInline(d)}</div>`).join("")}
+          </div>
+        `;
+        document.getElementById("es-read-all").onclick = () => speak(fullText, 0.92);
+        document.getElementById("es-stop").onclick = () => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); };
+        document.getElementById("es-copy").onclick = () => copyText(fullText);
+        document.getElementById("es-hl").onchange = (e) => { essayHighlight = e.target.checked; renderTopicStage(); };
+        document.getElementById("es-cloze").onchange = (e) => { essayCloze = e.target.checked; renderTopicStage(); };
+        stage.querySelectorAll(".essay-sent").forEach(sp => sp.onclick = () => speak(sp.dataset.say, 0.92));
+      } else if (curTopicSub === "translation") {
+        stage.innerHTML = `
+          <div class="ctrl-bar">
+            <div class="ctrl-group">
+              <span style="font-weight:800;font-size:14px;">${esc(t.translationTitle)}</span>
+              <label class="toggle-lbl"><input type="checkbox" id="tr-mask" ${maskEn ? "checked" : ""} /> 遮挡英文自测</label>
+            </div>
+            <span style="font-size:12.5px;color:var(--muted);">点击词卡揭晓权威英译</span>
+          </div>
+          <div class="colloc-grid" id="tr-terms" style="margin-bottom:22px;"></div>
+          <h3 style="font-size:15.5px;font-weight:800;margin-bottom:12px;">高难度汉译英自测台（先试译，再展开拆解与参考译文）</h3>
+          <div id="tr-drills"></div>
+        `;
+        document.getElementById("tr-mask").onchange = (e) => { maskEn = e.target.checked; renderTopicStage(); };
+        const tGrid = document.getElementById("tr-terms");
+        t.translations.forEach(tr => {
+          const isM = !!state.mastered[tr.id];
+          const isF = !!state.favs[tr.id];
+          const card = document.createElement("div");
+          card.className = `item-card ${isM ? "mastered" : ""}`;
+          card.innerHTML = `
+            <div class="zh-meaning">${esc(tr.zh)}</div>
+            <div class="en-phrase ${maskEn ? "blur-mask" : ""}" style="font-size:16px;">${esc(tr.en)}</div>
+            <div class="card-foot">
+              <button class="act-btn" data-say="${esc(tr.en)}">🔊 朗读</button>
+              <div style="display:flex;gap:5px;">
+                <button class="act-btn ${isF ? "on-amber" : ""}" data-fav="1">${isF ? "★" : "☆"}</button>
+                <button class="act-btn ${isM ? "on-emerald" : ""}" data-done="1">${isM ? "✓ 熟" : "标熟"}</button>
+              </div>
+            </div>
+          `;
+          card.onclick = (e) => { if (!e.target.closest("button")) card.classList.toggle("revealed"); };
+          card.querySelector("[data-say]").onclick = (e) => { e.stopPropagation(); speak(tr.en); };
+          card.querySelector("[data-fav]").onclick = (e) => {
+            e.stopPropagation();
+            toggleFav({ id: tr.id, type: "翻译高频词", label: t.shortTitle, en: tr.en, zh: tr.zh, extra: "" });
+            renderTopicStage();
+          };
+          card.querySelector("[data-done]").onclick = (e) => {
+            e.stopPropagation();
+            toggleMastered(tr.id); renderTopicStrip(); renderTopicStage();
+          };
+          tGrid.appendChild(card);
+        });
+
+        const dBox = document.getElementById("tr-drills");
+        t.translationDrills.forEach((d, idx) => {
+          const box = document.createElement("div");
+          box.className = "trans-card";
+          box.innerHTML = `
+            <div style="font-weight:800;font-size:14px;color:var(--indigo);">长难句演练 ${idx + 1}</div>
+            <div class="trans-src">${esc(d.zh)}</div>
+            <textarea class="trans-area" placeholder="在这里手打你的英文试译（练句干+降级结构）..."></textarea>
+            <div style="display:flex;gap:8px;margin-top:10px;">
+              <button class="btn btn-primary btn-sm" data-toggle-ref="1">展开拆解与参考译文</button>
+              <button class="btn btn-outline btn-sm" data-say="${esc(d.en)}">🔊 朗读参考译文</button>
+            </div>
+            <div class="trans-ref">
+              <div style="font-size:13px;color:var(--terra);font-weight:700;margin-bottom:6px;">拆解思路：${mdInline(d.analysis)}</div>
+              <div style="font-family:var(--serif);font-size:16px;color:var(--text);line-height:1.7;">${esc(d.en)}</div>
+            </div>
+          `;
+          box.querySelector("[data-toggle-ref]").onclick = () => box.querySelector(".trans-ref").classList.toggle("open");
+          box.querySelector("[data-say]").onclick = () => speak(d.en, 0.92);
+          dBox.appendChild(box);
+        });
+      }
+    }
+
+    document.getElementById("btn-quick-drill").onclick = () => {
+      document.getElementById("drill-deck").value = "all_collocs";
+      initDrill();
+      switchView("drill");
+    };
+    document.getElementById("btn-drill-this-topic").onclick = () => {
+      const t = DATA.topics[curTopicIdx];
+      const items = [
+        ...t.collocations.map(c => ({ id: c.id, type: "高分词伙", label: t.shortTitle, en: c.en, zh: c.zh, extra: c.ex })),
+        ...t.sentences.map(s => ({ id: s.id, type: "高分论证句", label: `${t.shortTitle} · ${s.tag}`, en: s.en, zh: s.zh, extra: s.note })),
+        ...t.translations.map(tr => ({ id: tr.id, type: "翻译高频词", label: t.shortTitle, en: tr.en, zh: tr.zh, extra: "" })),
+      ];
+      startCustomDrill(items);
+      switchView("drill");
+    };
+
+    // ================= 2. IMMERSIVE ACTIVE-RECALL DRILL =================
+    function buildDeckItems(deckKey) {
+      let list = [];
+      if (deckKey === "all_collocs") {
+        DATA.topics.forEach(t => t.collocations.forEach(c => list.push({ id: c.id, type: "高分词伙", label: t.shortTitle, en: c.en, zh: c.zh, extra: c.ex })));
+      } else if (deckKey === "all_sents") {
+        DATA.topics.forEach(t => t.sentences.forEach(s => list.push({ id: s.id, type: "高分论证句", label: `${t.shortTitle} · ${s.tag}`, en: s.en, zh: s.zh, extra: s.note })));
+      } else if (deckKey === "golden24") {
+        (DATA.sprint48.golden24 || []).forEach(g => g.sentences.forEach(s => list.push({ id: `g24_${s.num}`, type: "48h 黄金积木", label: g.group, en: s.en, zh: s.label || g.group, extra: "考前 48 小时必背零失误骨架" })));
+      } else if (deckKey === "upgrades15") {
+        (DATA.guide.upgrades || []).forEach(u => list.push({ id: u.id, type: "反模板升级", label: u.category, en: u.good, zh: `❌ 低分套话：${u.bad}`, extra: `升级原理：${u.principle}` }));
+      } else if (deckKey === "all_trans") {
+        DATA.topics.forEach(t => t.translations.forEach(tr => list.push({ id: tr.id, type: "主题翻译词", label: t.shortTitle, en: tr.en, zh: tr.zh, extra: "" })));
+        (DATA.translationArena.themes || []).forEach((th, ti) => th.terms.forEach((tr, j) => list.push({ id: `ta_${ti}_${j}`, type: "核心翻译热词", label: th.title, en: tr.en, zh: tr.zh, extra: "" })));
+      } else if (deckKey === "favorites") {
+        list = Object.values(state.favs);
+      }
+      return list;
+    }
+
+    function startCustomDrill(items) {
+      const onlyUn = document.getElementById("drill-only-unmastered").checked;
+      const shuf = document.getElementById("drill-shuffle").checked;
+      let q = onlyUn ? items.filter(x => !state.mastered[x.id]) : items.slice();
+      if (shuf) q.sort(() => Math.random() - 0.5);
+      drillQueue = q;
+      drillPos = 0;
+      drillFlipped = false;
+      drillSession = { ok: 0, retry: 0 };
+      renderDrillCard();
+    }
+
+    function initDrill() {
+      const key = document.getElementById("drill-deck").value;
+      startCustomDrill(buildDeckItems(key));
+    }
+
+    document.getElementById("drill-deck").onchange = initDrill;
+    document.getElementById("drill-dir").onchange = renderDrillCard;
+    document.getElementById("drill-only-unmastered").onchange = initDrill;
+    document.getElementById("drill-shuffle").onchange = initDrill;
+    document.getElementById("btn-restart-drill").onclick = initDrill;
+
+    function renderDrillCard() {
+      const card = document.getElementById("drill-card");
+      const total = drillQueue.length;
+      document.getElementById("drill-counter").textContent = total ? `第 ${Math.min(drillPos + 1, total)} / ${total} 张` : "队列为空";
+      document.getElementById("drill-session-info").textContent = `本轮背熟 ${drillSession.ok} · 需回炉 ${drillSession.retry}`;
+      document.getElementById("drill-bar").style.width = total ? `${Math.min(100, Math.round((drillPos + 1) / total * 100))}%` : "0%";
+
+      if (!total) {
+        card.innerHTML = `<div style="margin:auto;text-align:center;padding:30px;"><h3>当前筛选队列暂无待背卡片</h3><p style="color:var(--muted);margin-top:8px;">请切换卡组、取消“仅刷未背熟”，或先到主题馆点击 ☆ 收藏本命表达。</p></div>`;
+        return;
+      }
+      if (drillPos >= total) {
+        card.innerHTML = `
+          <div style="margin:auto;text-align:center;padding:30px;">
+            <div style="font-size:46px;">🏆</div>
+            <h2 style="margin:10px 0 6px;">本轮精背通关！</h2>
+            <p style="color:var(--muted);margin-bottom:20px;">本轮背熟 <b>${drillSession.ok}</b> 条 · 标记回炉 <b>${drillSession.retry}</b> 条。</p>
+            <button class="btn btn-primary" onclick="document.getElementById('btn-restart-drill').click()">再来一轮巩固</button>
+          </div>
+        `;
+        return;
+      }
+
+      const it = drillQueue[drillPos];
+      const dir = document.getElementById("drill-dir").value;
+      const isF = !!state.favs[it.id];
+      const isM = !!state.mastered[it.id];
+      drillFlipped = false;
+
+      const frontIsZh = dir === "zh2en";
+      card.innerHTML = `
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <span class="pill pill-indigo">${esc(it.type)}</span>
+              <span class="pill pill-amber">${esc(it.label)}</span>
+              ${isM ? `<span class="pill pill-emerald">已背熟</span>` : ""}
+            </div>
+            <button class="act-btn ${isF ? "on-amber" : ""}" id="dr-fav">${isF ? "★ 已收入本命库" : "☆ 收藏 (F)"}</button>
+          </div>
+          <div class="drill-front ${frontIsZh ? "" : "serif"}">${esc(frontIsZh ? it.zh : it.en)}</div>
+          <div class="drill-reveal-zone" id="dr-flip">
+            <div style="font-weight:800;font-size:15px;">先在脑中（或口头）完整说出对应${frontIsZh ? "英文高分表达" : "中文释义与用法"}</div>
+            <div style="font-size:13px;color:var(--muted);margin-top:4px;">点击此处或按 <kbd>Space</kbd> 揭晓答案与朗读</div>
+          </div>
+          <div class="drill-back" id="dr-back" style="display:none;">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+              <div style="font-family:var(--serif);font-size:21px;font-weight:700;color:var(--indigo);line-height:1.55;">${esc(it.en)}</div>
+              <button class="btn btn-outline btn-sm" id="dr-say">🔊 朗读</button>
+            </div>
+            <div style="font-size:15px;color:var(--text-2);margin-top:8px;font-weight:600;">${esc(it.zh)}</div>
+            ${it.extra ? `<div class="sent-note" style="margin-top:10px;">${mdInline(it.extra)}</div>` : ""}
+          </div>
+        </div>
+        <div class="rate-grid" id="dr-rates" style="display:none;">
+          <button class="rate-btn rate-hard" data-r="hard">1 · 没背出（本轮回炉）</button>
+          <button class="rate-btn rate-mid" data-r="mid">2 · 有点卡壳（暂不标熟）</button>
+          <button class="rate-btn rate-ok" data-r="ok">3 · 秒出已背熟 ✓</button>
+        </div>
+      `;
+      document.getElementById("dr-flip").onclick = revealDrill;
+      document.getElementById("dr-say").onclick = () => speak(it.en);
+      document.getElementById("dr-fav").onclick = () => { toggleFav(it); renderDrillCard(); };
+      card.querySelectorAll("[data-r]").forEach(b => b.onclick = () => rateDrill(b.dataset.r));
+    }
+
+    function revealDrill() {
+      if (drillFlipped) return;
+      drillFlipped = true;
+      const it = drillQueue[drillPos];
+      const f = document.getElementById("dr-flip");
+      const b = document.getElementById("dr-back");
+      const r = document.getElementById("dr-rates");
+      if (f) f.style.display = "none";
+      if (b) b.style.display = "block";
+      if (r) r.style.display = "grid";
+      if (it) speak(it.en);
+    }
+
+    function rateDrill(r) {
+      const it = drillQueue[drillPos];
+      if (!it) return;
+      if (r === "ok") {
+        state.mastered[it.id] = true;
+        drillSession.ok++;
+      } else {
+        delete state.mastered[it.id];
+        drillSession.retry++;
+        if (r === "hard") drillQueue.push(it);
+      }
+      save(); updateKpis();
+      drillPos++;
+      renderDrillCard();
+    }
+
+    document.getElementById("drill-prev").onclick = () => { if (drillPos > 0) { drillPos--; renderDrillCard(); } };
+    document.getElementById("drill-next").onclick = () => { if (drillPos < drillQueue.length) { drillPos++; renderDrillCard(); } };
+
+    document.addEventListener("keydown", (e) => {
+      if (!document.getElementById("view-drill").classList.contains("active")) return;
+      if (document.activeElement && ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+      const it = drillQueue[drillPos];
+      if (!it) return;
+      if (e.code === "Space") { e.preventDefault(); if (!drillFlipped) revealDrill(); }
+      else if (e.key === "1" && drillFlipped) rateDrill("hard");
+      else if (e.key === "2" && drillFlipped) rateDrill("mid");
+      else if (e.key === "3" && drillFlipped) rateDrill("ok");
+      else if (e.key.toLowerCase() === "s") speak(it.en);
+      else if (e.key.toLowerCase() === "f") { toggleFav(it); renderDrillCard(); }
+      else if (e.key === "ArrowLeft" && drillPos > 0) { drillPos--; renderDrillCard(); }
+      else if (e.key === "ArrowRight" && drillPos < drillQueue.length) { drillPos++; renderDrillCard(); }
+    });
+
+    // ================= 3. PHRASEBANK & ANTI-CLICHE =================
+    document.querySelectorAll("#pb-tabs .sub-tab").forEach(b => {
+      b.onclick = () => {
+        curPbTab = b.dataset.pb;
+        document.querySelectorAll("#pb-tabs .sub-tab").forEach(x => x.classList.toggle("active", x === b));
+        renderPhrasebank();
+      };
+    });
+
+    function renderPhrasebank() {
+      const stage = document.getElementById("pb-stage");
+      stage.innerHTML = "";
+
+      if (curPbTab === "upgrades") {
+        stage.innerHTML = `
+          <div class="ctrl-bar">
+            <label class="toggle-lbl"><input type="checkbox" id="up-mask" ${upMaskGood ? "checked" : ""} /> 默认遮挡 14 分升级版（逼自己先想怎么改写，点击卡片揭晓）</label>
+            <span style="font-size:12.5px;color:var(--muted);">彻底戒掉全中国考生都在背的陈词滥调</span>
+          </div>
+          <div class="upgrade-grid" id="up-grid"></div>
+        `;
+        document.getElementById("up-mask").onchange = (e) => { upMaskGood = e.target.checked; renderPhrasebank(); };
+        const grid = document.getElementById("up-grid");
+        (DATA.guide.upgrades || []).forEach(u => {
+          const isF = !!state.favs[u.id];
+          const isM = !!state.mastered[u.id];
+          const card = document.createElement("div");
+          card.className = `upgrade-card ${isM ? "mastered" : ""}`;
+          card.innerHTML = `
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span class="pill pill-indigo">${esc(u.category)}</span>
+              <div style="display:flex;gap:5px;">
+                <button class="act-btn" data-say="${esc(u.good)}">🔊</button>
+                <button class="act-btn ${isF ? "on-amber" : ""}" data-fav="1">${isF ? "★" : "☆"}</button>
+                <button class="act-btn ${isM ? "on-emerald" : ""}" data-done="1">${isM ? "✓" : "标熟"}</button>
+              </div>
+            </div>
+            <div class="up-bad">❌ ${esc(u.bad)}</div>
+            <div class="up-good ${upMaskGood ? "blur-mask" : ""}">✅ ${esc(u.good)}</div>
+            <div style="font-size:12.5px;color:var(--muted);">升级原理：${esc(u.principle)}</div>
+          `;
+          card.onclick = (e) => { if (!e.target.closest("button")) card.classList.toggle("revealed"); };
+          card.querySelector("[data-say]").onclick = (e) => { e.stopPropagation(); speak(u.good); };
+          card.querySelector("[data-fav]").onclick = (e) => {
+            e.stopPropagation();
+            toggleFav({ id: u.id, type: "反模板升级", label: u.category, en: u.good, zh: `替代：${u.bad}`, extra: u.principle });
+            renderPhrasebank();
+          };
+          card.querySelector("[data-done]").onclick = (e) => { e.stopPropagation(); toggleMastered(u.id); renderPhrasebank(); };
+          grid.appendChild(card);
+        });
+      } else if (curPbTab === "lego") {
+        (DATA.phrasebank.modules || []).forEach(mod => {
+          const sec = document.createElement("div");
+          sec.className = "studio-panel";
+          sec.style.marginBottom = "18px";
+          sec.innerHTML = `
+            <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;color:var(--indigo);">${esc(mod.title)}</h3>
+            <div class="sent-list">
+              ${mod.items.map(it => {
+                const isF = !!state.favs[it.id];
+                return `
+                  <div class="sent-card" style="padding:13px 16px;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                      <span class="pill pill-amber">${esc(it.label || it.sub)}</span>
+                      <div style="display:flex;gap:5px;">
+                        <button class="act-btn" data-say="${esc(it.en)}">🔊 朗读</button>
+                        <button class="act-btn" data-copy="${esc(it.en)}">复制</button>
+                        <button class="act-btn ${isF ? "on-amber" : ""}" data-fav-id="${esc(it.id)}">${isF ? "★ 本命" : "☆ 收藏"}</button>
+                      </div>
+                    </div>
+                    <div class="sent-en" style="font-size:16.5px;margin:7px 0 4px;">${esc(it.en)}</div>
+                    ${it.zh ? `<div class="sent-zh" style="font-size:13.5px;">${esc(it.zh)}</div>` : ""}
+                  </div>
+                `;
+              }).join("")}
+            </div>
+            ${mod.hedging && mod.hedging.length ? `
+              <h4 style="font-size:14px;font-weight:800;margin:16px 0 6px;color:var(--emerald);">学术严谨限定词（Hedging 工具包）</h4>
+              <table class="clean-tbl">
+                <thead><tr><th>功能</th><th>高分措辞</th><th>示范用法</th></tr></thead>
+                <tbody>${mod.hedging.map(h => `<tr><td><b>${esc(h.fn)}</b></td><td>${mdInline(h.phrases)}</td><td style="font-family:var(--serif)">${esc(h.ex)}</td></tr>`).join("")}</tbody>
+              </table>
+            ` : ""}
+          `;
+          sec.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say));
+          sec.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copyText(b.dataset.copy));
+          sec.querySelectorAll("[data-fav-id]").forEach(b => b.onclick = () => {
+            const it = mod.items.find(x => x.id === b.dataset.favId);
+            if (it) { toggleFav({ id: it.id, type: "功能积木", label: mod.title.slice(0, 12), en: it.en, zh: it.zh || it.label, extra: "" }); renderPhrasebank(); }
+          });
+          stage.appendChild(sec);
+        });
+      } else if (curPbTab === "words") {
+        stage.innerHTML = `
+          <div class="studio-panel" style="margin-bottom:18px;">
+            <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;">14 组高频弱词 → 学术强词升级表</h3>
+            <table class="clean-tbl">
+              <thead><tr><th>中文含义</th><th>避免重复的基础词</th><th>六级高分精准替换（附搭配）</th></tr></thead>
+              <tbody>
+                ${(DATA.phrasebank.wordUpgrades || []).map(w => `
+                  <tr><td><b>${esc(w.zh)}</b></td><td style="color:var(--rose);text-decoration:line-through">${esc(w.basic)}</td><td>${mdInline(w.advanced)}</td></tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+          <div class="studio-panel">
+            <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;">考场 6 大“零失误”高分句式工具箱</h3>
+            <div class="sent-list">
+              ${(DATA.phrasebank.sixPatterns || []).map((p, i) => `
+                <div class="sent-card">
+                  <div style="font-weight:850;color:var(--indigo);margin-bottom:6px;">${i + 1}. ${esc(p.title)}</div>
+                  ${p.examples.map(ex => `
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
+                      <span style="font-family:var(--serif);font-size:16px;">${esc(ex)}</span>
+                      <button class="act-btn" data-say="${esc(ex)}">🔊</button>
+                    </div>
+                  `).join("")}
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+        stage.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say));
+      } else if (curPbTab === "blueprints") {
+        stage.innerHTML = `
+          <div class="studio-panel" style="margin-bottom:18px;">
+            <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;color:var(--rose);">临考 4 条阅卷心理红线</h3>
+            <div class="quad-grid" style="margin-bottom:0;">
+              ${(DATA.guide.redlines || []).map((r, i) => `
+                <div class="quad-card q${(i % 4) + 1}">
+                  <div class="quad-head">${i + 1}. ${esc(r.title)}</div>
+                  <div class="quad-pt">${mdInline(r.detail)}</div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+          <div class="studio-panel" style="margin-bottom:18px;">
+            <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;">近 5 年六级四大高频题型结构蓝图</h3>
+            <div class="sent-list">
+              ${(DATA.guide.blueprints || []).map(b => `
+                <div class="sent-card">
+                  <div style="font-weight:850;font-size:15.5px;color:var(--indigo);margin-bottom:8px;">${esc(b.title)}</div>
+                  ${b.lines.map(l => `<div style="font-size:13.5px;color:var(--text-2);margin-bottom:4px;">${mdInline(l)}</div>`).join("")}
+                </div>
+              `).join("")}
+            </div>
+          </div>
+          <div class="studio-panel">
+            <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;">考场 30 分钟实战 SOP</h3>
+            <table class="clean-tbl">
+              <thead><tr><th>阶段</th><th>时间分配</th><th>核心动作</th></tr></thead>
+              <tbody>
+                ${(DATA.guide.sop || []).map(s => `<tr><td><b>${esc(s.stage)}</b></td><td><span class="pill pill-terra">${esc(s.time)}</span></td><td>${mdInline(s.actions)}</td></tr>`).join("")}
+              </tbody>
+            </table>
+          </div>
+        `;
+      }
+    }
+
+    // ================= 4. TRANSLATION ARENA =================
+    document.querySelectorAll("#tr-tabs .sub-tab").forEach(b => {
+      b.onclick = () => {
+        curTrTab = b.dataset.tr;
+        document.querySelectorAll("#tr-tabs .sub-tab").forEach(x => x.classList.toggle("active", x === b));
+        renderTranslation();
+      };
+    });
+
+    function renderTranslation() {
+      const stage = document.getElementById("tr-stage");
+      const ta = DATA.translationArena || {};
+      stage.innerHTML = "";
+
+      if (curTrTab === "passages") {
+        (ta.passages || []).forEach((p, idx) => {
+          const box = document.createElement("div");
+          box.className = "trans-card";
+          box.innerHTML = `
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <h3 style="font-size:16.5px;font-weight:850;color:var(--indigo);">${esc(p.title)}</h3>
+              <span class="pill pill-amber">完整真题级段落演练</span>
+            </div>
+            <div class="trans-src">${esc(p.zh)}</div>
+            <textarea class="trans-area" placeholder="在此亲手翻译整段（建议 12–15 分钟内完成，注意拆分流水句、补主语与时态一致）..."></textarea>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;flex-wrap:wrap;gap:8px;">
+              <div style="display:flex;gap:8px;">
+                <button class="btn btn-primary btn-sm" data-open="1">查看拆解思路 &amp; 参考译文</button>
+                <button class="btn btn-outline btn-sm" data-say="${esc(p.en)}">🔊 朗读高分译文</button>
+              </div>
+              <span class="wc-lbl" style="font-size:12.5px;color:var(--muted);font-weight:700;">已写 0 词</span>
+            </div>
+            <div class="trans-ref">
+              <div style="font-size:13.5px;color:var(--terra);font-weight:700;margin-bottom:8px;">💡 拆解思路：${mdInline(p.analysis)}</div>
+              <div style="font-family:var(--serif);font-size:16.5px;line-height:1.8;color:var(--text);">${esc(p.en)}</div>
+            </div>
+          `;
+          const area = box.querySelector(".trans-area");
+          const wc = box.querySelector(".wc-lbl");
+          area.oninput = () => {
+            const words = (area.value.trim().match(/\S+/g) || []).length;
+            wc.textContent = `已写 ${words} 词`;
+          };
+          box.querySelector("[data-open]").onclick = () => box.querySelector(".trans-ref").classList.toggle("open");
+          box.querySelector("[data-say]").onclick = () => speak(p.en, 0.92);
+          stage.appendChild(box);
+        });
+      } else if (curTrTab === "themes") {
+        stage.innerHTML = `
+          <div class="ctrl-bar">
+            <label class="toggle-lbl"><input type="checkbox" id="ta-mask" ${maskEn ? "checked" : ""} /> 遮挡英文自测（点击卡片揭晓）</label>
+            <input type="text" class="input-box" id="ta-search" placeholder="快速检索翻译热词（如 非遗 / 碳中和 / 航天）..." style="min-width:260px;" />
+          </div>
+          <div id="ta-theme-box"></div>
+        `;
+        const renderThemes = () => {
+          const q = (document.getElementById("ta-search").value || "").trim().toLowerCase();
+          const box = document.getElementById("ta-theme-box");
+          box.innerHTML = "";
+          (ta.themes || []).forEach((th, ti) => {
+            const filtered = th.terms.filter(x => !q || x.zh.toLowerCase().includes(q) || x.en.toLowerCase().includes(q));
+            if (!filtered.length) return;
+            const sec = document.createElement("div");
+            sec.className = "studio-panel";
+            sec.style.marginBottom = "16px";
+            sec.innerHTML = `<h3 style="font-size:15.5px;font-weight:850;margin-bottom:12px;color:var(--indigo);">${esc(th.title)}</h3><div class="colloc-grid"></div>`;
+            const grid = sec.querySelector(".colloc-grid");
+            filtered.forEach((tr, j) => {
+              const id = `ta_${ti}_${j}`;
+              const isF = !!state.favs[id];
+              const card = document.createElement("div");
+              card.className = "item-card";
+              card.innerHTML = `
+                <div class="zh-meaning">${esc(tr.zh)}</div>
+                <div class="en-phrase ${maskEn ? "blur-mask" : ""}" style="font-size:15.5px;">${esc(tr.en)}</div>
+                <div class="card-foot">
+                  <button class="act-btn" data-say="${esc(tr.en)}">🔊 朗读</button>
+                  <button class="act-btn ${isF ? "on-amber" : ""}" data-fav="1">${isF ? "★ 已藏" : "☆ 收藏"}</button>
+                </div>
+              `;
+              card.onclick = (e) => { if (!e.target.closest("button")) card.classList.toggle("revealed"); };
+              card.querySelector("[data-say]").onclick = (e) => { e.stopPropagation(); speak(tr.en); };
+              card.querySelector("[data-fav]").onclick = (e) => {
+                e.stopPropagation();
+                toggleFav({ id, type: "翻译热词", label: th.title, en: tr.en, zh: tr.zh, extra: "" });
+                renderThemes();
+              };
+              grid.appendChild(card);
+            });
+            box.appendChild(sec);
+          });
+        };
+        document.getElementById("ta-mask").onchange = (e) => { maskEn = e.target.checked; renderThemes(); };
+        document.getElementById("ta-search").oninput = renderThemes;
+        renderThemes();
+      } else if (curTrTab === "techniques") {
+        stage.innerHTML = `
+          <div class="studio-panel" style="margin-bottom:18px;">
+            <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;color:var(--terra);">汉译英 5 大救命核心技法</h3>
+            <div class="sent-list">
+              ${(ta.techniques || []).map(tk => `
+                <div class="sent-card">
+                  <div style="font-weight:850;font-size:15px;color:var(--indigo);margin-bottom:8px;">${esc(tk.title)}</div>
+                  ${tk.lines.map(l => `<div style="font-size:13.5px;color:var(--text-2);margin-bottom:5px;">${mdInline(l)}</div>`).join("")}
+                </div>
+              `).join("")}
+            </div>
+          </div>
+          <div class="studio-panel">
+            <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;color:var(--emerald);">六级翻译 10 大“万能串联句型”</h3>
+            <div class="sent-list">
+              ${(ta.patterns || []).map((p, i) => `
+                <div class="sent-card" style="padding:12px 16px;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                    <span class="pill pill-emerald">${i + 1}. ${esc(p.label)}</span>
+                    <button class="act-btn" data-say="${esc(p.en)}">🔊 朗读</button>
+                  </div>
+                  <div class="sent-en" style="font-size:16px;margin:7px 0 0;">${esc(p.en)}</div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+        stage.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say));
+      }
+    }
+
+    // ================= 5. 48-HOUR EMERGENCY ONE-PAGER =================
+    function renderSprint48() {
+      const sp = DATA.sprint48 || {};
+      const stage = document.getElementById("sprint-stage");
+      stage.innerHTML = `
+        <div class="hero-strip">
+          <div>
+            <div class="hero-title">⚡ 考前 48 小时速查一页纸</div>
+            <div class="hero-sub">24 句闭眼写零失误功能积木 · 十大主题 10 秒出分论点 · 40 个翻译救命热词 · 考前 5 分钟核对清单</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <label class="icon-btn" style="cursor:pointer;"><input type="checkbox" id="sp-mask" ${maskEn ? "checked" : ""} /> 遮挡英文背诵</label>
+            <button class="btn btn-primary btn-sm" id="sp-drill-24">🎯 专刷这 24 句</button>
+          </div>
+        </div>
+
+        <div class="studio-panel" style="margin-bottom:18px;">
+          <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;color:var(--indigo);">一、考场 24 句万能“功能积木”</h3>
+          ${(sp.golden24 || []).map(g => `
+            <div style="margin-bottom:16px;">
+              <div style="font-weight:800;font-size:14px;color:var(--terra);margin-bottom:8px;">${esc(g.group)}</div>
+              <div class="sent-list">
+                ${g.sentences.map(s => {
+                  const id = `g24_${s.num}`;
+                  const isF = !!state.favs[id];
+                  return `
+                    <div class="sent-card" style="padding:11px 15px;" onclick="if(!event.target.closest('button'))this.classList.toggle('revealed')">
+                      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                        <span style="font-size:12.5px;font-weight:800;color:var(--muted);">#${s.num} ${s.label ? "· " + esc(s.label) : ""}</span>
+                        <div style="display:flex;gap:5px;">
+                          <button class="act-btn" data-say="${esc(s.en)}">🔊</button>
+                          <button class="act-btn ${isF ? "on-amber" : ""}" data-gfav="${s.num}">${isF ? "★" : "☆"}</button>
+                        </div>
+                      </div>
+                      <div class="sent-en ${maskEn ? "blur-mask" : ""}" style="font-size:16px;margin:5px 0 0;">${esc(s.en)}</div>
+                    </div>
+                  `;
+                }).join("")}
+              </div>
+            </div>
+          `).join("")}
+        </div>
+
+        <div class="studio-panel" style="margin-bottom:18px;">
+          <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;color:var(--indigo);">二、十大主题“考场 10 秒出分论点”速览表</h3>
+          <table class="clean-tbl">
+            <thead><tr><th>主题域</th><th>3 个王牌词伙</th><th>核心思辨角度</th></tr></thead>
+            <tbody>
+              ${(sp.outlines || []).map(o => `
+                <tr>
+                  <td><b>${esc(o.topic)}</b></td>
+                  <td>${o.collocs.map(c => `<span class="pill pill-indigo" style="margin:2px;">${esc(c)}</span>`).join("")}</td>
+                  <td>${esc(o.angle)}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
+        </div>
+
+        <div class="studio-panel" style="margin-bottom:18px;">
+          <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;color:var(--indigo);">三、六级翻译 40 个保命热词</h3>
+          ${(sp.hot40 || []).map(cat => `
+            <div style="margin-bottom:14px;">
+              <div style="font-weight:800;font-size:13.5px;color:var(--emerald);margin-bottom:6px;">${esc(cat.category)}</div>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                ${cat.pairs.map(p => `
+                  <div class="act-btn" style="padding:5px 10px;font-size:13px;" onclick="this.classList.toggle('revealed')">
+                    <b>${esc(p.zh)}</b>：<span class="${maskEn ? "blur-mask" : ""}" style="font-family:var(--serif);color:var(--indigo)">${esc(p.en)}</span>
+                  </div>
+                `).join("")}
+              </div>
+            </div>
+          `).join("")}
+        </div>
+
+        <div class="studio-panel">
+          <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;color:var(--rose);">四、交卷前 5 分钟必查清单（可勾选练习）</h3>
+          ${(sp.checklist || []).map((c, idx) => `
+            <label style="display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-radius:10px;background:var(--surface-2);margin-bottom:8px;cursor:pointer;">
+              <input type="checkbox" data-chk="${idx}" ${state.checklist[idx] ? "checked" : ""} style="margin-top:4px;" />
+              <span style="font-size:14px;"><b>${esc(c.title)}：</b>${mdInline(c.detail)}</span>
+            </label>
+          `).join("")}
+        </div>
+      `;
+      document.getElementById("sp-mask").onchange = (e) => { maskEn = e.target.checked; renderSprint48(); };
+      document.getElementById("sp-drill-24").onclick = () => {
+        document.getElementById("drill-deck").value = "golden24";
+        initDrill(); switchView("drill");
+      };
+      stage.querySelectorAll("[data-say]").forEach(b => b.onclick = (e) => { e.stopPropagation(); speak(b.dataset.say); });
+      stage.querySelectorAll("[data-gfav]").forEach(b => b.onclick = (e) => {
+        e.stopPropagation();
+        const num = Number(b.dataset.gfav);
+        for (const g of (sp.golden24 || [])) {
+          const s = g.sentences.find(x => x.num === num);
+          if (s) { toggleFav({ id: `g24_${num}`, type: "48h 黄金积木", label: g.group, en: s.en, zh: s.label || g.group, extra: "" }); renderSprint48(); break; }
+        }
+      });
+      stage.querySelectorAll("[data-chk]").forEach(cb => cb.onchange = () => {
+        state.checklist[cb.dataset.chk] = cb.checked; save();
+      });
+    }
+
+    // ================= 6. PERSONALIZED FAVORITES =================
+    function renderFavorites() {
+      const favList = Object.values(state.favs);
+      const stage = document.getElementById("fav-stage");
+      if (!favList.length) {
+        stage.innerHTML = `<div class="studio-panel" style="text-align:center;padding:44px 20px;"><h3>你的考场本命库还是空的</h3><p style="color:var(--muted);margin-top:8px;">在「十大主题精背」「反模板 &amp; 乐高积木」或「48h 考前速查」中点击任意表达旁的 <b>☆ 收藏</b>，即可组装专属于你的考前精简背诵纸。</p></div>`;
+        return;
+      }
+      const grouped = {};
+      favList.forEach(it => { (grouped[it.type] = grouped[it.type] || []).push(it); });
+      stage.innerHTML = Object.entries(grouped).map(([type, items]) => `
+        <div class="studio-panel" style="margin-bottom:16px;">
+          <h3 style="font-size:16px;font-weight:850;margin-bottom:12px;color:var(--indigo);">${esc(type)}（${items.length} 条）</h3>
+          <div class="sent-list">
+            ${items.map(it => `
+              <div class="sent-card" style="padding:13px 16px;">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <span class="pill pill-amber">${esc(it.label)}</span>
+                  <div style="display:flex;gap:5px;">
+                    <button class="act-btn" data-say="${esc(it.en)}">🔊</button>
+                    <button class="act-btn" data-copy="${esc(it.en)}">复制</button>
+                    <button class="act-btn on-amber" data-rm="${esc(it.id)}">移除</button>
+                  </div>
+                </div>
+                <div class="sent-en" style="font-size:16.5px;margin:7px 0 4px;">${esc(it.en)}</div>
+                <div class="sent-zh" style="font-size:13.5px;">${esc(it.zh)}</div>
+                ${it.extra ? `<div style="font-size:12.5px;color:var(--muted);margin-top:5px;">${mdInline(it.extra)}</div>` : ""}
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `).join("");
+      stage.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say));
+      stage.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copyText(b.dataset.copy));
+      stage.querySelectorAll("[data-rm]").forEach(b => b.onclick = () => { delete state.favs[b.dataset.rm]; save(); updateKpis(); renderFavorites(); });
+    }
+
+    document.getElementById("btn-drill-favs").onclick = () => {
+      document.getElementById("drill-deck").value = "favorites";
+      initDrill(); switchView("drill");
+    };
+
+    // Boot
+    updateKpis();
+    renderTopicStrip();
+    renderTopicStage();
+  })();
+  </script>
+</body>
+</html>
