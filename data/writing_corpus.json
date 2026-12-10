@@ -639,11 +639,382 @@
   },
   "topics": [
     {
-      "id": "01_科技AI与数字素养",
+      "id": "01_独立学习与个人成长",
       "index": 1,
+      "stableId": 2,
+      "shortTitle": "独立学习与个人成长",
+      "title": "主题 01：独立学习、核心素养与个人成长（Independent Learning & Growth）",
+      "heat": "★★★★★（考频第 1 · 近 6 年 7 次命中｜🔥 押题预测 96%：头号必背基石，几乎每场必有一套卷）",
+      "examHits": "近6年7次",
+      "predictProb": "96%",
+      "predictTag": "🔥 必背头号基石",
+      "predictTier": "high",
+      "predictNote": "近 6 年累计命中 7 次（自律 / 独立学习 / 学会学习 / 基础知识 / 批判性思维 / 终身学习），预计下场仍为最高频核心赛道，重点押题：终身学习、延迟满足与深度专注。",
+      "trends": [
+        "* **近 5 年真题映射**：",
+        "* `2024.12`：*Nowadays, more and more students have realized the importance of self-discipline in their personal growth.*（自律与个人成长）",
+        "* `2024.6`：*Nowadays, cultivating independent learning ability is becoming increasingly crucial for personal development.*（培养独立学习能力）",
+        "* `2023.12`：掌握基础知识的重要性（*acquiring basic knowledge*）。",
+        "* `2023.6`：*It is widely accepted that an important goal of education is to help students learn how to learn.*（学会学习）",
+        "* `2022.12`：批判性思维与理性判断 vs 盲目跟风（*thinking critically vs. following suit*）。",
+        "* `2022.6`：持续学习新技能以适应瞬息万变的世界（*keep learning new skills to adapt to a fast-changing world*）。",
+        "* **高潜命题切入点**：",
+        "1. **自主学习 & 终身学习（Lifelong Learning）**——应对知识快速迭代的唯一护城河。",
+        "2. **自律与延迟满足（Self-discipline & Delayed Gratification）**——抵御碎片化娱乐诱惑。",
+        "3. **扎实基础 vs 急于求成**——为何基础知识决定了创新上限。",
+        "4. **批判性思维与心理韧性（Resilience）**——在信息过载和不确定性中站稳脚跟。",
+        "---"
+      ],
+      "collocations": [
+        {
+          "id": "t02_c01",
+          "en": "independent / self-directed learning",
+          "zh": "独立学习 / 自主学习",
+          "ex": "Self-directed learning shifts students from passive recipients to active explorers."
+        },
+        {
+          "id": "t02_c02",
+          "en": "lifelong learning mindset",
+          "zh": "终身学习思维",
+          "ex": "A lifelong learning mindset is vital in an era of rapid skill obsolescence."
+        },
+        {
+          "id": "t02_c03",
+          "en": "self-discipline / self-regulation",
+          "zh": "自律 / 自我调节",
+          "ex": "Consistent self-discipline bridges the gap between ambition and achievement."
+        },
+        {
+          "id": "t02_c04",
+          "en": "delayed gratification",
+          "zh": "延迟满足",
+          "ex": "Practicing delayed gratification fosters endurance for complex long-term goals."
+        },
+        {
+          "id": "t02_c05",
+          "en": "critical thinking / independent scrutiny",
+          "zh": "批判性思维 / 独立审视",
+          "ex": "Without critical thinking, abundance of information merely breeds confusion."
+        },
+        {
+          "id": "t02_c06",
+          "en": "blind conformity / following suit uncritically",
+          "zh": "盲目跟风",
+          "ex": "Blind conformity often leads young people to chase fleeting trends."
+        },
+        {
+          "id": "t02_c07",
+          "en": "lay a solid foundation in",
+          "zh": "在……方面打下坚实基础",
+          "ex": "Mastery of fundamental principles lays a solid foundation for future breakthroughs."
+        },
+        {
+          "id": "t02_c08",
+          "en": "rote memorization",
+          "zh": "死记硬背",
+          "ex": "Education must transcend rote memorization to nurture analytical capacity."
+        },
+        {
+          "id": "t02_c09",
+          "en": "intellectual curiosity",
+          "zh": "求知欲 / 智识好奇心",
+          "ex": "Sustained intellectual curiosity fuels discovery far longer than exam pressure."
+        },
+        {
+          "id": "t02_c10",
+          "en": "adaptability / resilience in the face of setbacks",
+          "zh": "适应力 / 面对挫折的韧性",
+          "ex": "Resilience in the face of setbacks separates transient success from lasting growth."
+        },
+        {
+          "id": "t02_c11",
+          "en": "instant gratification",
+          "zh": "即时满足",
+          "ex": "Short-form entertainment conditions the brain to crave instant gratification."
+        },
+        {
+          "id": "t02_c12",
+          "en": "knowledge obsolescence",
+          "zh": "知识陈旧/过时",
+          "ex": "Accelerating knowledge obsolescence renders one-time schooling insufficient."
+        },
+        {
+          "id": "t02_c13",
+          "en": "take ownership of one's growth",
+          "zh": "为自己的成长担责",
+          "ex": "University marks the moment students must take ownership of their intellectual growth."
+        },
+        {
+          "id": "t02_c14",
+          "en": "structured goal-setting",
+          "zh": "结构化目标设定",
+          "ex": "Structured goal-setting turns overwhelming ambitions into manageable milestones."
+        },
+        {
+          "id": "t02_c15",
+          "en": "echo superficial consensus",
+          "zh": "附和肤浅共识",
+          "ex": "Critical thinkers refuse to merely echo superficial consensus."
+        },
+        {
+          "id": "t02_c16",
+          "en": "sustained concentration / deep focus",
+          "zh": "持续专注 / 深度聚焦",
+          "ex": "Mastering demanding disciplines requires hours of uninterrupted deep focus."
+        },
+        {
+          "id": "t02_c17",
+          "en": "shortcut mentality",
+          "zh": "捷径心态 / 急功近利",
+          "ex": "A shortcut mentality undermines deep mastery and invites fragile outcomes."
+        },
+        {
+          "id": "t02_c18",
+          "en": "reflect critically on failures",
+          "zh": "批判性地反思失败",
+          "ex": "Growth accelerates when learners reflect critically on failures rather than fearing them."
+        },
+        {
+          "id": "t02_c19",
+          "en": "internalize knowledge",
+          "zh": "内化知识",
+          "ex": "Active application helps students genuinely internalize theoretical knowledge."
+        },
+        {
+          "id": "t02_c20",
+          "en": "step outside one's comfort zone",
+          "zh": "走出舒适区",
+          "ex": "True competence emerges only when we deliberately step outside our comfort zone."
+        },
+        {
+          "id": "t02_c21",
+          "en": "stay intellectually agile",
+          "zh": "保持思维敏捷与开放",
+          "ex": "Continuous cross-disciplinary reading helps professionals stay intellectually agile."
+        }
+      ],
+      "arguments": [
+        {
+          "dimension": "核心价值 / 正面意义",
+          "points": [
+            "1. **抵御时代不确定性**：技术迭代压缩知识“半衰期”，只有学会自主学习与批判思考，才能持续自我更新（*continuously update one's competence*）。",
+            "2. **塑造内在秩序与长期竞争力**：自律将零散意愿转化为稳定习惯，扎实的基础为后续创新提供可靠支点（*convert aspiration into durable competence*）。"
+          ]
+        },
+        {
+          "dimension": "深层原因",
+          "points": [
+            "1. **高等教育与中学的本质切换**：大学不再有“保姆式监督”，自由度骤增，谁能自我驱动谁就拉开差距（*reduced external supervision demands intrinsic motivation*）。",
+            "2. **外部干扰空前密集**：短视频、社交推送和焦虑营销持续争夺注意力，缺乏自律与理性判断极易迷失方向（*pervasive digital distractions and peer anxiety*）。"
+          ]
+        },
+        {
+          "dimension": "潜在隐忧 / 反面局限",
+          "points": [
+            "1. **将自律异化为自我消耗**：盲目追求极端自律而忽视休整，反而引发倦怠（*rigid perfectionism can trigger burnout rather than growth*）。",
+            "2. **孤立自学缺乏反馈**：完全排斥导师指引与同伴切磋的“闭门造车”效率低下（*isolated study without constructive feedback risks blind spots*）。"
+          ]
+        },
+        {
+          "dimension": "多主体落地对策",
+          "points": [
+            "1. **个人层面**：拆解微习惯、主动减少手机干扰、先筑牢学科基础再做拓展、养成质疑与复盘习惯。",
+            "2. **高校与教师**：从“满堂灌”转向探究式、项目式教学，鼓励学生独立选题与跨界讨论。",
+            "---"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "t02_s01",
+          "tag": "承接首句 / 知识迭代",
+          "en": "In a world where technical skills can grow obsolete within a few years, formal schooling serves merely as a starting point rather than a lifelong guarantee.",
+          "zh": "在一个专业技能短短几年就可能过时的世界里，正规学校教育只是一个起点，而非终身保障。",
+          "note": "`merely as A rather than B` 精准定调，极其适合作为独立/终身学习首段承接句。"
+        },
+        {
+          "id": "t02_s02",
+          "tag": "自律的本质",
+          "en": "Far from being a form of joyless self-restriction, genuine self-discipline liberates individuals from impulsive distractions and aligns daily choices with long-term aspirations.",
+          "zh": "真正的自律绝非枯燥的自我束缚，相反，它将人从冲动的干扰中解放出来，使日常选择与长远志向保持一致。",
+          "note": "`Far from being..., genuine... liberates... and aligns...` 破除刻板印象，立意高远。"
+        },
+        {
+          "id": "t02_s03",
+          "tag": "基础知识的重要性",
+          "en": "Just as no towering structure can endure on shifting sand, cutting-edge innovation rarely flourishes without a thorough command of foundational principles.",
+          "zh": "正如高楼大厦无法矗立于流沙之上，缺乏对基础原理的透彻掌握，前沿创新也难以蓬勃生长。",
+          "note": "简洁高级的类比句 `Just as..., ...`，绝不俗套。"
+        },
+        {
+          "id": "t02_s04",
+          "tag": "批判性思维对抗盲从",
+          "en": "Confronted with an endless stream of conflicting opinions online, young adults who lack critical thinking are acutely vulnerable to herd mentality and commercial manipulation.",
+          "zh": "面对网络上源源不断的矛盾观点，缺乏批判性思维的年轻人极易陷入从众心理与商业操纵。",
+          "note": "过去分词开篇 + `be acutely vulnerable to` 高分学术搭配。"
+        },
+        {
+          "id": "t02_s05",
+          "tag": "让步反驳 ★14分核心句",
+          "en": "Admittedly, relying on structured classroom guidance offers clarity and efficiency at the introductory stage; yet students who never learn to chart their own inquiry struggle once standard answers disappear.",
+          "zh": "诚然，在入门阶段依赖系统化的课堂指导能带来清晰与高效；然而，若学生从未学会自主规划探索，一旦离开标准答案就会寸步难行。",
+          "note": "`chart one's own inquiry`（规划自己的探索）极其地道。"
+        },
+        {
+          "id": "t02_s06",
+          "tag": "克服浮躁与捷径心态",
+          "en": "Compelling as quick summaries and exam shortcuts may seem in the short run, they cannot substitute for the slow, deliberate effort through which genuine understanding is forged.",
+          "zh": "速成总结和应试捷径短期内或许颇具诱惑，但它们无法替代锻造真正理解所需的沉心钻研。",
+          "note": "`Compelling as... may seem` 倒装让步 + `through which` 定语从句。"
+        },
+        {
+          "id": "t02_s07",
+          "tag": "精准举例",
+          "en": "A telling illustration is how top-performing university students routinely supplement required lectures with open academic courses, peer study groups, and independent reading lists.",
+          "zh": "一个颇具说服力的例子是，表现优异的大学生往往会在必修课之外，主动借助公开学术课程、同伴研习小组和自主书单拓展视野。",
+          "note": "非常真实、去套话的大学校园例证。"
+        },
+        {
+          "id": "t02_s08",
+          "tag": "韧性与面对挫折",
+          "en": "Setbacks, when examined with intellectual honesty rather than self-doubt, provide indispensable diagnostic feedback that no smooth journey can supply.",
+          "zh": "若能以理性的诚实而非自我怀疑来审视挫折，挫折便能提供一帆风顺的旅程所无法给予的关键反馈。",
+          "note": "插入式状语从句 `when examined with...` + `diagnostic feedback` 精准学术词伙。"
+        },
+        {
+          "id": "t02_s09",
+          "tag": "收尾升华",
+          "en": "Ultimately, only by pairing solid foundational knowledge with lifelong curiosity and self-discipline can college students remain masters of their own destiny amid constant change.",
+          "zh": "归根结底，唯有将扎实的基础知识与终身好奇心及自律相结合，大学生才能在风云变幻中牢牢掌握自己的命运。",
+          "note": "同时串起本主题三大核心素养，稳妥收尾。"
+        }
+      ],
+      "evidence": [
+        {
+          "title": "MOOC 与开源学习生态（适用于独立学习/终身学习）",
+          "text": "The rapid growth of open online courses and global knowledge communities has placed world-class resources within reach of any motivated learner; yet high dropout rates remind us that access alone is meaningless without self-discipline."
+        },
+        {
+          "title": "基础学科支撑前沿突破（适用于基础知识重要性）",
+          "text": "Modern breakthroughs in artificial intelligence and biotechnology—from neural network architectures to gene editing—did not appear out of thin air; they grew directly out of decades of foundational mathematics, physics, and molecular biology."
+        },
+        {
+          "title": "“深度工作”对抗信息碎片化（适用于自律/专注力）",
+          "text": "Many students find that simply silencing non-essential notifications and dedicating two uninterrupted hours each morning to challenging coursework yields far higher retention than passively skimming notes late into the night. ---"
+        }
+      ],
+      "essay": {
+        "prompt": "**模拟真题（2024.12 风格给定首句）**：\n*Directions: Write an essay beginning with the sentence: \"Nowadays, more and more students have realized the importance of self-discipline in their personal growth.\"*",
+        "paragraphs": [
+          "**Nowadays, more and more students have realized the importance of self-discipline in their personal growth.** This awakening reflects a defining challenge of modern campus life: while undergraduates enjoy unprecedented freedom and abundant digital resources, they are simultaneously surrounded by relentless distractions that reward instant gratification.",
+          "Foremost among the merits of self-discipline is its power to transform vague ambitions into durable competence. Mastering demanding disciplines or preparing for long-term career goals rarely hinges on fleeting bursts of enthusiasm; rather, it depends on steady, deliberate effort sustained over months. Equally important, exercising self-control cultivates emotional stability and self-trust. Each time a student chooses focused study over mindless scrolling, they reinforce the conviction that they can steer their own trajectory. Admittedly, overly rigid schedules may occasionally induce burnout if pursued without flexibility; yet far from stifling vitality, balanced self-discipline actually protects space for genuine rest and creative exploration.",
+          "Building this quality requires practical habits rather than grand resolutions. Students can begin by setting realistic daily milestones, curating a distraction-free study environment, and reviewing their progress honestly each week. Ultimately, only through consistent self-regulation can young adults translate freedom into meaningful independence and enduring excellence."
+        ],
+        "wordCount": "198 words",
+        "dissection": [
+          "**首段（44词）**：紧扣给定首句，立刻点出当代大学生“高自由度 + 密集即时满足诱惑”的真实张力。",
+          "**主体段（105词）**：分两层展开（把志向转为实力 + 筑牢自我信任与情绪稳定），再通过 `Admittedly...; yet far from stifling vitality...` 精准回应“自律会让人压抑/倦怠”的反面质疑，辩证极强。",
+          "**尾段（49词）**：给出可落地的三小步（小目标 + 无干扰环境 + 每周复盘），`Only through... can...` 收束全文，198 词干练利落。"
+        ]
+      },
+      "translationTitle": "七、 顺手拿下六级翻译 · 教育与人才培养表达联动",
+      "translations": [
+        {
+          "id": "t02_tr01",
+          "zh": "终身学习体系",
+          "en": "lifelong learning system"
+        },
+        {
+          "id": "t02_tr02",
+          "zh": "在线教育 / 慕课",
+          "en": "online education / MOOCs"
+        },
+        {
+          "id": "t02_tr03",
+          "zh": "创新型人才",
+          "en": "innovative talent"
+        },
+        {
+          "id": "t02_tr04",
+          "zh": "素质教育",
+          "en": "well-rounded / quality-oriented education"
+        },
+        {
+          "id": "t02_tr05",
+          "zh": "自主学习能力",
+          "en": "independent / self-directed learning ability"
+        },
+        {
+          "id": "t02_tr06",
+          "zh": "科教兴国战略",
+          "en": "strategy of invigorating China through science and education"
+        },
+        {
+          "id": "t02_tr07",
+          "zh": "基础研究",
+          "en": "fundamental / basic research"
+        },
+        {
+          "id": "t02_tr08",
+          "zh": "工匠精神",
+          "en": "craftsmanship / spirit of craftsmanship"
+        },
+        {
+          "id": "t02_tr09",
+          "zh": "学以致用 / 知行合一",
+          "en": "apply theory to practice / unity of knowledge and action"
+        },
+        {
+          "id": "t02_tr10",
+          "zh": "潜心钻研",
+          "en": "devote oneself wholeheartedly to research"
+        },
+        {
+          "id": "t02_tr11",
+          "zh": "教育公平",
+          "en": "educational equity"
+        },
+        {
+          "id": "t02_tr12",
+          "zh": "数字化教学资源",
+          "en": "digital educational resources"
+        },
+        {
+          "id": "t02_tr13",
+          "zh": "人才强国",
+          "en": "build China into a global talent hub / workforce powerhouse"
+        },
+        {
+          "id": "t02_tr14",
+          "zh": "批判性与创造性思维",
+          "en": "critical and creative thinking"
+        }
+      ],
+      "translationDrills": [
+        {
+          "zh": "随着在线教育平台的日益普及，越来越多学习者能够打破地域限制，随时随地获取优质课程资源，这极大地推动了学习型社会的建设。",
+          "analysis": "“随着……”用 `With` 结构；“打破地域限制，随时随地获取……”把前一个动作降级为方式状语或合并为 `transcend geographical barriers to access...`；最后“这极大地推动了……”用非限制性定语从句 `which has greatly propelled...` 完美衔接。",
+          "en": "With the growing popularity of online education platforms, an increasing number of learners can transcend geographical barriers to access high-quality course resources anytime and anywhere, which has greatly propelled the building of a learning-oriented society."
+        },
+        {
+          "zh": "中国高度重视基础学科人才培养，鼓励高校改革教学模式，注重激发学生的好奇心与独立思考能力，为长远科技自立自强筑牢根基。",
+          "analysis": "一连串动词（高度重视、鼓励、注重激发、筑牢根基），将“高度重视”定为主句核心谓语 `attaches great importance to`，后面通过分词短语 `encouraging...`、`placing emphasis on...` 和结果分词 `laying a solid foundation for...` 层层展开。",
+          "en": "China attaches great importance to cultivating talent in fundamental disciplines, encouraging universities to reform teaching models and placing emphasis on inspiring students' curiosity and independent thinking, thereby laying a solid foundation for long-term scientific and technological self-reliance."
+        }
+      ]
+    },
+    {
+      "id": "02_科技AI与数字素养",
+      "index": 2,
+      "stableId": 1,
       "shortTitle": "科技AI与数字素养",
-      "title": "主题 01：科技、人工智能与数字素养（Tech, AI & Digital Literacy）",
-      "heat": "★★★★★（近 5 年最热赛道之一，写作与翻译双双高频）",
+      "title": "主题 02：科技、人工智能与数字素养（Tech, AI & Digital Literacy）",
+      "heat": "★★★★★（考频第 2 · 近 6 年 5 次命中｜🔥 押题预测 95%：时代头号风口，读写译全面高频）",
+      "examHits": "近6年5次",
+      "predictProb": "95%",
+      "predictTag": "🔥 时代头号风口",
+      "predictTier": "high",
+      "predictNote": "2024–2025 连续重磅命中数字素养、社交媒体与 AI 创造力，预计下场大概率继续深挖生成式 AI 对学习/学术诚信/就业的冲击与算法信息茧房。",
       "trends": [
         "* **近 5 年真题映射**：",
         "* `2025.6`：*As social media is used more and more extensively, there is a growing awareness of the importance of using it properly and responsibly.*（社交媒体的负责任使用）",
@@ -1002,370 +1373,17 @@
       ]
     },
     {
-      "id": "02_独立学习与个人成长",
-      "index": 2,
-      "shortTitle": "独立学习与个人成长",
-      "title": "主题 02：独立学习、核心素养与个人成长（Independent Learning & Growth）",
-      "heat": "★★★★★（近 5 年最高频主题！几乎每年至少一套卷考查）",
-      "trends": [
-        "* **近 5 年真题映射**：",
-        "* `2024.12`：*Nowadays, more and more students have realized the importance of self-discipline in their personal growth.*（自律与个人成长）",
-        "* `2024.6`：*Nowadays, cultivating independent learning ability is becoming increasingly crucial for personal development.*（培养独立学习能力）",
-        "* `2023.12`：掌握基础知识的重要性（*acquiring basic knowledge*）。",
-        "* `2023.6`：*It is widely accepted that an important goal of education is to help students learn how to learn.*（学会学习）",
-        "* `2022.12`：批判性思维与理性判断 vs 盲目跟风（*thinking critically vs. following suit*）。",
-        "* `2022.6`：持续学习新技能以适应瞬息万变的世界（*keep learning new skills to adapt to a fast-changing world*）。",
-        "* **高潜命题切入点**：",
-        "1. **自主学习 & 终身学习（Lifelong Learning）**——应对知识快速迭代的唯一护城河。",
-        "2. **自律与延迟满足（Self-discipline & Delayed Gratification）**——抵御碎片化娱乐诱惑。",
-        "3. **扎实基础 vs 急于求成**——为何基础知识决定了创新上限。",
-        "4. **批判性思维与心理韧性（Resilience）**——在信息过载和不确定性中站稳脚跟。",
-        "---"
-      ],
-      "collocations": [
-        {
-          "id": "t02_c01",
-          "en": "independent / self-directed learning",
-          "zh": "独立学习 / 自主学习",
-          "ex": "Self-directed learning shifts students from passive recipients to active explorers."
-        },
-        {
-          "id": "t02_c02",
-          "en": "lifelong learning mindset",
-          "zh": "终身学习思维",
-          "ex": "A lifelong learning mindset is vital in an era of rapid skill obsolescence."
-        },
-        {
-          "id": "t02_c03",
-          "en": "self-discipline / self-regulation",
-          "zh": "自律 / 自我调节",
-          "ex": "Consistent self-discipline bridges the gap between ambition and achievement."
-        },
-        {
-          "id": "t02_c04",
-          "en": "delayed gratification",
-          "zh": "延迟满足",
-          "ex": "Practicing delayed gratification fosters endurance for complex long-term goals."
-        },
-        {
-          "id": "t02_c05",
-          "en": "critical thinking / independent scrutiny",
-          "zh": "批判性思维 / 独立审视",
-          "ex": "Without critical thinking, abundance of information merely breeds confusion."
-        },
-        {
-          "id": "t02_c06",
-          "en": "blind conformity / following suit uncritically",
-          "zh": "盲目跟风",
-          "ex": "Blind conformity often leads young people to chase fleeting trends."
-        },
-        {
-          "id": "t02_c07",
-          "en": "lay a solid foundation in",
-          "zh": "在……方面打下坚实基础",
-          "ex": "Mastery of fundamental principles lays a solid foundation for future breakthroughs."
-        },
-        {
-          "id": "t02_c08",
-          "en": "rote memorization",
-          "zh": "死记硬背",
-          "ex": "Education must transcend rote memorization to nurture analytical capacity."
-        },
-        {
-          "id": "t02_c09",
-          "en": "intellectual curiosity",
-          "zh": "求知欲 / 智识好奇心",
-          "ex": "Sustained intellectual curiosity fuels discovery far longer than exam pressure."
-        },
-        {
-          "id": "t02_c10",
-          "en": "adaptability / resilience in the face of setbacks",
-          "zh": "适应力 / 面对挫折的韧性",
-          "ex": "Resilience in the face of setbacks separates transient success from lasting growth."
-        },
-        {
-          "id": "t02_c11",
-          "en": "instant gratification",
-          "zh": "即时满足",
-          "ex": "Short-form entertainment conditions the brain to crave instant gratification."
-        },
-        {
-          "id": "t02_c12",
-          "en": "knowledge obsolescence",
-          "zh": "知识陈旧/过时",
-          "ex": "Accelerating knowledge obsolescence renders one-time schooling insufficient."
-        },
-        {
-          "id": "t02_c13",
-          "en": "take ownership of one's growth",
-          "zh": "为自己的成长担责",
-          "ex": "University marks the moment students must take ownership of their intellectual growth."
-        },
-        {
-          "id": "t02_c14",
-          "en": "structured goal-setting",
-          "zh": "结构化目标设定",
-          "ex": "Structured goal-setting turns overwhelming ambitions into manageable milestones."
-        },
-        {
-          "id": "t02_c15",
-          "en": "echo superficial consensus",
-          "zh": "附和肤浅共识",
-          "ex": "Critical thinkers refuse to merely echo superficial consensus."
-        },
-        {
-          "id": "t02_c16",
-          "en": "sustained concentration / deep focus",
-          "zh": "持续专注 / 深度聚焦",
-          "ex": "Mastering demanding disciplines requires hours of uninterrupted deep focus."
-        },
-        {
-          "id": "t02_c17",
-          "en": "shortcut mentality",
-          "zh": "捷径心态 / 急功近利",
-          "ex": "A shortcut mentality undermines deep mastery and invites fragile outcomes."
-        },
-        {
-          "id": "t02_c18",
-          "en": "reflect critically on failures",
-          "zh": "批判性地反思失败",
-          "ex": "Growth accelerates when learners reflect critically on failures rather than fearing them."
-        },
-        {
-          "id": "t02_c19",
-          "en": "internalize knowledge",
-          "zh": "内化知识",
-          "ex": "Active application helps students genuinely internalize theoretical knowledge."
-        },
-        {
-          "id": "t02_c20",
-          "en": "step outside one's comfort zone",
-          "zh": "走出舒适区",
-          "ex": "True competence emerges only when we deliberately step outside our comfort zone."
-        },
-        {
-          "id": "t02_c21",
-          "en": "stay intellectually agile",
-          "zh": "保持思维敏捷与开放",
-          "ex": "Continuous cross-disciplinary reading helps professionals stay intellectually agile."
-        }
-      ],
-      "arguments": [
-        {
-          "dimension": "核心价值 / 正面意义",
-          "points": [
-            "1. **抵御时代不确定性**：技术迭代压缩知识“半衰期”，只有学会自主学习与批判思考，才能持续自我更新（*continuously update one's competence*）。",
-            "2. **塑造内在秩序与长期竞争力**：自律将零散意愿转化为稳定习惯，扎实的基础为后续创新提供可靠支点（*convert aspiration into durable competence*）。"
-          ]
-        },
-        {
-          "dimension": "深层原因",
-          "points": [
-            "1. **高等教育与中学的本质切换**：大学不再有“保姆式监督”，自由度骤增，谁能自我驱动谁就拉开差距（*reduced external supervision demands intrinsic motivation*）。",
-            "2. **外部干扰空前密集**：短视频、社交推送和焦虑营销持续争夺注意力，缺乏自律与理性判断极易迷失方向（*pervasive digital distractions and peer anxiety*）。"
-          ]
-        },
-        {
-          "dimension": "潜在隐忧 / 反面局限",
-          "points": [
-            "1. **将自律异化为自我消耗**：盲目追求极端自律而忽视休整，反而引发倦怠（*rigid perfectionism can trigger burnout rather than growth*）。",
-            "2. **孤立自学缺乏反馈**：完全排斥导师指引与同伴切磋的“闭门造车”效率低下（*isolated study without constructive feedback risks blind spots*）。"
-          ]
-        },
-        {
-          "dimension": "多主体落地对策",
-          "points": [
-            "1. **个人层面**：拆解微习惯、主动减少手机干扰、先筑牢学科基础再做拓展、养成质疑与复盘习惯。",
-            "2. **高校与教师**：从“满堂灌”转向探究式、项目式教学，鼓励学生独立选题与跨界讨论。",
-            "---"
-          ]
-        }
-      ],
-      "sentences": [
-        {
-          "id": "t02_s01",
-          "tag": "承接首句 / 知识迭代",
-          "en": "In a world where technical skills can grow obsolete within a few years, formal schooling serves merely as a starting point rather than a lifelong guarantee.",
-          "zh": "在一个专业技能短短几年就可能过时的世界里，正规学校教育只是一个起点，而非终身保障。",
-          "note": "`merely as A rather than B` 精准定调，极其适合作为独立/终身学习首段承接句。"
-        },
-        {
-          "id": "t02_s02",
-          "tag": "自律的本质",
-          "en": "Far from being a form of joyless self-restriction, genuine self-discipline liberates individuals from impulsive distractions and aligns daily choices with long-term aspirations.",
-          "zh": "真正的自律绝非枯燥的自我束缚，相反，它将人从冲动的干扰中解放出来，使日常选择与长远志向保持一致。",
-          "note": "`Far from being..., genuine... liberates... and aligns...` 破除刻板印象，立意高远。"
-        },
-        {
-          "id": "t02_s03",
-          "tag": "基础知识的重要性",
-          "en": "Just as no towering structure can endure on shifting sand, cutting-edge innovation rarely flourishes without a thorough command of foundational principles.",
-          "zh": "正如高楼大厦无法矗立于流沙之上，缺乏对基础原理的透彻掌握，前沿创新也难以蓬勃生长。",
-          "note": "简洁高级的类比句 `Just as..., ...`，绝不俗套。"
-        },
-        {
-          "id": "t02_s04",
-          "tag": "批判性思维对抗盲从",
-          "en": "Confronted with an endless stream of conflicting opinions online, young adults who lack critical thinking are acutely vulnerable to herd mentality and commercial manipulation.",
-          "zh": "面对网络上源源不断的矛盾观点，缺乏批判性思维的年轻人极易陷入从众心理与商业操纵。",
-          "note": "过去分词开篇 + `be acutely vulnerable to` 高分学术搭配。"
-        },
-        {
-          "id": "t02_s05",
-          "tag": "让步反驳 ★14分核心句",
-          "en": "Admittedly, relying on structured classroom guidance offers clarity and efficiency at the introductory stage; yet students who never learn to chart their own inquiry struggle once standard answers disappear.",
-          "zh": "诚然，在入门阶段依赖系统化的课堂指导能带来清晰与高效；然而，若学生从未学会自主规划探索，一旦离开标准答案就会寸步难行。",
-          "note": "`chart one's own inquiry`（规划自己的探索）极其地道。"
-        },
-        {
-          "id": "t02_s06",
-          "tag": "克服浮躁与捷径心态",
-          "en": "Compelling as quick summaries and exam shortcuts may seem in the short run, they cannot substitute for the slow, deliberate effort through which genuine understanding is forged.",
-          "zh": "速成总结和应试捷径短期内或许颇具诱惑，但它们无法替代锻造真正理解所需的沉心钻研。",
-          "note": "`Compelling as... may seem` 倒装让步 + `through which` 定语从句。"
-        },
-        {
-          "id": "t02_s07",
-          "tag": "精准举例",
-          "en": "A telling illustration is how top-performing university students routinely supplement required lectures with open academic courses, peer study groups, and independent reading lists.",
-          "zh": "一个颇具说服力的例子是，表现优异的大学生往往会在必修课之外，主动借助公开学术课程、同伴研习小组和自主书单拓展视野。",
-          "note": "非常真实、去套话的大学校园例证。"
-        },
-        {
-          "id": "t02_s08",
-          "tag": "韧性与面对挫折",
-          "en": "Setbacks, when examined with intellectual honesty rather than self-doubt, provide indispensable diagnostic feedback that no smooth journey can supply.",
-          "zh": "若能以理性的诚实而非自我怀疑来审视挫折，挫折便能提供一帆风顺的旅程所无法给予的关键反馈。",
-          "note": "插入式状语从句 `when examined with...` + `diagnostic feedback` 精准学术词伙。"
-        },
-        {
-          "id": "t02_s09",
-          "tag": "收尾升华",
-          "en": "Ultimately, only by pairing solid foundational knowledge with lifelong curiosity and self-discipline can college students remain masters of their own destiny amid constant change.",
-          "zh": "归根结底，唯有将扎实的基础知识与终身好奇心及自律相结合，大学生才能在风云变幻中牢牢掌握自己的命运。",
-          "note": "同时串起本主题三大核心素养，稳妥收尾。"
-        }
-      ],
-      "evidence": [
-        {
-          "title": "MOOC 与开源学习生态（适用于独立学习/终身学习）",
-          "text": "The rapid growth of open online courses and global knowledge communities has placed world-class resources within reach of any motivated learner; yet high dropout rates remind us that access alone is meaningless without self-discipline."
-        },
-        {
-          "title": "基础学科支撑前沿突破（适用于基础知识重要性）",
-          "text": "Modern breakthroughs in artificial intelligence and biotechnology—from neural network architectures to gene editing—did not appear out of thin air; they grew directly out of decades of foundational mathematics, physics, and molecular biology."
-        },
-        {
-          "title": "“深度工作”对抗信息碎片化（适用于自律/专注力）",
-          "text": "Many students find that simply silencing non-essential notifications and dedicating two uninterrupted hours each morning to challenging coursework yields far higher retention than passively skimming notes late into the night. ---"
-        }
-      ],
-      "essay": {
-        "prompt": "**模拟真题（2024.12 风格给定首句）**：\n*Directions: Write an essay beginning with the sentence: \"Nowadays, more and more students have realized the importance of self-discipline in their personal growth.\"*",
-        "paragraphs": [
-          "**Nowadays, more and more students have realized the importance of self-discipline in their personal growth.** This awakening reflects a defining challenge of modern campus life: while undergraduates enjoy unprecedented freedom and abundant digital resources, they are simultaneously surrounded by relentless distractions that reward instant gratification.",
-          "Foremost among the merits of self-discipline is its power to transform vague ambitions into durable competence. Mastering demanding disciplines or preparing for long-term career goals rarely hinges on fleeting bursts of enthusiasm; rather, it depends on steady, deliberate effort sustained over months. Equally important, exercising self-control cultivates emotional stability and self-trust. Each time a student chooses focused study over mindless scrolling, they reinforce the conviction that they can steer their own trajectory. Admittedly, overly rigid schedules may occasionally induce burnout if pursued without flexibility; yet far from stifling vitality, balanced self-discipline actually protects space for genuine rest and creative exploration.",
-          "Building this quality requires practical habits rather than grand resolutions. Students can begin by setting realistic daily milestones, curating a distraction-free study environment, and reviewing their progress honestly each week. Ultimately, only through consistent self-regulation can young adults translate freedom into meaningful independence and enduring excellence."
-        ],
-        "wordCount": "198 words",
-        "dissection": [
-          "**首段（44词）**：紧扣给定首句，立刻点出当代大学生“高自由度 + 密集即时满足诱惑”的真实张力。",
-          "**主体段（105词）**：分两层展开（把志向转为实力 + 筑牢自我信任与情绪稳定），再通过 `Admittedly...; yet far from stifling vitality...` 精准回应“自律会让人压抑/倦怠”的反面质疑，辩证极强。",
-          "**尾段（49词）**：给出可落地的三小步（小目标 + 无干扰环境 + 每周复盘），`Only through... can...` 收束全文，198 词干练利落。"
-        ]
-      },
-      "translationTitle": "七、 顺手拿下六级翻译 · 教育与人才培养表达联动",
-      "translations": [
-        {
-          "id": "t02_tr01",
-          "zh": "终身学习体系",
-          "en": "lifelong learning system"
-        },
-        {
-          "id": "t02_tr02",
-          "zh": "在线教育 / 慕课",
-          "en": "online education / MOOCs"
-        },
-        {
-          "id": "t02_tr03",
-          "zh": "创新型人才",
-          "en": "innovative talent"
-        },
-        {
-          "id": "t02_tr04",
-          "zh": "素质教育",
-          "en": "well-rounded / quality-oriented education"
-        },
-        {
-          "id": "t02_tr05",
-          "zh": "自主学习能力",
-          "en": "independent / self-directed learning ability"
-        },
-        {
-          "id": "t02_tr06",
-          "zh": "科教兴国战略",
-          "en": "strategy of invigorating China through science and education"
-        },
-        {
-          "id": "t02_tr07",
-          "zh": "基础研究",
-          "en": "fundamental / basic research"
-        },
-        {
-          "id": "t02_tr08",
-          "zh": "工匠精神",
-          "en": "craftsmanship / spirit of craftsmanship"
-        },
-        {
-          "id": "t02_tr09",
-          "zh": "学以致用 / 知行合一",
-          "en": "apply theory to practice / unity of knowledge and action"
-        },
-        {
-          "id": "t02_tr10",
-          "zh": "潜心钻研",
-          "en": "devote oneself wholeheartedly to research"
-        },
-        {
-          "id": "t02_tr11",
-          "zh": "教育公平",
-          "en": "educational equity"
-        },
-        {
-          "id": "t02_tr12",
-          "zh": "数字化教学资源",
-          "en": "digital educational resources"
-        },
-        {
-          "id": "t02_tr13",
-          "zh": "人才强国",
-          "en": "build China into a global talent hub / workforce powerhouse"
-        },
-        {
-          "id": "t02_tr14",
-          "zh": "批判性与创造性思维",
-          "en": "critical and creative thinking"
-        }
-      ],
-      "translationDrills": [
-        {
-          "zh": "随着在线教育平台的日益普及，越来越多学习者能够打破地域限制，随时随地获取优质课程资源，这极大地推动了学习型社会的建设。",
-          "analysis": "“随着……”用 `With` 结构；“打破地域限制，随时随地获取……”把前一个动作降级为方式状语或合并为 `transcend geographical barriers to access...`；最后“这极大地推动了……”用非限制性定语从句 `which has greatly propelled...` 完美衔接。",
-          "en": "With the growing popularity of online education platforms, an increasing number of learners can transcend geographical barriers to access high-quality course resources anytime and anywhere, which has greatly propelled the building of a learning-oriented society."
-        },
-        {
-          "zh": "中国高度重视基础学科人才培养，鼓励高校改革教学模式，注重激发学生的好奇心与独立思考能力，为长远科技自立自强筑牢根基。",
-          "analysis": "一连串动词（高度重视、鼓励、注重激发、筑牢根基），将“高度重视”定为主句核心谓语 `attaches great importance to`，后面通过分词短语 `encouraging...`、`placing emphasis on...` 和结果分词 `laying a solid foundation for...` 层层展开。",
-          "en": "China attaches great importance to cultivating talent in fundamental disciplines, encouraging universities to reform teaching models and placing emphasis on inspiring students' curiosity and independent thinking, thereby laying a solid foundation for long-term scientific and technological self-reliance."
-        }
-      ]
-    },
-    {
       "id": "03_大学教育与职业发展",
       "index": 3,
+      "stableId": 3,
       "shortTitle": "大学教育与职业发展",
       "title": "主题 03：大学教育、社会实践与职业发展（Higher Education & Career）",
-      "heat": "★★★★★（贴近大学生核心关切，2024–2025 连续高频命中）",
+      "heat": "★★★★★（考频第 3 · 近 6 年 5 次命中｜🔥 押题预测 92%：贴近考生切身焦虑，连续高频）",
+      "examHits": "近6年5次",
+      "predictProb": "92%",
+      "predictTag": "🔥 连续高频命中",
+      "predictTier": "high",
+      "predictNote": "2024–2025 连续命中社会实践、大学探索、求职准备与应对大学挑战，下场重点押题：AI 时代职业转型、跨学科能力与产教融合实践。",
       "trends": [
         "* **近 5 年真题映射**：",
         "* `2025.12`：教师对学生学术追求与个人发展的影响（*The influence of teachers on students' academic pursuits and personal development*）。",
@@ -1720,9 +1738,15 @@
     {
       "id": "04_人际沟通与团队亲情",
       "index": 4,
+      "stableId": 4,
       "shortTitle": "人际沟通与团队亲情",
       "title": "主题 04：人际沟通、团队协作与亲情感恩（Relationships, Teamwork & Gratitude）",
-      "heat": "★★★★☆（2022–2025 多次命中，涵盖团队协作、友好求同存异、感恩父母与代际关系）",
+      "heat": "★★★★☆（考频第 4 · 近 6 年 5 次命中｜⭐ 押题预测 86%：常青高频赛道，人际与协作常考）",
+      "examHits": "近6年5次",
+      "predictProb": "86%",
+      "predictTag": "⭐ 稳定高频赛道",
+      "predictTier": "mid",
+      "predictNote": "2021–2025 多次命中团队协作、友好求同存异、现实社交与感恩父母，下场重点押题：数字化隔阂下的真诚沟通、代际理解与团队共赢。",
       "trends": [
         "* **近 5 年真题映射**：",
         "* `2025.12`：*Say Thank You to Parents*（向父母表达感恩：很多大学生羞于向父母道谢的现象剖析与建议）。",
@@ -2075,1073 +2099,17 @@
       ]
     },
     {
-      "id": "05_心理健康与现代生活",
+      "id": "05_社会治理人口与青年责任",
       "index": 5,
-      "shortTitle": "心理健康与现代生活",
-      "title": "主题 05：心理健康、压力管理与现代生活（Mental Well-being & Lifestyle）",
-      "heat": "★★★★☆（紧扣当代大学生痛点，2023.6 已考心理健康，焦虑/内卷/慢生活/数字排毒持续高热）",
-      "trends": [
-        "* **近 5 年真题映射**：",
-        "* `2023.6`：心理健康与身体健康同等重要，分析影响心理健康的因素与维护方式（*Mental well-being is as important as physical health*）。",
-        "* **高潜命题切入点**：",
-        "1. **心理健康与情绪韧性**：如何正视焦虑与抑郁情绪、消除心理求助污名化。",
-        "2. **快节奏生活与工作/学业—生活平衡（Work-Life Balance）**：拒绝过度“内卷”与慢性倦怠（Burnout）。",
-        "3. **现代孤独感与“数字排毒”（Digital Detox）**：社交媒体越多，为何内心反而越焦虑孤独。",
-        "4. **体育锻炼、睡眠与日常微习惯**：以规律生活和运动反哺精神健康。",
-        "---"
-      ],
-      "collocations": [
-        {
-          "id": "t05_c01",
-          "en": "mental / psychological well-being",
-          "zh": "心理健康 / 心理福祉",
-          "ex": "Safeguarding psychological well-being is just as vital as physical fitness."
-        },
-        {
-          "id": "t05_c02",
-          "en": "chronic stress / academic burnout",
-          "zh": "长期压力 / 学业倦怠",
-          "ex": "Relentless competition frequently precipitates chronic stress and burnout."
-        },
-        {
-          "id": "t05_c03",
-          "en": "emotional resilience",
-          "zh": "情绪韧性 / 抗压复原力",
-          "ex": "Supportive friendships play a decisive role in building emotional resilience."
-        },
-        {
-          "id": "t05_c04",
-          "en": "fast-paced urban lifestyle",
-          "zh": "快节奏都市生活方式",
-          "ex": "Immersed in a fast-paced urban lifestyle, few people pause for quiet reflection."
-        },
-        {
-          "id": "t05_c05",
-          "en": "work-life balance",
-          "zh": "工作与生活平衡",
-          "ex": "Sustainable productivity depends on maintaining a healthy work-life balance."
-        },
-        {
-          "id": "t05_c06",
-          "en": "destigmatize mental health care",
-          "zh": "消除心理求助的污名化",
-          "ex": "Public education is essential to destigmatize professional counseling."
-        },
-        {
-          "id": "t05_c07",
-          "en": "constant upward social comparison",
-          "zh": "持续的向上社会攀比",
-          "ex": "Curated social feeds fuel constant upward social comparison and self-doubt."
-        },
-        {
-          "id": "t05_c08",
-          "en": "digital detox / deliberate unplugging",
-          "zh": "数字排毒 / 刻意断网休整",
-          "ex": "Practicing periodic digital detox helps restore calm and cognitive clarity."
-        },
-        {
-          "id": "t05_c09",
-          "en": "seek professional counseling",
-          "zh": "寻求专业心理咨询",
-          "ex": "Universities should encourage distressed students to seek professional counseling early."
-        },
-        {
-          "id": "t05_c10",
-          "en": "sleep deprivation",
-          "zh": "睡眠剥夺 / 长期熬夜缺觉",
-          "ex": "Habitual sleep deprivation quietly impairs mood regulation and memory."
-        },
-        {
-          "id": "t05_c11",
-          "en": "hyper-competitive culture / involution",
-          "zh": "过度竞争文化 / 内卷",
-          "ex": "A hyper-competitive culture often confuses exhaustion with genuine achievement."
-        },
-        {
-          "id": "t05_c12",
-          "en": "mindfulness and physical exercise",
-          "zh": "正念与体育锻炼",
-          "ex": "Regular physical exercise serves as a natural buffer against anxiety."
-        },
-        {
-          "id": "t05_c13",
-          "en": "emotional exhaustion",
-          "zh": "情绪耗竭",
-          "ex": "Ignoring early warning signs of stress can escalate into severe emotional exhaustion."
-        },
-        {
-          "id": "t05_c14",
-          "en": "sustain inner equilibrium",
-          "zh": "保持内心平衡",
-          "ex": "Quiet hobbies enable busy adults to sustain inner equilibrium."
-        },
-        {
-          "id": "t05_c15",
-          "en": "social isolation / modern loneliness",
-          "zh": "社会孤立 / 现代孤独感",
-          "ex": "Despite hyper-connectivity, modern loneliness has emerged as a quiet epidemic."
-        },
-        {
-          "id": "t05_c16",
-          "en": "unrealistic perfectionism",
-          "zh": "不切实际的完美主义",
-          "ex": "Unrealistic perfectionism magnifies minor setbacks into paralyzing shame."
-        },
-        {
-          "id": "t05_c17",
-          "en": "restorative leisure",
-          "zh": "修复身心的休闲活动",
-          "ex": "Outdoor walks offer restorative leisure far superior to endless screen scrolling."
-        },
-        {
-          "id": "t05_c18",
-          "en": "preventive mental healthcare",
-          "zh": "预防性心理保健",
-          "ex": "Campuses must invest in preventive mental healthcare rather than crisis intervention alone."
-        },
-        {
-          "id": "t05_c19",
-          "en": "alleviate psychological strain",
-          "zh": "缓解心理负荷/紧张",
-          "ex": "Openly confiding in trusted peers can markedly alleviate psychological strain."
-        },
-        {
-          "id": "t05_c20",
-          "en": "quality of life / life satisfaction",
-          "zh": "生活质量 / 生活满意度",
-          "ex": "True progress should be measured not merely by output, but by overall life satisfaction."
-        },
-        {
-          "id": "t05_c21",
-          "en": "buffer against adversity",
-          "zh": "缓冲逆境带来的冲击",
-          "ex": "A strong support network acts as a vital buffer against adversity."
-        }
-      ],
-      "arguments": [
-        {
-          "dimension": "核心价值 / 正面意义",
-          "points": [
-            "1. **身心一体、互为基石**：心理健康直接影响免疫系统、专注力与决策质量，没有健全心态，再高的成绩也难以为继（*mental stability underpins both physical vigor and sustained performance*）。",
-            "2. **提升幸福感与社会创造力**：松弛而专注的状态比高压焦虑更能孕育持久创造力与健康人际关系（*calm focus outlasts anxious overwork*）。"
-          ]
-        },
-        {
-          "dimension": "深层原因（为何现代人压力大）",
-          "points": [
-            "1. **外部高压与不确定性**：升学、就业与经济节奏加快，让年轻人长期处于高负荷竞争中（*relentless performance pressure and uncertainty*）。",
-            "2. **数字超载与攀比放大**：24 小时在线工作/学习打破休息边界，社交媒体展示的“精修人生”不断制造相对剥夺感与焦虑（*always-on connectivity and curated peer comparison*）。"
-          ]
-        },
-        {
-          "dimension": "潜在隐忧 / 认知误区",
-          "points": [
-            "1. **把焦虑当成“矫情”或软弱**：社会对心理困扰的偏见导致许多人讳疾忌医，小压力拖成严重危机（*stigma delays timely support*）。",
-            "2. **“报复性熬夜/刷屏”伪减压**：靠通宵刷短视频宣泄压力只会加剧多巴胺透支与次日疲惫（*passive escapism worsens fatigue rather than restoring energy*）。"
-          ]
-        },
-        {
-          "dimension": "多主体落地对策",
-          "points": [
-            "1. **个人层面**：保障睡眠与规律运动、设置每日离线时段、接纳不完美、主动向亲友或咨询师倾诉。",
-            "2. **高校与社会层面**：完善隐私友善的心理咨询服务、倡导健康评价机制、普及心理健康科普以破除污名。",
-            "---"
-          ]
-        }
-      ],
-      "sentences": [
-        {
-          "id": "t05_s01",
-          "tag": "身心同等重要破题",
-          "en": "Long overshadowed by visible physical ailments, mental well-being is finally gaining recognition as an equally foundational pillar of a fulfilling life.",
-          "zh": "长期被显性身体疾病所掩盖的心理健康，如今终于逐渐被公认为充实生活中同等重要的基石。",
-          "note": "过去分词 `Long overshadowed by...` 开头极其惊艳。"
-        },
-        {
-          "id": "t05_s02",
-          "tag": "高压与节奏分析",
-          "en": "Immersed in a fast-paced, hyper-competitive environment, contemporary college students frequently mistake relentless busyness for meaningful progress.",
-          "zh": "身处快节奏、高度竞争的环境之中，当代大学生常把永不停歇的忙碌误认为有意义的进步。",
-          "note": "`mistake relentless busyness for meaningful progress` 切中要害，极富洞察力。"
-        },
-        {
-          "id": "t05_s03",
-          "tag": "社交媒体的隐性心理代价",
-          "en": "Constant exposure to carefully curated snapshots of others' achievements subtly breeds chronic inadequacy and erodes quiet contentment.",
-          "zh": "持续接触他人精心修饰的成就片段，会悄然滋生长期的自我否定感，并侵蚀内心的平和满足。",
-          "note": "`carefully curated snapshots` + `subtly breeds chronic inadequacy` 高分学术表达。"
-        },
-        {
-          "id": "t05_s04",
-          "tag": "伪放松的陷阱",
-          "en": "Turning to late-night scrolling in search of relief often backfires, trading restorative sleep for fragmented attention and heightened next-day fatigue.",
-          "zh": "试图通过深夜刷屏寻求慰藉往往适得其反，以修复身心的睡眠为代价，换来支离破碎的注意力和次日加剧的疲惫。",
-          "note": "`backfire` + `trading A for B` 精准描述现代“报复性熬夜”！"
-        },
-        {
-          "id": "t05_s05",
-          "tag": "让步反驳 ★14分核心句",
-          "en": "Admittedly, moderate pressure can sharpen focus and motivate excellence; yet when strain becomes chronic and unrelieved, it ceases to inspire and begins to dismantle both health and creativity.",
-          "zh": "诚然，适度压力能够聚焦注意力并激发卓越表现；然而当紧张变为长期且无处释放的负荷时，它便不再带来激励，而是开始瓦解健康与创造力。",
-          "note": "辨析“适度压力 vs 长期耗竭”，思辨极其成熟。"
-        },
-        {
-          "id": "t05_s06",
-          "tag": "消除心理求助污名化",
-          "en": "Seeking professional counseling should be regarded not as a badge of weakness, but as a rational act of self-care comparable to consulting a physician for a physical injury.",
-          "zh": "寻求专业心理咨询不应被视为软弱的标签，而应被看作如同因外伤求医般理性的自我关照。",
-          "note": "`not as A, but as B comparable to...` 类比说理，说服力极强。"
-        },
-        {
-          "id": "t05_s07",
-          "tag": "精准举例",
-          "en": "A telling case in point is the growing number of campuses combining peer-support groups, accessible counseling centers, and evening sports clubs to help students decompress constructively.",
-          "zh": "一个极具说服力的例子是，越来越多高校正结合同伴互助小组、便捷心理咨询中心与夜间运动社团，帮助学生以建设性方式减压。",
-          "note": "`decompress constructively`（建设性减压）地道词伙。"
-        },
-        {
-          "id": "t05_s08",
-          "tag": "生活节奏与边界感",
-          "en": "Establishing clear boundaries between intense study and genuine rest is not an indulgence; rather, it is the prerequisite for long-term intellectual stamina.",
-          "zh": "在高强度学习与真正休息之间划清界限并非放纵，而是保持长期脑力耐力的前提。",
-          "note": "`not an indulgence; rather, it is the prerequisite for...` 句式铿锵有力。"
-        },
-        {
-          "id": "t05_s09",
-          "tag": "收尾升华",
-          "en": "Ultimately, only when society values emotional resilience as highly as academic or economic output can individuals thrive with both vigor and peace of mind.",
-          "zh": "归根结底，唯有社会将情绪韧性与学业或经济产出置于同等高度，个体才能兼得活力与内心安宁，蓬勃成长。",
-          "note": "`vigor and peace of mind` 收束优雅。"
-        }
-      ],
-      "evidence": [
-        {
-          "title": "有氧运动改善情绪的科学共识（适用于心理健康/生活方式）",
-          "text": "Neuroscience research consistently shows that even thirty minutes of brisk walking or jogging triggers mood-stabilizing neurochemicals, providing an accessible, side-effect-free antidote to daily anxiety."
-        },
-        {
-          "title": "“每周无屏半日”微习惯（适用于数字排毒/缓解倦怠）",
-          "text": "Young professionals who adopt a weekly \"unplugged afternoon\"—spending time reading paper books, cooking, or conversing face-to-face—commonly report sharper Monday concentration and lower emotional exhaustion."
-        },
-        {
-          "title": "校园心理服务前置化（适用于心理健康保障）",
-          "text": "By shifting from passive crisis hotlines to proactive workshops on stress management and sleep hygiene, progressive universities have markedly increased students' willingness to seek early support. ---"
-        }
-      ],
-      "essay": {
-        "prompt": "**模拟真题（2023.6 风格：Mental Well-being）**：\n*Directions: Write an essay on the importance of mental well-being, the main factors affecting it, and practical ways to maintain it.*",
-        "paragraphs": [
-          "Long overshadowed by visible physical ailments, mental well-being is now widely recognized as an equally essential foundation for a productive and fulfilling life. Far from being a private luxury, emotional stability shapes how effectively we learn, collaborate, and weather inevitable setbacks.",
-          "Yet maintaining psychological equilibrium has grown increasingly challenging in contemporary society. Foremost among the pressures is a hyper-competitive environment that often ties self-worth solely to grades, income, or external applause, leaving young adults vulnerable to chronic anxiety and burnout. Compounding this strain is an always-on digital lifestyle: constant exposure to curated highlights online fuels upward social comparison while encroaching on restorative sleep. Admittedly, moderate stress can sharpen motivation; yet when pressure persists without genuine recovery, it quietly erodes both physical health and creative vitality.",
-          "Safeguarding mental well-being therefore requires proactive care at both personal and institutional levels. Individuals should cultivate grounding routines—regular exercise, adequate sleep, periodic digital unplugging, and honest conversations with trusted friends—rather than relying on passive escapism. Meanwhile, universities and workplaces must destigmatize counseling and expand accessible support services. Ultimately, only by valuing inner resilience alongside external achievement can we build a genuinely healthy society."
-        ],
-        "wordCount": "201 words",
-        "dissection": [
-          "**首段（44词）**：紧扣“心理健康与身体健康同等重要”，用 `Far from being a private luxury` 点出其对学习、协作与抗挫的基础作用。",
-          "**主体段（97词）**：精准回应“影响因素”——外部高竞争评价体系 + 24小时数字生活与睡眠侵占，紧接 2 句**让步反驳**区分适度压力与长期耗竭，层层深入。",
-          "**尾段（60词）**：精准回应“维护方式”——个人建设性习惯（破折号列举四大微习惯）+ 高校与职场去污名化，201 词完美收官。"
-        ]
-      },
-      "translationTitle": "七、 顺手拿下六级翻译 · 健康中国与生活方式表达联动",
-      "translations": [
-        {
-          "id": "t05_tr01",
-          "zh": "健康中国战略",
-          "en": "Healthy China Initiative / strategy"
-        },
-        {
-          "id": "t05_tr02",
-          "zh": "全民健身",
-          "en": "nationwide fitness program / fitness for all"
-        },
-        {
-          "id": "t05_tr03",
-          "zh": "心理健康服务体系",
-          "en": "mental health service system"
-        },
-        {
-          "id": "t05_tr04",
-          "zh": "亚健康状态",
-          "en": "sub-health condition"
-        },
-        {
-          "id": "t05_tr05",
-          "zh": "太极拳与传统养生",
-          "en": "Tai Chi and traditional wellness practices"
-        },
-        {
-          "id": "t05_tr06",
-          "zh": "体育场馆与健身步道",
-          "en": "sports venues and fitness trails"
-        },
-        {
-          "id": "t05_tr07",
-          "zh": "均衡饮食与规律作息",
-          "en": "a balanced diet and regular daily routine"
-        },
-        {
-          "id": "t05_tr08",
-          "zh": "居民预期寿命",
-          "en": "average life expectancy of residents"
-        },
-        {
-          "id": "t05_tr09",
-          "zh": "医疗卫生体系",
-          "en": "healthcare / medical and health system"
-        },
-        {
-          "id": "t05_tr10",
-          "zh": "基层医疗服务",
-          "en": "primary / community healthcare services"
-        },
-        {
-          "id": "t05_tr11",
-          "zh": "休闲方式多元化",
-          "en": "diversification of leisure activities"
-        },
-        {
-          "id": "t05_tr12",
-          "zh": "户外运动热潮",
-          "en": "boom / surge in outdoor sports"
-        },
-        {
-          "id": "t05_tr13",
-          "zh": "预防为主",
-          "en": "prioritize prevention / put prevention first"
-        },
-        {
-          "id": "t05_tr14",
-          "zh": "身心健康",
-          "en": "physical and mental well-being"
-        }
-      ],
-      "translationDrills": [
-        {
-          "zh": "随着生活水平不断提高，越来越多中国人不再仅满足于物质富足，而是更加注重身心健康，积极参与慢跑、骑行、太极拳等多样化的健身活动。",
-          "analysis": "“随着……”用 `With` 伴随结构；“不再仅满足于……而是更加注重……”译为 `no longer content solely with..., are placing greater emphasis on...`；“积极参与……”降级为现在分词 `actively participating in...`。",
-          "en": "With living standards steadily rising, a growing number of Chinese people, no longer content solely with material abundance, are placing greater emphasis on physical and mental well-being, actively participating in diverse fitness activities such as jogging, cycling, and Tai Chi."
-        },
-        {
-          "zh": "为推进“健康中国”建设，各地不断完善社区健身设施与心理健康服务网络，努力让优质健康资源惠及更广泛的群众。",
-          "analysis": "目的状语 `To advance...` 开篇；“各地不断完善……”用现在完成进行时或现在完成时 `localities across the country have continuously upgraded...`；最后“努力让……惠及……”用分词短语 `striving to extend quality health resources to a broader public`。",
-          "en": "To advance the Healthy China Initiative, localities across the country have continuously upgraded community fitness facilities and mental health service networks, striving to extend quality health resources to a broader public."
-        }
-      ]
-    },
-    {
-      "id": "06_城市化环保与可持续发展",
-      "index": 6,
-      "shortTitle": "城市化环保与可持续发展",
-      "title": "主题 06：城市化、环保与可持续发展（Urbanization, Nature & Sustainability）",
-      "heat": "★★★★★（2026.6 刚刚命中“城市化与热爱自然”，且生态环保是六级翻译超级大热点！）",
-      "trends": [
-        "* **近 5 年真题映射**：",
-        "* `2026.6`：*With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.*（城市化背景下培养对自然的热爱）",
-        "* **高潜命题切入点**：",
-        "1. **城市化与亲近自然**：钢筋水泥如何隔绝人与自然，亲近自然对身心治愈与环保意识的双向价值。",
-        "2. **绿色低碳生活方式**：个人日常选择（公共交通、减塑、节能、理性消费）如何汇聚为生态合力。",
-        "3. **经济发展与生态保护的辩证关系**：告别“先污染后治理”，迈向绿色高质量发展。",
-        "4. **气候变化与代际责任**：应对极端天气、保护生物多样性，守护子孙后代的宜居地球。",
-        "---"
-      ],
-      "collocations": [
-        {
-          "id": "t06_c01",
-          "en": "rapid urbanization",
-          "zh": "快速城市化",
-          "ex": "Rapid urbanization has lifted millions out of poverty while crowding out green space."
-        },
-        {
-          "id": "t06_c02",
-          "en": "urban dwellers / city residents",
-          "zh": "城市居民",
-          "ex": "Many urban dwellers spend days surrounded solely by glass, concrete, and screens."
-        },
-        {
-          "id": "t06_c03",
-          "en": "reconnect with the natural world",
-          "zh": "与自然界重新建立联结",
-          "ex": "Weekend hikes allow exhausted workers to reconnect with the natural world."
-        },
-        {
-          "id": "t06_c04",
-          "en": "nature-deficit disorder / ecological alienation",
-          "zh": "自然缺失症 / 与自然的疏离",
-          "ex": "Growing up indoors fosters ecological alienation among younger generations."
-        },
-        {
-          "id": "t06_c05",
-          "en": "restorative power of nature",
-          "zh": "大自然的疗愈力量",
-          "ex": "Empirical studies affirm the restorative power of green spaces on mental health."
-        },
-        {
-          "id": "t06_c06",
-          "en": "environmental stewardship",
-          "zh": "环境守护意识 / 生态责任感",
-          "ex": "Emotional attachment to nature nurtures lasting environmental stewardship."
-        },
-        {
-          "id": "t06_c07",
-          "en": "low-carbon lifestyle",
-          "zh": "低碳生活方式",
-          "ex": "Adopting a low-carbon lifestyle begins with mindful choices in transit and consumption."
-        },
-        {
-          "id": "t06_c08",
-          "en": "sustainable development",
-          "zh": "可持续发展",
-          "ex": "True prosperity aligns economic vitality with sustainable development."
-        },
-        {
-          "id": "t06_c09",
-          "en": "carbon footprint",
-          "zh": "碳足迹",
-          "ex": "Public transit networks help metropolitan commuters shrink their carbon footprint."
-        },
-        {
-          "id": "t06_c10",
-          "en": "ecological balance / biodiversity",
-          "zh": "生态平衡 / 生物多样性",
-          "ex": "Unchecked habitat loss threatens ecological balance and biodiversity."
-        },
-        {
-          "id": "t06_c11",
-          "en": "concrete jungle",
-          "zh": "钢筋水泥丛林",
-          "ex": "Pocket parks soften the rigidity of the modern concrete jungle."
-        },
-        {
-          "id": "t06_c12",
-          "en": "harmony between humanity and nature",
-          "zh": "人与自然和谐共生",
-          "ex": "Long-term resilience rests on harmony between humanity and nature."
-        },
-        {
-          "id": "t06_c13",
-          "en": "resource depletion",
-          "zh": "资源枯竭",
-          "ex": "Linear \"take-make-dispose\" consumption accelerates resource depletion."
-        },
-        {
-          "id": "t06_c14",
-          "en": "circular economy",
-          "zh": "循环经济",
-          "ex": "Transitioning toward a circular economy minimizes waste through reuse and recycling."
-        },
-        {
-          "id": "t06_c15",
-          "en": "extreme weather events",
-          "zh": "极端天气事件",
-          "ex": "Intensifying extreme weather events underscore the urgency of climate action."
-        },
-        {
-          "id": "t06_c16",
-          "en": "green infrastructure / urban greenways",
-          "zh": "绿色基础设施 / 城市绿道",
-          "ex": "Expanding urban greenways integrates ecological beauty into daily commutes."
-        },
-        {
-          "id": "t06_c17",
-          "en": "renewable energy transition",
-          "zh": "可再生能源转型",
-          "ex": "Accelerating the renewable energy transition reduces reliance on fossil fuels."
-        },
-        {
-          "id": "t06_c18",
-          "en": "intergenerational equity",
-          "zh": "代际公平",
-          "ex": "Environmental protection is fundamentally a question of intergenerational equity."
-        },
-        {
-          "id": "t06_c19",
-          "en": "greenwashing / superficial slogans",
-          "zh": "“漂绿”行为 / 表面口号",
-          "ex": "Meaningful progress requires enforceable action rather than superficial green slogans."
-        },
-        {
-          "id": "t06_c20",
-          "en": "conserve natural resources",
-          "zh": "节约自然资源",
-          "ex": "Small household habits collectively conserve vast natural resources."
-        },
-        {
-          "id": "t06_c21",
-          "en": "curb plastic pollution / single-use plastics",
-          "zh": "遏制塑料污染 / 一次性塑料",
-          "ex": "Bringing reusable bags and bottles directly helps curb single-use plastic waste."
-        }
-      ],
-      "arguments": [
-        {
-          "dimension": "核心价值 / 正面意义",
-          "points": [
-            "1. **身心疗愈与情绪修复**：绿地、森林和自然节律能显著缓解都市焦虑、恢复专注力与创造力（*alleviate urban stress and replenish cognitive energy*）。",
-            "2. **激发由衷的环保行动**：只有先爱上自然，环保才不再是冷冰冰的外部规定，而是发自内心的自觉守护（*affection for nature transforms abstract duty into genuine stewardship*）。"
-          ]
-        },
-        {
-          "dimension": "深层原因",
-          "points": [
-            "1. **都市扩张与室内化生活**：高楼、通勤与电子屏幕压缩了人们接触真实四季和动植物的机会（*concrete skylines and indoor screen routines erode direct contact with nature*）。",
-            "2. **粗放增长的生态反噬**：高耗能、一次性消费模式令气候异常与生态脆弱性直接威胁人类自身生存。"
-          ]
-        },
-        {
-          "dimension": "潜在隐忧 / 反面局限",
-          "points": [
-            "1. **短期经济便利 vs 长期生态成本**：绿色转型与低碳习惯在初期往往意味着更高投入或略微不便，容易引发拖延与敷衍。",
-            "2. **“无痕户外”缺失**：城市居民涌向自然若缺乏生态礼仪，乱丢垃圾或惊扰野生动物反而破坏栖息地（*unregulated ecotourism can harm fragile habitats*）。"
-          ]
-        },
-        {
-          "dimension": "多主体落地对策",
-          "points": [
-            "1. **个人层面**：践行“20分钟公园效应”、绿色出行、减少一次性消耗，并在亲近自然时坚持“无痕山林（Leave No Trace）”。",
-            "2. **城市与政府层面**：科学规划口袋公园、湿地与城市绿道，完善低碳交通与环保法规，强化自然美育。",
-            "---"
-          ]
-        }
-      ],
-      "sentences": [
-        {
-          "id": "t06_s01",
-          "tag": "承接首句 / 城市化与自然",
-          "en": "Surrounded by glass towers, artificial lighting, and nonstop digital alerts, modern city dwellers risk drifting further away from the very natural ecosystems that sustain human life.",
-          "zh": "置身于玻璃幕墙、人造灯光与不间断的数字提醒之中，现代城市居民正面临与维系人类生命的自然生态系统渐行渐远的危险。",
-          "note": "具体意象并置 `glass towers, artificial lighting, and nonstop digital alerts`，画面感远超空泛的 `big cities`。"
-        },
-        {
-          "id": "t06_s02",
-          "tag": "自然对身心的疗愈作用",
-          "en": "Mounting evidence indicates that even brief immersion in green spaces lowers stress hormones, restores depleted attention, and fosters a quiet sense of perspective.",
-          "zh": "越来越多的证据表明，哪怕短暂置身绿地也能降低压力激素、恢复耗竭的注意力，并带来从容开阔的心境。",
-          "note": "`Mounting evidence indicates that...` + 三连精准动词 `lowers, restores, and fosters`。"
-        },
-        {
-          "id": "t06_s03",
-          "tag": "从热爱到守护的内在逻辑",
-          "en": "People rarely fight tirelessly to protect what they scarcely know; cultivating a sincere affection for nature is therefore the surest foundation for lifelong environmental stewardship.",
-          "zh": "人们很少会为自己几乎一无所知的事物竭力守护；因此，培养对自然的真挚热爱，才是终身环境守护最稳固的根基。",
-          "note": "极具哲学洞察力的因果金句，点透 2026.6 真题精髓！"
-        },
-        {
-          "id": "t06_s04",
-          "tag": "发展与保护的统一",
-          "en": "Economic vitality and ecological integrity are not zero-sum rivals; rather, a degraded environment inevitably undermines long-term prosperity and public health.",
-          "zh": "经济活力与生态完整并非零和对手；相反，恶化的环境终将反噬长远繁荣与公众健康。",
-          "note": "`not zero-sum rivals` 外刊政经经典词伙。"
-        },
-        {
-          "id": "t06_s05",
-          "tag": "让步反驳 ★14分核心句",
-          "en": "Admittedly, dense urban living offers unmatched convenience, career prospects, and cultural vibrancy; yet without accessible natural sanctuaries, the city risks becoming an exhausting arena that drains rather than nourishes its inhabitants.",
-          "zh": "诚然，高密度城市生活带来了无与伦比的便利、职业机遇与文化活力；然而若缺少触手可及的自然栖息空间，城市就可能沦为消耗而非滋养居民的疲惫场域。",
-          "note": "`drains rather than nourishes`（消耗而非滋养）对比极其精妙。"
-        },
-        {
-          "id": "t06_s06",
-          "tag": "低碳生活汇聚合力",
-          "en": "Modest as an individual's choice to commute by subway or refuse disposable packaging may appear, millions of such daily habits collectively translate into substantial reductions in carbon emissions.",
-          "zh": "个人选择乘地铁通勤或拒绝一次性包装看似微不足道，但数以百万计的此类日常习惯汇聚起来，就能转化为可观的碳减排成效。",
-          "note": "`Modest as... may appear` 倒装让步，专治“个人环保力量太渺小”的常见质疑。"
-        },
-        {
-          "id": "t06_s07",
-          "tag": "精准举例",
-          "en": "A telling case in point is the proliferation of \"pocket parks\" and riverside greenways across Chinese metropolises, which weave birdsong and seasonal foliage directly into residents' everyday routines.",
-          "zh": "一个颇具说服力的例子是中国大都市中蓬勃兴起的“口袋公园”与滨水绿道，它们将鸟鸣与四季草木直接编织进了居民的日常生活。",
-          "note": "`weave... directly into...` 优美且毫不做作。"
-        },
-        {
-          "id": "t06_s08",
-          "tag": "理性亲近自然 / 无痕理念",
-          "en": "Loving nature entails respecting its boundaries—embracing outdoor exploration while leaving habitats undisturbed and waste behind.",
-          "zh": "热爱自然意味着尊重它的边界——拥抱户外探索，同时不惊扰栖息地、不留下垃圾。",
-          "note": "破折号补充说明，体现高阶环保意识。"
-        },
-        {
-          "id": "t06_s09",
-          "tag": "收尾升华",
-          "en": "Ultimately, only when urban progress advances in harmony with the natural world can our cities remain livable, resilient, and inspiring for generations to come.",
-          "zh": "归根结底，唯有城市发展与自然界和谐同行，我们的城市才能为子孙后代保持宜居、韧性与生机。",
-          "note": "大气收尾，兼容城市化与可持续发展全类题目。"
-        }
-      ],
-      "evidence": [
-        {
-          "title": "“公园 20 分钟效应”（适用于城市化与亲近自然/心理健康）",
-          "text": "Public health findings popularized as the \"20-minute park effect\" demonstrate that spending even twenty unhurried minutes among trees—without checking a smartphone—measurably boosts mood and vitality."
-        },
-        {
-          "title": "共享单车与新能源汽车普及（适用于低碳生活方式）",
-          "text": "The widespread adoption of shared bicycles, expanding metro grids, and affordable electric vehicles across major cities proves that convenient green infrastructure makes low-carbon choices effortless for ordinary residents."
-        },
-        {
-          "title": "社区自然课堂与观鸟热（适用于培养年轻一代热爱自然）",
-          "text": "Urban birdwatching clubs and school rooftop gardens are quietly rekindling young people's curiosity about local ecosystems, transforming abstract textbook ecology into lived wonder. ---"
-        }
-      ],
-      "essay": {
-        "prompt": "**模拟真题（2026.6 真实风格给定首句）**：\n*Directions: Write an essay beginning with the sentence: \"With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.\"*",
-        "paragraphs": [
-          "**With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.** As expanding skylines and screen-centered routines increasingly insulate urban dwellers from the rhythms of the natural world, rekindling this emotional bond has become crucial for both personal well-being and ecological sustainability.",
-          "Foremost among the benefits of loving nature is its irreplaceable restorative effect on mental and physical health. Mounting studies indicate that regular contact with green spaces relieves chronic urban stress, replenishes depleted focus, and encourages active outdoor living. Equally important, genuine affection for nature lays the emotional groundwork for environmental stewardship. People rarely defend what they scarcely experience; residents who cherish local rivers, birds, and trees are far more likely to embrace low-carbon habits and support conservation policies. Admittedly, metropolitan life offers extraordinary efficiency and cultural vitality; yet without a living connection to nature, cities risk draining the very human spirit they are meant to nurture.",
-          "Fostering this love calls for joint efforts. Urban planners should integrate pocket parks, wetlands, and greenways into dense neighborhoods, while individuals ought to step away from screens, explore local parks responsibly, and teach children to marvel at the living world. Ultimately, only by harmonizing urban growth with nature can we ensure a thriving, sustainable future."
-        ],
-        "wordCount": "210 words",
-        "dissection": [
-          "**首段（45词）**：原样承接 2026.6 真题首句 → 用 `insulate urban dwellers from the rhythms of the natural world` 切中现代都市病，引出“身心健康 + 生态可持续”双主线。",
-          "**主体段（109词）**：第一层“自然疗愈身心”，第二层“热爱催生环保守护（`People rarely defend what they scarcely experience`）”，最后用精炼**让步反驳**肯定都市便利的同时指出失去自然联结的深层隐忧。",
-          "**尾段（56词）**：城市规划者（口袋公园/湿地/绿道）+ 个体（放下屏幕、无痕亲近、自然启蒙）双主体落地，210 词节奏极佳。"
-        ]
-      },
-      "translationTitle": "七、 顺手拿下六级翻译 · 生态文明与绿色转型表达联动",
-      "translations": [
-        {
-          "id": "t06_tr01",
-          "zh": "生态文明建设",
-          "en": "building an ecological civilization"
-        },
-        {
-          "id": "t06_tr02",
-          "zh": "绿水青山就是金山银山",
-          "en": "lucid waters and lush mountains are invaluable assets"
-        },
-        {
-          "id": "t06_tr03",
-          "zh": "碳达峰、碳中和（双碳目标）",
-          "en": "peak carbon emissions and achieve carbon neutrality (dual carbon goals)"
-        },
-        {
-          "id": "t06_tr04",
-          "zh": "绿色低碳转型",
-          "en": "green and low-carbon transition"
-        },
-        {
-          "id": "t06_tr05",
-          "zh": "国家公园体系",
-          "en": "national park system"
-        },
-        {
-          "id": "t06_tr06",
-          "zh": "生物多样性保护",
-          "en": "biodiversity conservation"
-        },
-        {
-          "id": "t06_tr07",
-          "zh": "新能源汽车",
-          "en": "new energy vehicles (NEVs)"
-        },
-        {
-          "id": "t06_tr08",
-          "zh": "风电与光伏发电",
-          "en": "wind power and photovoltaic (solar) power"
-        },
-        {
-          "id": "t06_tr09",
-          "zh": "植树造林 / 退耕还林",
-          "en": "afforestation / returning farmland to forests"
-        },
-        {
-          "id": "t06_tr10",
-          "zh": "防沙治沙",
-          "en": "desertification control / sand control"
-        },
-        {
-          "id": "t06_tr11",
-          "zh": "垃圾分类与循环利用",
-          "en": "waste sorting and recycling"
-        },
-        {
-          "id": "t06_tr12",
-          "zh": "水土流失治理",
-          "en": "soil erosion control"
-        },
-        {
-          "id": "t06_tr13",
-          "zh": "人与自然和谐共生",
-          "en": "harmony between humanity and nature"
-        },
-        {
-          "id": "t06_tr14",
-          "zh": "污染防治攻坚战",
-          "en": "campaign / battle against pollution"
-        }
-      ],
-      "translationDrills": [
-        {
-          "zh": "中国坚持走生态优先、绿色发展之路，持续推进国家公园体系建设和荒漠化治理，使众多濒危野生动物的种群数量实现了稳步增长。",
-          "analysis": "“坚持走……之路”译为 `adheres to a path of...`；“持续推进……”降级为现在分词 `continuously advancing...`；“使……实现了稳步增长”用结果分词 `enabling the populations of numerous endangered wild species to achieve steady growth`。",
-          "en": "China adheres to a path of prioritizing ecology and pursuing green development, continuously advancing the construction of its national park system and desertification control, thereby enabling the populations of numerous endangered wild species to achieve steady growth."
-        },
-        {
-          "zh": "作为全球最大的可再生能源市场和设备制造国，中国不仅大幅降低了自身碳排放强度，也为世界各国应对气候变化提供了高性价比的绿色方案。",
-          "analysis": "首句用 `As the world's largest...`；主干使用 `not only... but also...`；“高性价比的绿色方案”地道表达为 `cost-effective green solutions`。",
-          "en": "As the world's largest renewable energy market and equipment manufacturer, China has not only substantially lowered its own carbon emission intensity, but also provided cost-effective green solutions for countries worldwide to tackle climate change."
-        }
-      ]
-    },
-    {
-      "id": "07_传统文化与全球化",
-      "index": 7,
-      "shortTitle": "传统文化与全球化",
-      "title": "主题 07：传统文化、文化自信与全球化（Traditional Culture & Globalization）",
-      "heat": "★★★★★（2026.6 刚刚命中“传统文化与文化自信”，更是**六级翻译绝对头号必考域**！）",
-      "trends": [
-        "* **近 5 年真题映射**：",
-        "* `2026.6`：全球化背景下传统文化在培养年轻一代文化自信中的重要作用（*traditional culture and cultural confidence among the younger generation amid globalization*）。",
-        "* **六级翻译高频真题**：清明节、中秋节、茶文化、中医药、皮影戏、书法、景泰蓝、非物质文化遗产保护等几乎逢考必有。",
-        "* **高潜命题切入点**：",
-        "1. **全球化与文化认同**：在多元文化涌入的时代，为何传统文化不是“过时的包袱”，而是青年的精神锚点与自信源泉。",
-        "2. **创造性转化与创新性发展**：如何借助数字技术、文创设计与现代审美让非遗和传统工艺“活”在当下。",
-        "3. **文化自信 vs 狭隘排外**：真正的文化自信是开放包容、文明互鉴（*mutual learning among civilizations*），而非盲目自大。",
-        "---"
-      ],
-      "collocations": [
-        {
-          "id": "t07_c01",
-          "en": "cultural confidence / identity",
-          "zh": "文化自信 / 文化认同",
-          "ex": "Deep engagement with heritage nurtures genuine cultural confidence."
-        },
-        {
-          "id": "t07_c02",
-          "en": "intangible cultural heritage (ICH)",
-          "zh": "非物质文化遗产",
-          "ex": "Young artisans are bringing intangible cultural heritage into modern homes."
-        },
-        {
-          "id": "t07_c03",
-          "en": "blend tradition with modernity",
-          "zh": "将传统与现代巧妙融合",
-          "ex": "Successful cultural revival seeks to blend tradition with modernity."
-        },
-        {
-          "id": "t07_c04",
-          "en": "cultural homogenization",
-          "zh": "文化同质化（全球化负面趋势）",
-          "ex": "Preserving local roots serves as an antidote to cultural homogenization."
-        },
-        {
-          "id": "t07_c05",
-          "en": "creative transformation / revitalization",
-          "zh": "创造性转化 / 活化复兴",
-          "ex": "Digital storytelling has sparked a vibrant revitalization of ancient arts."
-        },
-        {
-          "id": "t07_c06",
-          "en": "mutual learning among civilizations",
-          "zh": "文明交流互鉴",
-          "ex": "True openness thrives on mutual learning among civilizations."
-        },
-        {
-          "id": "t07_c07",
-          "en": "time-honored craftsmanship",
-          "zh": "历史悠久的传统工艺",
-          "ex": "Time-honored craftsmanship embodies patience rarely seen in mass production."
-        },
-        {
-          "id": "t07_c08",
-          "en": "cultural roots / spiritual anchor",
-          "zh": "文化根脉 / 精神锚点",
-          "ex": "Amid rapid social change, heritage offers young people a steady spiritual anchor."
-        },
-        {
-          "id": "t07_c09",
-          "en": "narrow-minded parochialism / cultural insularity",
-          "zh": "狭隘的本位主义 / 文化封闭",
-          "ex": "Confidence must never be confused with cultural insularity."
-        },
-        {
-          "id": "t07_c10",
-          "en": "China-chic / Guochao aesthetics",
-          "zh": "国潮美学",
-          "ex": "The rise of China-chic design shows traditional motifs resonating with Gen Z."
-        },
-        {
-          "id": "t07_c11",
-          "en": "bridge generational divides",
-          "zh": "弥合代际文化鸿沟",
-          "ex": "Interactive museum exhibits help bridge generational divides."
-        },
-        {
-          "id": "t07_c12",
-          "en": "commercial overexploitation",
-          "zh": "过度商业化开发",
-          "ex": "Heritage sites must guard against commercial overexploitation that dilutes authenticity."
-        },
-        {
-          "id": "t07_c13",
-          "en": "passed down across generations",
-          "zh": "世代相传",
-          "ex": "Folk festivals carry shared memories passed down across generations."
-        },
-        {
-          "id": "t07_c14",
-          "en": "collective memory and values",
-          "zh": "集体记忆与价值观",
-          "ex": "Classical literature preserves a nation's collective memory and moral ethos."
-        },
-        {
-          "id": "t07_c15",
-          "en": "tell China's stories well",
-          "zh": "讲好中国故事",
-          "ex": "Bilingual young creators are uniquely equipped to tell China's stories vividly."
-        },
-        {
-          "id": "t07_c16",
-          "en": "superficial commercialization / kitsch",
-          "zh": "肤浅的商业包装",
-          "ex": "Revival falters when heritage is reduced to superficial commercialization."
-        },
-        {
-          "id": "t07_c17",
-          "en": "enduring philosophical wisdom",
-          "zh": "历久弥新的哲学智慧",
-          "ex": "Concepts like harmony and moderation reflect enduring philosophical wisdom."
-        },
-        {
-          "id": "t07_c18",
-          "en": "foster cross-cultural empathy",
-          "zh": "增进跨文化共情",
-          "ex": "Translated literature and cinema foster cross-cultural empathy worldwide."
-        },
-        {
-          "id": "t07_c19",
-          "en": "preserve authenticity while embracing innovation",
-          "zh": "守正创新（保持本真同时拥抱创新）",
-          "ex": "The key lies in preserving authenticity while embracing contemporary innovation."
-        },
-        {
-          "id": "t07_c20",
-          "en": "breathe new life into",
-          "zh": "为……注入新生命力",
-          "ex": "Short-form documentaries have breathed new life into endangered folk operas."
-        },
-        {
-          "id": "t07_c21",
-          "en": "shared human heritage",
-          "zh": "人类共同文化遗产",
-          "ex": "Every distinctive tradition enriches shared human heritage."
-        }
-      ],
-      "arguments": [
-        {
-          "dimension": "核心价值 / 正面意义",
-          "points": [
-            "1. **筑牢身份认同与精神底气**：在全球化浪潮中，传统文化帮助青年回答“我们从何而来”，抵御文化虚无感与审美趋同（*anchor personal identity against global homogenization*）。",
-            "2. **提供当代生活智慧与跨文化桥梁**：传统哲学中的“和而不同”“天人合一”与精湛美学，既能丰富现代精神生活，也能成为平等对话世界的名片（*serve as a bridge for respectful global dialogue*）。"
-          ]
-        },
-        {
-          "dimension": "深层原因",
-          "points": [
-            "1. **快节奏现代生活引发的“寻根”渴望**：工业标准化与碎片信息让年轻人重新向往有温度、有故事的手作、茶道、节庆与古典美学。",
-            "2. **数字媒介降低接触门槛**：博物馆数字化、国风文创、沉浸式演艺打破了传统文化“高冷陈旧”的刻板印象。"
-          ]
-        },
-        {
-          "dimension": "潜在隐忧 / 反面局限",
-          "points": [
-            "1. **过度商业化与符号拼贴**：只借“国潮”外壳营销而忽视内在精神与品质，反而透支大众好感（*superficial branding risks diluting cultural depth*）。",
-            "2. **走向盲目排外或固步自封**：把文化自信曲解为拒绝吸收外来优秀成果，违背中华文明历来开放包容的传统。"
-          ]
-        },
-        {
-          "dimension": "多主体落地对策",
-          "points": [
-            "1. **青年层面**：从走马观花转向深度体验与经典阅读，善用新媒体和外语能力做理性、有温度的文化传播者。",
-            "2. **社会与教育层面**：推进“守正创新”，完善非遗传承人保障机制，推动传统美学自然融入校园教育与公共空间。",
-            "---"
-          ]
-        }
-      ],
-      "sentences": [
-        {
-          "id": "t07_s01",
-          "tag": "全球化与文化认同破题",
-          "en": "In an increasingly interconnected world threatened by cultural homogenization, traditional heritage provides the younger generation with an indispensable anchor of identity and self-assurance.",
-          "zh": "在一个日益互联、面临文化同质化威胁的世界里，传统文化遗产为年轻一代提供了不可或缺的身份认同与自信锚点。",
-          "note": "`threatened by cultural homogenization` + `an indispensable anchor of identity`，精准高端。"
-        },
-        {
-          "id": "t07_s02",
-          "tag": "文化自信的真正内涵",
-          "en": "Genuine cultural confidence stems not from blind pride or isolation, but from a clear-eyed appreciation of one's own roots paired with openness to other civilizations.",
-          "zh": "真正的文化自信并非源于盲目自大或闭关自守，而是源于对自身根脉的清醒珍视与对其他文明的开放包容。",
-          "note": "`not from A, but from B paired with C` 极佳的辩证界定句！"
-        },
-        {
-          "id": "t07_s03",
-          "tag": "传统不是陈旧包袱，而是活水资源",
-          "en": "Far from being a relic confined to dusty museum shelves, traditional culture remains a living reservoir of aesthetic refinement and philosophical wisdom.",
-          "zh": "传统文化绝非局限于尘封博物馆展柜中的遗物，而是蕴藏着美学格调与哲学智慧的活水宝库。",
-          "note": "`Far from being a relic confined to...` 形象有力。"
-        },
-        {
-          "id": "t07_s04",
-          "tag": "守正创新：科技赋能活化",
-          "en": "By fusing time-honored craftsmanship with digital storytelling and contemporary design, young creators have transformed once-distant traditions into vibrant elements of everyday life.",
-          "zh": "通过将历史悠久的传统工艺与数字叙事及当代设计相融合，年轻创作者已将昔日遥远的传统转化为日常生活的鲜活元素。",
-          "note": "`fuse A with B` + `transform... into...` 完美描述文创与国潮。"
-        },
-        {
-          "id": "t07_s05",
-          "tag": "让步反驳 ★14分核心句",
-          "en": "Admittedly, adapting ancient traditions for modern audiences carries the risk of superficial commercialization; yet refusing to evolve altogether is an even faster route to cultural irrelevance.",
-          "zh": "诚然，让古老传统适应现代受众存在流于肤浅商业化的风险；然而完全拒绝演变，只会以更快的速度让文化走向无人问津。",
-          "note": "一句话精准拿捏“商业化风险 vs 固步自封”的张力！"
-        },
-        {
-          "id": "t07_s06",
-          "tag": "文明互鉴的全球视角",
-          "en": "A nation's cultural heritage gains its fullest vitality not when guarded behind closed walls, but when shared confidently in equal dialogue with the wider world.",
-          "zh": "一国的文化遗产并非在高墙之内固守时最具生命力，而是在与更广阔世界平等对话、自信分享时绽放光彩。",
-          "note": "`not when..., but when...` 节奏铿锵。"
-        },
-        {
-          "id": "t07_s07",
-          "tag": "精准举例",
-          "en": "A telling case in point is how museum digital collections, classical dance performances, and modernized traditional crafts have captured the imagination of Chinese undergraduates, turning heritage appreciation into a spontaneous lifestyle trend.",
-          "zh": "一个颇具说服力的例子是，博物馆数字藏品、古典舞演出与现代化的传统手工艺如何俘获了中国大学生的想象力，使欣赏传统成为一种自发的生活潮流。",
-          "note": "`captured the imagination of` 极其地道的英语习惯搭配。"
-        },
-        {
-          "id": "t07_s08",
-          "tag": "落地路径：深度理解 + 国际表达",
-          "en": "Sustaining this momentum requires moving beyond fleeting visual trends toward deeper historical literacy, while empowering young bilingual voices to communicate traditional values with nuance and authenticity.",
-          "zh": "延续这一势头需要超越昙花一现的视觉风潮、走向更深厚的历史素养，同时赋能掌握双语的青年群体，以细腻真实的方式传递传统价值。",
-          "note": "`fleeting visual trends` vs `deeper historical literacy` 精准对比。"
-        },
-        {
-          "id": "t07_s09",
-          "tag": "收尾升华",
-          "en": "Ultimately, only by honoring our cultural roots while embracing open-minded innovation can the younger generation carry timeless wisdom forward into a globalized future.",
-          "zh": "归根结底，唯有在珍视文化根脉的同时拥抱开放创新，年轻一代才能将历久弥新的智慧带向全球化的未来。",
-          "note": "精准呼应 2026.6 传统文化与青年自信主题。"
-        }
-      ],
-      "evidence": [
-        {
-          "title": "博物馆数字化与沉浸式文创（适用于传统活化/青年文化自信）",
-          "text": "Major museums across China—from the Palace Museum to the Dunhuang Academy—have opened high-resolution digital archives and creative exhibitions, enabling millions of young viewers to experience millennia-old art interactively."
-        },
-        {
-          "title": "年轻非遗传承人借助短视频破圈（适用于非遗保护/创新传播）",
-          "text": "By documenting delicate processes such as bamboo weaving, lacquerware, and embroidery online, young craftspeople have not only secured sustainable livelihoods for endangered trades, but also inspired renewed public respect for patience and skill."
-        },
-        {
-          "title": "中国美学与文学作品出海（适用于全球化与文明互鉴）",
-          "text": "From animated films rooted in classic mythology to contemporary design blending traditional ink aesthetics with modern media, Chinese cultural works increasingly engage international audiences through universal human emotions. ---"
-        }
-      ],
-      "essay": {
-        "prompt": "**模拟真题（2026.6 真实风格：传统文化与文化自信）**：\n*Directions: Write an essay on the vital role of traditional culture in cultivating cultural confidence among the younger generation amid growing globalization.*",
-        "paragraphs": [
-          "Amid growing globalization and rapid cultural exchange, traditional culture plays a pivotal role in cultivating genuine cultural confidence among the younger generation. As globalized media increasingly blurs regional distinctions, reconnecting with one's own heritage has become essential for building a grounded sense of identity.",
-          "Foremost among the contributions of traditional culture is the spiritual anchor it provides. Millennia of classical literature, folk festivals, and philosophical wisdom—such as harmony in diversity and respect for nature—remind young people of the enduring values embedded in their collective memory. Equally important, modern creative adaptations have demonstrated that heritage is far from obsolete. From digital Dunhuang archives to contemporary designs inspired by time-honored craftsmanship, young creators are breathing new life into ancient aesthetics and sharing them confidently on the global stage. Admittedly, rapid popularization sometimes risks superficial commercialization; yet rather than shunning modern formats, the wiser path is to preserve cultural depth while embracing thoughtful innovation.",
-          "Nurturing lasting cultural confidence therefore requires both education and openness. Schools should foster deeper engagement with classical heritage, while young adults ought to approach traditions with critical curiosity—honoring their roots while engaging in respectful dialogue with other civilizations. Ultimately, only when heritage is lived, understood, and innovatively renewed can true cultural confidence flourish."
-        ],
-        "wordCount": "211 words",
-        "dissection": [
-          "**首段（44词）**：紧扣“全球化 + 传统文化 + 青年文化自信”，点明在全球媒介模糊地域差异的背景下，文化根脉是身份基石。",
-          "**主体段（111词）**：两层立论（精神锚点与哲学智慧 + 敦煌数字档案/手工艺创新活化走向世界）+ 精炼**让步反驳**（`Admittedly, rapid popularization sometimes risks superficial commercialization; yet...`），无懈可击。",
-          "**尾段（56词）**：教育深度参与 + 青年开放思辨与文明互鉴 + `Only when... can...` 升华收尾。"
-        ]
-      },
-      "translationTitle": "七、 顺手拿下六级翻译 · 非遗、节庆与中华文化超级热词库",
-      "translations": [
-        {
-          "id": "t07_tr01",
-          "zh": "清明节 / 端午节 / 中秋节",
-          "en": "Qingming Festival (Tomb-Sweeping Day) / Dragon Boat Festival / Mid-Autumn Festival"
-        },
-        {
-          "id": "t07_tr02",
-          "zh": "春节 / 贴春联 / 守岁",
-          "en": "Spring Festival / put up Spring Festival couplets / stay up on New Year's Eve"
-        },
-        {
-          "id": "t07_tr03",
-          "zh": "景泰蓝 / 青花瓷 / 刺绣",
-          "en": "cloisonné / blue-and-white porcelain / embroidery"
-        },
-        {
-          "id": "t07_tr04",
-          "zh": "皮影戏 / 剪纸 / 京剧",
-          "en": "shadow puppetry / paper-cutting / Peking Opera"
-        },
-        {
-          "id": "t07_tr05",
-          "zh": "四大发明",
-          "en": "the Four Great Inventions (papermaking, printing, gunpowder, compass)"
-        },
-        {
-          "id": "t07_tr06",
-          "zh": "丝绸之路",
-          "en": "the Silk Road"
-        },
-        {
-          "id": "t07_tr07",
-          "zh": "书法与水墨画",
-          "en": "calligraphy and ink-wash painting"
-        },
-        {
-          "id": "t07_tr08",
-          "zh": "中医药 / 针灸",
-          "en": "Traditional Chinese Medicine (TCM) / acupuncture"
-        },
-        {
-          "id": "t07_tr09",
-          "zh": "茶道 / 茶文化",
-          "en": "the art of tea / tea culture"
-        },
-        {
-          "id": "t07_tr10",
-          "zh": "古典园林",
-          "en": "classical Chinese gardens"
-        },
-        {
-          "id": "t07_tr11",
-          "zh": "文化瑰宝 / 璀璨明珠",
-          "en": "cultural treasure / radiant gem"
-        },
-        {
-          "id": "t07_tr12",
-          "zh": "源远流长、博大精深",
-          "en": "long-standing and profound"
-        },
-        {
-          "id": "t07_tr13",
-          "zh": "申遗成功 / 世界文化遗产",
-          "en": "be inscribed on the UNESCO World Heritage List"
-        },
-        {
-          "id": "t07_tr14",
-          "zh": "薪火相传",
-          "en": "pass the torch from generation to generation"
-        }
-      ],
-      "translationDrills": [
-        {
-          "zh": "清明节是中国最重要的传统节日之一，距今已有两千多年的历史。在这一天，人们不仅祭扫先人、寄托哀思，还会外出踏青，感受春日的勃勃生机。",
-          "analysis": "“距今已有两千多年的历史”用介词短语 `with a history of over 2,000 years` 或分词 `boasting...` 并入第一句；第二句用 `not only..., but also...` 串联两大习俗；“寄托哀思”意译为 `honor their ancestors and express remembrance`，“踏青”译为 `go on spring outings`。",
-          "en": "Qingming Festival is one of China's most important traditional festivals, boasting a history of over 2,000 years. On this day, people not only sweep tombs to honor their ancestors and express remembrance, but also go on spring outings to embrace the vibrant vitality of spring."
-        },
-        {
-          "zh": "作为中华文明的瑰宝，中医药在数千年的临床实践中形成了独特的理论体系，如今正借助现代科研手段加速走向世界，为全人类健康贡献力量。",
-          "analysis": "首句“作为……”介词开篇，主干 `has developed a distinctive theoretical system`；后半段“如今正借助……加速走向世界，为……贡献力量”用 `and is now accelerating its global outreach through modern scientific research, contributing to the health of all humanity` 流畅衔接。",
-          "en": "As a treasure of Chinese civilization, Traditional Chinese Medicine has developed a distinctive theoretical system through millennia of clinical practice, and is now accelerating its global outreach through modern scientific research, contributing to the health of all humanity."
-        }
-      ]
-    },
-    {
-      "id": "08_社会治理人口与青年责任",
-      "index": 8,
+      "stableId": 8,
       "shortTitle": "社会治理人口与青年责任",
-      "title": "主题 08：社会治理、人口变化与青年责任（Civic Responsibility & Aging）",
-      "heat": "★★★★★（2026.6 刚刚命中“青年社会责任感”，2023.12 命中“老年人继续贡献社会”，与乡村振兴/银发经济翻译强联动）",
+      "title": "主题 05：社会治理、人口变化与青年责任（Civic Responsibility & Aging）",
+      "heat": "★★★★★（考频第 5 · 近 6 年 4 次命中｜⭐ 押题预测 85%：近年上升最快，写作+翻译强联动）",
+      "examHits": "近6年4次",
+      "predictProb": "85%",
+      "predictTag": "⭐ 强势上升赛道",
+      "predictTier": "mid",
+      "predictNote": "2023–2026 接连命中青年社会责任感、实现自我价值与银发群体价值，下场重点押题：青年公共参与、社区公益服务与积极应对老龄化。",
       "trends": [
         "* **近 5 年真题映射**：",
         "* `2026.6`：*In an era of rapid social development, it is vitally important to enhance young people's sense of responsibility.*（提升年轻人的社会责任感）",
@@ -3491,11 +2459,1097 @@
       ]
     },
     {
+      "id": "06_心理健康与现代生活",
+      "index": 6,
+      "stableId": 5,
+      "shortTitle": "心理健康与现代生活",
+      "title": "主题 06：心理健康、压力管理与现代生活（Mental Well-being & Lifestyle）",
+      "heat": "★★★★☆（考频第 6 · 空窗 3 年强反弹｜⚡ 押题预测 84%：轮动回归重点黑马！）",
+      "examHits": "空窗3年",
+      "predictProb": "84%",
+      "predictTag": "⚡ 轮动反弹押题",
+      "predictTier": "surge",
+      "predictNote": "距 2023.6 直接考查“心理健康”已间隔 3 年，而大学生情绪内耗、数字过载与工作生活平衡社会关注度居高不下，属于高概率轮动回归赛道！",
+      "trends": [
+        "* **近 5 年真题映射**：",
+        "* `2023.6`：心理健康与身体健康同等重要，分析影响心理健康的因素与维护方式（*Mental well-being is as important as physical health*）。",
+        "* **高潜命题切入点**：",
+        "1. **心理健康与情绪韧性**：如何正视焦虑与抑郁情绪、消除心理求助污名化。",
+        "2. **快节奏生活与工作/学业—生活平衡（Work-Life Balance）**：拒绝过度“内卷”与慢性倦怠（Burnout）。",
+        "3. **现代孤独感与“数字排毒”（Digital Detox）**：社交媒体越多，为何内心反而越焦虑孤独。",
+        "4. **体育锻炼、睡眠与日常微习惯**：以规律生活和运动反哺精神健康。",
+        "---"
+      ],
+      "collocations": [
+        {
+          "id": "t05_c01",
+          "en": "mental / psychological well-being",
+          "zh": "心理健康 / 心理福祉",
+          "ex": "Safeguarding psychological well-being is just as vital as physical fitness."
+        },
+        {
+          "id": "t05_c02",
+          "en": "chronic stress / academic burnout",
+          "zh": "长期压力 / 学业倦怠",
+          "ex": "Relentless competition frequently precipitates chronic stress and burnout."
+        },
+        {
+          "id": "t05_c03",
+          "en": "emotional resilience",
+          "zh": "情绪韧性 / 抗压复原力",
+          "ex": "Supportive friendships play a decisive role in building emotional resilience."
+        },
+        {
+          "id": "t05_c04",
+          "en": "fast-paced urban lifestyle",
+          "zh": "快节奏都市生活方式",
+          "ex": "Immersed in a fast-paced urban lifestyle, few people pause for quiet reflection."
+        },
+        {
+          "id": "t05_c05",
+          "en": "work-life balance",
+          "zh": "工作与生活平衡",
+          "ex": "Sustainable productivity depends on maintaining a healthy work-life balance."
+        },
+        {
+          "id": "t05_c06",
+          "en": "destigmatize mental health care",
+          "zh": "消除心理求助的污名化",
+          "ex": "Public education is essential to destigmatize professional counseling."
+        },
+        {
+          "id": "t05_c07",
+          "en": "constant upward social comparison",
+          "zh": "持续的向上社会攀比",
+          "ex": "Curated social feeds fuel constant upward social comparison and self-doubt."
+        },
+        {
+          "id": "t05_c08",
+          "en": "digital detox / deliberate unplugging",
+          "zh": "数字排毒 / 刻意断网休整",
+          "ex": "Practicing periodic digital detox helps restore calm and cognitive clarity."
+        },
+        {
+          "id": "t05_c09",
+          "en": "seek professional counseling",
+          "zh": "寻求专业心理咨询",
+          "ex": "Universities should encourage distressed students to seek professional counseling early."
+        },
+        {
+          "id": "t05_c10",
+          "en": "sleep deprivation",
+          "zh": "睡眠剥夺 / 长期熬夜缺觉",
+          "ex": "Habitual sleep deprivation quietly impairs mood regulation and memory."
+        },
+        {
+          "id": "t05_c11",
+          "en": "hyper-competitive culture / involution",
+          "zh": "过度竞争文化 / 内卷",
+          "ex": "A hyper-competitive culture often confuses exhaustion with genuine achievement."
+        },
+        {
+          "id": "t05_c12",
+          "en": "mindfulness and physical exercise",
+          "zh": "正念与体育锻炼",
+          "ex": "Regular physical exercise serves as a natural buffer against anxiety."
+        },
+        {
+          "id": "t05_c13",
+          "en": "emotional exhaustion",
+          "zh": "情绪耗竭",
+          "ex": "Ignoring early warning signs of stress can escalate into severe emotional exhaustion."
+        },
+        {
+          "id": "t05_c14",
+          "en": "sustain inner equilibrium",
+          "zh": "保持内心平衡",
+          "ex": "Quiet hobbies enable busy adults to sustain inner equilibrium."
+        },
+        {
+          "id": "t05_c15",
+          "en": "social isolation / modern loneliness",
+          "zh": "社会孤立 / 现代孤独感",
+          "ex": "Despite hyper-connectivity, modern loneliness has emerged as a quiet epidemic."
+        },
+        {
+          "id": "t05_c16",
+          "en": "unrealistic perfectionism",
+          "zh": "不切实际的完美主义",
+          "ex": "Unrealistic perfectionism magnifies minor setbacks into paralyzing shame."
+        },
+        {
+          "id": "t05_c17",
+          "en": "restorative leisure",
+          "zh": "修复身心的休闲活动",
+          "ex": "Outdoor walks offer restorative leisure far superior to endless screen scrolling."
+        },
+        {
+          "id": "t05_c18",
+          "en": "preventive mental healthcare",
+          "zh": "预防性心理保健",
+          "ex": "Campuses must invest in preventive mental healthcare rather than crisis intervention alone."
+        },
+        {
+          "id": "t05_c19",
+          "en": "alleviate psychological strain",
+          "zh": "缓解心理负荷/紧张",
+          "ex": "Openly confiding in trusted peers can markedly alleviate psychological strain."
+        },
+        {
+          "id": "t05_c20",
+          "en": "quality of life / life satisfaction",
+          "zh": "生活质量 / 生活满意度",
+          "ex": "True progress should be measured not merely by output, but by overall life satisfaction."
+        },
+        {
+          "id": "t05_c21",
+          "en": "buffer against adversity",
+          "zh": "缓冲逆境带来的冲击",
+          "ex": "A strong support network acts as a vital buffer against adversity."
+        }
+      ],
+      "arguments": [
+        {
+          "dimension": "核心价值 / 正面意义",
+          "points": [
+            "1. **身心一体、互为基石**：心理健康直接影响免疫系统、专注力与决策质量，没有健全心态，再高的成绩也难以为继（*mental stability underpins both physical vigor and sustained performance*）。",
+            "2. **提升幸福感与社会创造力**：松弛而专注的状态比高压焦虑更能孕育持久创造力与健康人际关系（*calm focus outlasts anxious overwork*）。"
+          ]
+        },
+        {
+          "dimension": "深层原因（为何现代人压力大）",
+          "points": [
+            "1. **外部高压与不确定性**：升学、就业与经济节奏加快，让年轻人长期处于高负荷竞争中（*relentless performance pressure and uncertainty*）。",
+            "2. **数字超载与攀比放大**：24 小时在线工作/学习打破休息边界，社交媒体展示的“精修人生”不断制造相对剥夺感与焦虑（*always-on connectivity and curated peer comparison*）。"
+          ]
+        },
+        {
+          "dimension": "潜在隐忧 / 认知误区",
+          "points": [
+            "1. **把焦虑当成“矫情”或软弱**：社会对心理困扰的偏见导致许多人讳疾忌医，小压力拖成严重危机（*stigma delays timely support*）。",
+            "2. **“报复性熬夜/刷屏”伪减压**：靠通宵刷短视频宣泄压力只会加剧多巴胺透支与次日疲惫（*passive escapism worsens fatigue rather than restoring energy*）。"
+          ]
+        },
+        {
+          "dimension": "多主体落地对策",
+          "points": [
+            "1. **个人层面**：保障睡眠与规律运动、设置每日离线时段、接纳不完美、主动向亲友或咨询师倾诉。",
+            "2. **高校与社会层面**：完善隐私友善的心理咨询服务、倡导健康评价机制、普及心理健康科普以破除污名。",
+            "---"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "t05_s01",
+          "tag": "身心同等重要破题",
+          "en": "Long overshadowed by visible physical ailments, mental well-being is finally gaining recognition as an equally foundational pillar of a fulfilling life.",
+          "zh": "长期被显性身体疾病所掩盖的心理健康，如今终于逐渐被公认为充实生活中同等重要的基石。",
+          "note": "过去分词 `Long overshadowed by...` 开头极其惊艳。"
+        },
+        {
+          "id": "t05_s02",
+          "tag": "高压与节奏分析",
+          "en": "Immersed in a fast-paced, hyper-competitive environment, contemporary college students frequently mistake relentless busyness for meaningful progress.",
+          "zh": "身处快节奏、高度竞争的环境之中，当代大学生常把永不停歇的忙碌误认为有意义的进步。",
+          "note": "`mistake relentless busyness for meaningful progress` 切中要害，极富洞察力。"
+        },
+        {
+          "id": "t05_s03",
+          "tag": "社交媒体的隐性心理代价",
+          "en": "Constant exposure to carefully curated snapshots of others' achievements subtly breeds chronic inadequacy and erodes quiet contentment.",
+          "zh": "持续接触他人精心修饰的成就片段，会悄然滋生长期的自我否定感，并侵蚀内心的平和满足。",
+          "note": "`carefully curated snapshots` + `subtly breeds chronic inadequacy` 高分学术表达。"
+        },
+        {
+          "id": "t05_s04",
+          "tag": "伪放松的陷阱",
+          "en": "Turning to late-night scrolling in search of relief often backfires, trading restorative sleep for fragmented attention and heightened next-day fatigue.",
+          "zh": "试图通过深夜刷屏寻求慰藉往往适得其反，以修复身心的睡眠为代价，换来支离破碎的注意力和次日加剧的疲惫。",
+          "note": "`backfire` + `trading A for B` 精准描述现代“报复性熬夜”！"
+        },
+        {
+          "id": "t05_s05",
+          "tag": "让步反驳 ★14分核心句",
+          "en": "Admittedly, moderate pressure can sharpen focus and motivate excellence; yet when strain becomes chronic and unrelieved, it ceases to inspire and begins to dismantle both health and creativity.",
+          "zh": "诚然，适度压力能够聚焦注意力并激发卓越表现；然而当紧张变为长期且无处释放的负荷时，它便不再带来激励，而是开始瓦解健康与创造力。",
+          "note": "辨析“适度压力 vs 长期耗竭”，思辨极其成熟。"
+        },
+        {
+          "id": "t05_s06",
+          "tag": "消除心理求助污名化",
+          "en": "Seeking professional counseling should be regarded not as a badge of weakness, but as a rational act of self-care comparable to consulting a physician for a physical injury.",
+          "zh": "寻求专业心理咨询不应被视为软弱的标签，而应被看作如同因外伤求医般理性的自我关照。",
+          "note": "`not as A, but as B comparable to...` 类比说理，说服力极强。"
+        },
+        {
+          "id": "t05_s07",
+          "tag": "精准举例",
+          "en": "A telling case in point is the growing number of campuses combining peer-support groups, accessible counseling centers, and evening sports clubs to help students decompress constructively.",
+          "zh": "一个极具说服力的例子是，越来越多高校正结合同伴互助小组、便捷心理咨询中心与夜间运动社团，帮助学生以建设性方式减压。",
+          "note": "`decompress constructively`（建设性减压）地道词伙。"
+        },
+        {
+          "id": "t05_s08",
+          "tag": "生活节奏与边界感",
+          "en": "Establishing clear boundaries between intense study and genuine rest is not an indulgence; rather, it is the prerequisite for long-term intellectual stamina.",
+          "zh": "在高强度学习与真正休息之间划清界限并非放纵，而是保持长期脑力耐力的前提。",
+          "note": "`not an indulgence; rather, it is the prerequisite for...` 句式铿锵有力。"
+        },
+        {
+          "id": "t05_s09",
+          "tag": "收尾升华",
+          "en": "Ultimately, only when society values emotional resilience as highly as academic or economic output can individuals thrive with both vigor and peace of mind.",
+          "zh": "归根结底，唯有社会将情绪韧性与学业或经济产出置于同等高度，个体才能兼得活力与内心安宁，蓬勃成长。",
+          "note": "`vigor and peace of mind` 收束优雅。"
+        }
+      ],
+      "evidence": [
+        {
+          "title": "有氧运动改善情绪的科学共识（适用于心理健康/生活方式）",
+          "text": "Neuroscience research consistently shows that even thirty minutes of brisk walking or jogging triggers mood-stabilizing neurochemicals, providing an accessible, side-effect-free antidote to daily anxiety."
+        },
+        {
+          "title": "“每周无屏半日”微习惯（适用于数字排毒/缓解倦怠）",
+          "text": "Young professionals who adopt a weekly \"unplugged afternoon\"—spending time reading paper books, cooking, or conversing face-to-face—commonly report sharper Monday concentration and lower emotional exhaustion."
+        },
+        {
+          "title": "校园心理服务前置化（适用于心理健康保障）",
+          "text": "By shifting from passive crisis hotlines to proactive workshops on stress management and sleep hygiene, progressive universities have markedly increased students' willingness to seek early support. ---"
+        }
+      ],
+      "essay": {
+        "prompt": "**模拟真题（2023.6 风格：Mental Well-being）**：\n*Directions: Write an essay on the importance of mental well-being, the main factors affecting it, and practical ways to maintain it.*",
+        "paragraphs": [
+          "Long overshadowed by visible physical ailments, mental well-being is now widely recognized as an equally essential foundation for a productive and fulfilling life. Far from being a private luxury, emotional stability shapes how effectively we learn, collaborate, and weather inevitable setbacks.",
+          "Yet maintaining psychological equilibrium has grown increasingly challenging in contemporary society. Foremost among the pressures is a hyper-competitive environment that often ties self-worth solely to grades, income, or external applause, leaving young adults vulnerable to chronic anxiety and burnout. Compounding this strain is an always-on digital lifestyle: constant exposure to curated highlights online fuels upward social comparison while encroaching on restorative sleep. Admittedly, moderate stress can sharpen motivation; yet when pressure persists without genuine recovery, it quietly erodes both physical health and creative vitality.",
+          "Safeguarding mental well-being therefore requires proactive care at both personal and institutional levels. Individuals should cultivate grounding routines—regular exercise, adequate sleep, periodic digital unplugging, and honest conversations with trusted friends—rather than relying on passive escapism. Meanwhile, universities and workplaces must destigmatize counseling and expand accessible support services. Ultimately, only by valuing inner resilience alongside external achievement can we build a genuinely healthy society."
+        ],
+        "wordCount": "201 words",
+        "dissection": [
+          "**首段（44词）**：紧扣“心理健康与身体健康同等重要”，用 `Far from being a private luxury` 点出其对学习、协作与抗挫的基础作用。",
+          "**主体段（97词）**：精准回应“影响因素”——外部高竞争评价体系 + 24小时数字生活与睡眠侵占，紧接 2 句**让步反驳**区分适度压力与长期耗竭，层层深入。",
+          "**尾段（60词）**：精准回应“维护方式”——个人建设性习惯（破折号列举四大微习惯）+ 高校与职场去污名化，201 词完美收官。"
+        ]
+      },
+      "translationTitle": "七、 顺手拿下六级翻译 · 健康中国与生活方式表达联动",
+      "translations": [
+        {
+          "id": "t05_tr01",
+          "zh": "健康中国战略",
+          "en": "Healthy China Initiative / strategy"
+        },
+        {
+          "id": "t05_tr02",
+          "zh": "全民健身",
+          "en": "nationwide fitness program / fitness for all"
+        },
+        {
+          "id": "t05_tr03",
+          "zh": "心理健康服务体系",
+          "en": "mental health service system"
+        },
+        {
+          "id": "t05_tr04",
+          "zh": "亚健康状态",
+          "en": "sub-health condition"
+        },
+        {
+          "id": "t05_tr05",
+          "zh": "太极拳与传统养生",
+          "en": "Tai Chi and traditional wellness practices"
+        },
+        {
+          "id": "t05_tr06",
+          "zh": "体育场馆与健身步道",
+          "en": "sports venues and fitness trails"
+        },
+        {
+          "id": "t05_tr07",
+          "zh": "均衡饮食与规律作息",
+          "en": "a balanced diet and regular daily routine"
+        },
+        {
+          "id": "t05_tr08",
+          "zh": "居民预期寿命",
+          "en": "average life expectancy of residents"
+        },
+        {
+          "id": "t05_tr09",
+          "zh": "医疗卫生体系",
+          "en": "healthcare / medical and health system"
+        },
+        {
+          "id": "t05_tr10",
+          "zh": "基层医疗服务",
+          "en": "primary / community healthcare services"
+        },
+        {
+          "id": "t05_tr11",
+          "zh": "休闲方式多元化",
+          "en": "diversification of leisure activities"
+        },
+        {
+          "id": "t05_tr12",
+          "zh": "户外运动热潮",
+          "en": "boom / surge in outdoor sports"
+        },
+        {
+          "id": "t05_tr13",
+          "zh": "预防为主",
+          "en": "prioritize prevention / put prevention first"
+        },
+        {
+          "id": "t05_tr14",
+          "zh": "身心健康",
+          "en": "physical and mental well-being"
+        }
+      ],
+      "translationDrills": [
+        {
+          "zh": "随着生活水平不断提高，越来越多中国人不再仅满足于物质富足，而是更加注重身心健康，积极参与慢跑、骑行、太极拳等多样化的健身活动。",
+          "analysis": "“随着……”用 `With` 伴随结构；“不再仅满足于……而是更加注重……”译为 `no longer content solely with..., are placing greater emphasis on...`；“积极参与……”降级为现在分词 `actively participating in...`。",
+          "en": "With living standards steadily rising, a growing number of Chinese people, no longer content solely with material abundance, are placing greater emphasis on physical and mental well-being, actively participating in diverse fitness activities such as jogging, cycling, and Tai Chi."
+        },
+        {
+          "zh": "为推进“健康中国”建设，各地不断完善社区健身设施与心理健康服务网络，努力让优质健康资源惠及更广泛的群众。",
+          "analysis": "目的状语 `To advance...` 开篇；“各地不断完善……”用现在完成进行时或现在完成时 `localities across the country have continuously upgraded...`；最后“努力让……惠及……”用分词短语 `striving to extend quality health resources to a broader public`。",
+          "en": "To advance the Healthy China Initiative, localities across the country have continuously upgraded community fitness facilities and mental health service networks, striving to extend quality health resources to a broader public."
+        }
+      ]
+    },
+    {
+      "id": "07_城市化环保与可持续发展",
+      "index": 7,
+      "stableId": 6,
+      "shortTitle": "城市化环保与可持续发展",
+      "title": "主题 07：城市化、环保与可持续发展（Urbanization, Nature & Sustainability）",
+      "heat": "★★★★★（考频第 7 · 近 6 年 3 次命中｜⭐ 押题预测 82%：生态保护 + 双碳翻译双热）",
+      "examHits": "近6年3次",
+      "predictProb": "82%",
+      "predictTag": "⭐ 译写双热赛道",
+      "predictTier": "mid",
+      "predictNote": "2021/2022/2026 周期性稳定命中城市化、低碳生活与亲近自然，且绿色低碳、新能源汽车与生态文明是六级段落翻译超级大热点。",
+      "trends": [
+        "* **近 5 年真题映射**：",
+        "* `2026.6`：*With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.*（城市化背景下培养对自然的热爱）",
+        "* **高潜命题切入点**：",
+        "1. **城市化与亲近自然**：钢筋水泥如何隔绝人与自然，亲近自然对身心治愈与环保意识的双向价值。",
+        "2. **绿色低碳生活方式**：个人日常选择（公共交通、减塑、节能、理性消费）如何汇聚为生态合力。",
+        "3. **经济发展与生态保护的辩证关系**：告别“先污染后治理”，迈向绿色高质量发展。",
+        "4. **气候变化与代际责任**：应对极端天气、保护生物多样性，守护子孙后代的宜居地球。",
+        "---"
+      ],
+      "collocations": [
+        {
+          "id": "t06_c01",
+          "en": "rapid urbanization",
+          "zh": "快速城市化",
+          "ex": "Rapid urbanization has lifted millions out of poverty while crowding out green space."
+        },
+        {
+          "id": "t06_c02",
+          "en": "urban dwellers / city residents",
+          "zh": "城市居民",
+          "ex": "Many urban dwellers spend days surrounded solely by glass, concrete, and screens."
+        },
+        {
+          "id": "t06_c03",
+          "en": "reconnect with the natural world",
+          "zh": "与自然界重新建立联结",
+          "ex": "Weekend hikes allow exhausted workers to reconnect with the natural world."
+        },
+        {
+          "id": "t06_c04",
+          "en": "nature-deficit disorder / ecological alienation",
+          "zh": "自然缺失症 / 与自然的疏离",
+          "ex": "Growing up indoors fosters ecological alienation among younger generations."
+        },
+        {
+          "id": "t06_c05",
+          "en": "restorative power of nature",
+          "zh": "大自然的疗愈力量",
+          "ex": "Empirical studies affirm the restorative power of green spaces on mental health."
+        },
+        {
+          "id": "t06_c06",
+          "en": "environmental stewardship",
+          "zh": "环境守护意识 / 生态责任感",
+          "ex": "Emotional attachment to nature nurtures lasting environmental stewardship."
+        },
+        {
+          "id": "t06_c07",
+          "en": "low-carbon lifestyle",
+          "zh": "低碳生活方式",
+          "ex": "Adopting a low-carbon lifestyle begins with mindful choices in transit and consumption."
+        },
+        {
+          "id": "t06_c08",
+          "en": "sustainable development",
+          "zh": "可持续发展",
+          "ex": "True prosperity aligns economic vitality with sustainable development."
+        },
+        {
+          "id": "t06_c09",
+          "en": "carbon footprint",
+          "zh": "碳足迹",
+          "ex": "Public transit networks help metropolitan commuters shrink their carbon footprint."
+        },
+        {
+          "id": "t06_c10",
+          "en": "ecological balance / biodiversity",
+          "zh": "生态平衡 / 生物多样性",
+          "ex": "Unchecked habitat loss threatens ecological balance and biodiversity."
+        },
+        {
+          "id": "t06_c11",
+          "en": "concrete jungle",
+          "zh": "钢筋水泥丛林",
+          "ex": "Pocket parks soften the rigidity of the modern concrete jungle."
+        },
+        {
+          "id": "t06_c12",
+          "en": "harmony between humanity and nature",
+          "zh": "人与自然和谐共生",
+          "ex": "Long-term resilience rests on harmony between humanity and nature."
+        },
+        {
+          "id": "t06_c13",
+          "en": "resource depletion",
+          "zh": "资源枯竭",
+          "ex": "Linear \"take-make-dispose\" consumption accelerates resource depletion."
+        },
+        {
+          "id": "t06_c14",
+          "en": "circular economy",
+          "zh": "循环经济",
+          "ex": "Transitioning toward a circular economy minimizes waste through reuse and recycling."
+        },
+        {
+          "id": "t06_c15",
+          "en": "extreme weather events",
+          "zh": "极端天气事件",
+          "ex": "Intensifying extreme weather events underscore the urgency of climate action."
+        },
+        {
+          "id": "t06_c16",
+          "en": "green infrastructure / urban greenways",
+          "zh": "绿色基础设施 / 城市绿道",
+          "ex": "Expanding urban greenways integrates ecological beauty into daily commutes."
+        },
+        {
+          "id": "t06_c17",
+          "en": "renewable energy transition",
+          "zh": "可再生能源转型",
+          "ex": "Accelerating the renewable energy transition reduces reliance on fossil fuels."
+        },
+        {
+          "id": "t06_c18",
+          "en": "intergenerational equity",
+          "zh": "代际公平",
+          "ex": "Environmental protection is fundamentally a question of intergenerational equity."
+        },
+        {
+          "id": "t06_c19",
+          "en": "greenwashing / superficial slogans",
+          "zh": "“漂绿”行为 / 表面口号",
+          "ex": "Meaningful progress requires enforceable action rather than superficial green slogans."
+        },
+        {
+          "id": "t06_c20",
+          "en": "conserve natural resources",
+          "zh": "节约自然资源",
+          "ex": "Small household habits collectively conserve vast natural resources."
+        },
+        {
+          "id": "t06_c21",
+          "en": "curb plastic pollution / single-use plastics",
+          "zh": "遏制塑料污染 / 一次性塑料",
+          "ex": "Bringing reusable bags and bottles directly helps curb single-use plastic waste."
+        }
+      ],
+      "arguments": [
+        {
+          "dimension": "核心价值 / 正面意义",
+          "points": [
+            "1. **身心疗愈与情绪修复**：绿地、森林和自然节律能显著缓解都市焦虑、恢复专注力与创造力（*alleviate urban stress and replenish cognitive energy*）。",
+            "2. **激发由衷的环保行动**：只有先爱上自然，环保才不再是冷冰冰的外部规定，而是发自内心的自觉守护（*affection for nature transforms abstract duty into genuine stewardship*）。"
+          ]
+        },
+        {
+          "dimension": "深层原因",
+          "points": [
+            "1. **都市扩张与室内化生活**：高楼、通勤与电子屏幕压缩了人们接触真实四季和动植物的机会（*concrete skylines and indoor screen routines erode direct contact with nature*）。",
+            "2. **粗放增长的生态反噬**：高耗能、一次性消费模式令气候异常与生态脆弱性直接威胁人类自身生存。"
+          ]
+        },
+        {
+          "dimension": "潜在隐忧 / 反面局限",
+          "points": [
+            "1. **短期经济便利 vs 长期生态成本**：绿色转型与低碳习惯在初期往往意味着更高投入或略微不便，容易引发拖延与敷衍。",
+            "2. **“无痕户外”缺失**：城市居民涌向自然若缺乏生态礼仪，乱丢垃圾或惊扰野生动物反而破坏栖息地（*unregulated ecotourism can harm fragile habitats*）。"
+          ]
+        },
+        {
+          "dimension": "多主体落地对策",
+          "points": [
+            "1. **个人层面**：践行“20分钟公园效应”、绿色出行、减少一次性消耗，并在亲近自然时坚持“无痕山林（Leave No Trace）”。",
+            "2. **城市与政府层面**：科学规划口袋公园、湿地与城市绿道，完善低碳交通与环保法规，强化自然美育。",
+            "---"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "t06_s01",
+          "tag": "承接首句 / 城市化与自然",
+          "en": "Surrounded by glass towers, artificial lighting, and nonstop digital alerts, modern city dwellers risk drifting further away from the very natural ecosystems that sustain human life.",
+          "zh": "置身于玻璃幕墙、人造灯光与不间断的数字提醒之中，现代城市居民正面临与维系人类生命的自然生态系统渐行渐远的危险。",
+          "note": "具体意象并置 `glass towers, artificial lighting, and nonstop digital alerts`，画面感远超空泛的 `big cities`。"
+        },
+        {
+          "id": "t06_s02",
+          "tag": "自然对身心的疗愈作用",
+          "en": "Mounting evidence indicates that even brief immersion in green spaces lowers stress hormones, restores depleted attention, and fosters a quiet sense of perspective.",
+          "zh": "越来越多的证据表明，哪怕短暂置身绿地也能降低压力激素、恢复耗竭的注意力，并带来从容开阔的心境。",
+          "note": "`Mounting evidence indicates that...` + 三连精准动词 `lowers, restores, and fosters`。"
+        },
+        {
+          "id": "t06_s03",
+          "tag": "从热爱到守护的内在逻辑",
+          "en": "People rarely fight tirelessly to protect what they scarcely know; cultivating a sincere affection for nature is therefore the surest foundation for lifelong environmental stewardship.",
+          "zh": "人们很少会为自己几乎一无所知的事物竭力守护；因此，培养对自然的真挚热爱，才是终身环境守护最稳固的根基。",
+          "note": "极具哲学洞察力的因果金句，点透 2026.6 真题精髓！"
+        },
+        {
+          "id": "t06_s04",
+          "tag": "发展与保护的统一",
+          "en": "Economic vitality and ecological integrity are not zero-sum rivals; rather, a degraded environment inevitably undermines long-term prosperity and public health.",
+          "zh": "经济活力与生态完整并非零和对手；相反，恶化的环境终将反噬长远繁荣与公众健康。",
+          "note": "`not zero-sum rivals` 外刊政经经典词伙。"
+        },
+        {
+          "id": "t06_s05",
+          "tag": "让步反驳 ★14分核心句",
+          "en": "Admittedly, dense urban living offers unmatched convenience, career prospects, and cultural vibrancy; yet without accessible natural sanctuaries, the city risks becoming an exhausting arena that drains rather than nourishes its inhabitants.",
+          "zh": "诚然，高密度城市生活带来了无与伦比的便利、职业机遇与文化活力；然而若缺少触手可及的自然栖息空间，城市就可能沦为消耗而非滋养居民的疲惫场域。",
+          "note": "`drains rather than nourishes`（消耗而非滋养）对比极其精妙。"
+        },
+        {
+          "id": "t06_s06",
+          "tag": "低碳生活汇聚合力",
+          "en": "Modest as an individual's choice to commute by subway or refuse disposable packaging may appear, millions of such daily habits collectively translate into substantial reductions in carbon emissions.",
+          "zh": "个人选择乘地铁通勤或拒绝一次性包装看似微不足道，但数以百万计的此类日常习惯汇聚起来，就能转化为可观的碳减排成效。",
+          "note": "`Modest as... may appear` 倒装让步，专治“个人环保力量太渺小”的常见质疑。"
+        },
+        {
+          "id": "t06_s07",
+          "tag": "精准举例",
+          "en": "A telling case in point is the proliferation of \"pocket parks\" and riverside greenways across Chinese metropolises, which weave birdsong and seasonal foliage directly into residents' everyday routines.",
+          "zh": "一个颇具说服力的例子是中国大都市中蓬勃兴起的“口袋公园”与滨水绿道，它们将鸟鸣与四季草木直接编织进了居民的日常生活。",
+          "note": "`weave... directly into...` 优美且毫不做作。"
+        },
+        {
+          "id": "t06_s08",
+          "tag": "理性亲近自然 / 无痕理念",
+          "en": "Loving nature entails respecting its boundaries—embracing outdoor exploration while leaving habitats undisturbed and waste behind.",
+          "zh": "热爱自然意味着尊重它的边界——拥抱户外探索，同时不惊扰栖息地、不留下垃圾。",
+          "note": "破折号补充说明，体现高阶环保意识。"
+        },
+        {
+          "id": "t06_s09",
+          "tag": "收尾升华",
+          "en": "Ultimately, only when urban progress advances in harmony with the natural world can our cities remain livable, resilient, and inspiring for generations to come.",
+          "zh": "归根结底，唯有城市发展与自然界和谐同行，我们的城市才能为子孙后代保持宜居、韧性与生机。",
+          "note": "大气收尾，兼容城市化与可持续发展全类题目。"
+        }
+      ],
+      "evidence": [
+        {
+          "title": "“公园 20 分钟效应”（适用于城市化与亲近自然/心理健康）",
+          "text": "Public health findings popularized as the \"20-minute park effect\" demonstrate that spending even twenty unhurried minutes among trees—without checking a smartphone—measurably boosts mood and vitality."
+        },
+        {
+          "title": "共享单车与新能源汽车普及（适用于低碳生活方式）",
+          "text": "The widespread adoption of shared bicycles, expanding metro grids, and affordable electric vehicles across major cities proves that convenient green infrastructure makes low-carbon choices effortless for ordinary residents."
+        },
+        {
+          "title": "社区自然课堂与观鸟热（适用于培养年轻一代热爱自然）",
+          "text": "Urban birdwatching clubs and school rooftop gardens are quietly rekindling young people's curiosity about local ecosystems, transforming abstract textbook ecology into lived wonder. ---"
+        }
+      ],
+      "essay": {
+        "prompt": "**模拟真题（2026.6 真实风格给定首句）**：\n*Directions: Write an essay beginning with the sentence: \"With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.\"*",
+        "paragraphs": [
+          "**With the trend of urbanization, it is vitally important for city residents to develop a stronger love for nature.** As expanding skylines and screen-centered routines increasingly insulate urban dwellers from the rhythms of the natural world, rekindling this emotional bond has become crucial for both personal well-being and ecological sustainability.",
+          "Foremost among the benefits of loving nature is its irreplaceable restorative effect on mental and physical health. Mounting studies indicate that regular contact with green spaces relieves chronic urban stress, replenishes depleted focus, and encourages active outdoor living. Equally important, genuine affection for nature lays the emotional groundwork for environmental stewardship. People rarely defend what they scarcely experience; residents who cherish local rivers, birds, and trees are far more likely to embrace low-carbon habits and support conservation policies. Admittedly, metropolitan life offers extraordinary efficiency and cultural vitality; yet without a living connection to nature, cities risk draining the very human spirit they are meant to nurture.",
+          "Fostering this love calls for joint efforts. Urban planners should integrate pocket parks, wetlands, and greenways into dense neighborhoods, while individuals ought to step away from screens, explore local parks responsibly, and teach children to marvel at the living world. Ultimately, only by harmonizing urban growth with nature can we ensure a thriving, sustainable future."
+        ],
+        "wordCount": "210 words",
+        "dissection": [
+          "**首段（45词）**：原样承接 2026.6 真题首句 → 用 `insulate urban dwellers from the rhythms of the natural world` 切中现代都市病，引出“身心健康 + 生态可持续”双主线。",
+          "**主体段（109词）**：第一层“自然疗愈身心”，第二层“热爱催生环保守护（`People rarely defend what they scarcely experience`）”，最后用精炼**让步反驳**肯定都市便利的同时指出失去自然联结的深层隐忧。",
+          "**尾段（56词）**：城市规划者（口袋公园/湿地/绿道）+ 个体（放下屏幕、无痕亲近、自然启蒙）双主体落地，210 词节奏极佳。"
+        ]
+      },
+      "translationTitle": "七、 顺手拿下六级翻译 · 生态文明与绿色转型表达联动",
+      "translations": [
+        {
+          "id": "t06_tr01",
+          "zh": "生态文明建设",
+          "en": "building an ecological civilization"
+        },
+        {
+          "id": "t06_tr02",
+          "zh": "绿水青山就是金山银山",
+          "en": "lucid waters and lush mountains are invaluable assets"
+        },
+        {
+          "id": "t06_tr03",
+          "zh": "碳达峰、碳中和（双碳目标）",
+          "en": "peak carbon emissions and achieve carbon neutrality (dual carbon goals)"
+        },
+        {
+          "id": "t06_tr04",
+          "zh": "绿色低碳转型",
+          "en": "green and low-carbon transition"
+        },
+        {
+          "id": "t06_tr05",
+          "zh": "国家公园体系",
+          "en": "national park system"
+        },
+        {
+          "id": "t06_tr06",
+          "zh": "生物多样性保护",
+          "en": "biodiversity conservation"
+        },
+        {
+          "id": "t06_tr07",
+          "zh": "新能源汽车",
+          "en": "new energy vehicles (NEVs)"
+        },
+        {
+          "id": "t06_tr08",
+          "zh": "风电与光伏发电",
+          "en": "wind power and photovoltaic (solar) power"
+        },
+        {
+          "id": "t06_tr09",
+          "zh": "植树造林 / 退耕还林",
+          "en": "afforestation / returning farmland to forests"
+        },
+        {
+          "id": "t06_tr10",
+          "zh": "防沙治沙",
+          "en": "desertification control / sand control"
+        },
+        {
+          "id": "t06_tr11",
+          "zh": "垃圾分类与循环利用",
+          "en": "waste sorting and recycling"
+        },
+        {
+          "id": "t06_tr12",
+          "zh": "水土流失治理",
+          "en": "soil erosion control"
+        },
+        {
+          "id": "t06_tr13",
+          "zh": "人与自然和谐共生",
+          "en": "harmony between humanity and nature"
+        },
+        {
+          "id": "t06_tr14",
+          "zh": "污染防治攻坚战",
+          "en": "campaign / battle against pollution"
+        }
+      ],
+      "translationDrills": [
+        {
+          "zh": "中国坚持走生态优先、绿色发展之路，持续推进国家公园体系建设和荒漠化治理，使众多濒危野生动物的种群数量实现了稳步增长。",
+          "analysis": "“坚持走……之路”译为 `adheres to a path of...`；“持续推进……”降级为现在分词 `continuously advancing...`；“使……实现了稳步增长”用结果分词 `enabling the populations of numerous endangered wild species to achieve steady growth`。",
+          "en": "China adheres to a path of prioritizing ecology and pursuing green development, continuously advancing the construction of its national park system and desertification control, thereby enabling the populations of numerous endangered wild species to achieve steady growth."
+        },
+        {
+          "zh": "作为全球最大的可再生能源市场和设备制造国，中国不仅大幅降低了自身碳排放强度，也为世界各国应对气候变化提供了高性价比的绿色方案。",
+          "analysis": "首句用 `As the world's largest...`；主干使用 `not only... but also...`；“高性价比的绿色方案”地道表达为 `cost-effective green solutions`。",
+          "en": "As the world's largest renewable energy market and equipment manufacturer, China has not only substantially lowered its own carbon emission intensity, but also provided cost-effective green solutions for countries worldwide to tackle climate change."
+        }
+      ]
+    },
+    {
+      "id": "08_传统文化与全球化",
+      "index": 8,
+      "stableId": 7,
+      "shortTitle": "传统文化与全球化",
+      "title": "主题 08：传统文化、文化自信与全球化（Traditional Culture & Globalization）",
+      "heat": "★★★★★（考频第 8 · 翻译绝对第 1｜🏆 写作预测 78% / 翻译预测 98%：翻译必背榜首）",
+      "examHits": "翻译第1",
+      "predictProb": "写78%/译98%",
+      "predictTag": "🏆 翻译必背榜首",
+      "predictTier": "trans",
+      "predictNote": "2026.6 刚考传统文化与文化自信，写作呈轮考节奏；但六级段落翻译超 40% 篇目落在此域（非遗/节庆/工艺/中医药），务必当作翻译第 1 顺位拿下！",
+      "trends": [
+        "* **近 5 年真题映射**：",
+        "* `2026.6`：全球化背景下传统文化在培养年轻一代文化自信中的重要作用（*traditional culture and cultural confidence among the younger generation amid globalization*）。",
+        "* **六级翻译高频真题**：清明节、中秋节、茶文化、中医药、皮影戏、书法、景泰蓝、非物质文化遗产保护等几乎逢考必有。",
+        "* **高潜命题切入点**：",
+        "1. **全球化与文化认同**：在多元文化涌入的时代，为何传统文化不是“过时的包袱”，而是青年的精神锚点与自信源泉。",
+        "2. **创造性转化与创新性发展**：如何借助数字技术、文创设计与现代审美让非遗和传统工艺“活”在当下。",
+        "3. **文化自信 vs 狭隘排外**：真正的文化自信是开放包容、文明互鉴（*mutual learning among civilizations*），而非盲目自大。",
+        "---"
+      ],
+      "collocations": [
+        {
+          "id": "t07_c01",
+          "en": "cultural confidence / identity",
+          "zh": "文化自信 / 文化认同",
+          "ex": "Deep engagement with heritage nurtures genuine cultural confidence."
+        },
+        {
+          "id": "t07_c02",
+          "en": "intangible cultural heritage (ICH)",
+          "zh": "非物质文化遗产",
+          "ex": "Young artisans are bringing intangible cultural heritage into modern homes."
+        },
+        {
+          "id": "t07_c03",
+          "en": "blend tradition with modernity",
+          "zh": "将传统与现代巧妙融合",
+          "ex": "Successful cultural revival seeks to blend tradition with modernity."
+        },
+        {
+          "id": "t07_c04",
+          "en": "cultural homogenization",
+          "zh": "文化同质化（全球化负面趋势）",
+          "ex": "Preserving local roots serves as an antidote to cultural homogenization."
+        },
+        {
+          "id": "t07_c05",
+          "en": "creative transformation / revitalization",
+          "zh": "创造性转化 / 活化复兴",
+          "ex": "Digital storytelling has sparked a vibrant revitalization of ancient arts."
+        },
+        {
+          "id": "t07_c06",
+          "en": "mutual learning among civilizations",
+          "zh": "文明交流互鉴",
+          "ex": "True openness thrives on mutual learning among civilizations."
+        },
+        {
+          "id": "t07_c07",
+          "en": "time-honored craftsmanship",
+          "zh": "历史悠久的传统工艺",
+          "ex": "Time-honored craftsmanship embodies patience rarely seen in mass production."
+        },
+        {
+          "id": "t07_c08",
+          "en": "cultural roots / spiritual anchor",
+          "zh": "文化根脉 / 精神锚点",
+          "ex": "Amid rapid social change, heritage offers young people a steady spiritual anchor."
+        },
+        {
+          "id": "t07_c09",
+          "en": "narrow-minded parochialism / cultural insularity",
+          "zh": "狭隘的本位主义 / 文化封闭",
+          "ex": "Confidence must never be confused with cultural insularity."
+        },
+        {
+          "id": "t07_c10",
+          "en": "China-chic / Guochao aesthetics",
+          "zh": "国潮美学",
+          "ex": "The rise of China-chic design shows traditional motifs resonating with Gen Z."
+        },
+        {
+          "id": "t07_c11",
+          "en": "bridge generational divides",
+          "zh": "弥合代际文化鸿沟",
+          "ex": "Interactive museum exhibits help bridge generational divides."
+        },
+        {
+          "id": "t07_c12",
+          "en": "commercial overexploitation",
+          "zh": "过度商业化开发",
+          "ex": "Heritage sites must guard against commercial overexploitation that dilutes authenticity."
+        },
+        {
+          "id": "t07_c13",
+          "en": "passed down across generations",
+          "zh": "世代相传",
+          "ex": "Folk festivals carry shared memories passed down across generations."
+        },
+        {
+          "id": "t07_c14",
+          "en": "collective memory and values",
+          "zh": "集体记忆与价值观",
+          "ex": "Classical literature preserves a nation's collective memory and moral ethos."
+        },
+        {
+          "id": "t07_c15",
+          "en": "tell China's stories well",
+          "zh": "讲好中国故事",
+          "ex": "Bilingual young creators are uniquely equipped to tell China's stories vividly."
+        },
+        {
+          "id": "t07_c16",
+          "en": "superficial commercialization / kitsch",
+          "zh": "肤浅的商业包装",
+          "ex": "Revival falters when heritage is reduced to superficial commercialization."
+        },
+        {
+          "id": "t07_c17",
+          "en": "enduring philosophical wisdom",
+          "zh": "历久弥新的哲学智慧",
+          "ex": "Concepts like harmony and moderation reflect enduring philosophical wisdom."
+        },
+        {
+          "id": "t07_c18",
+          "en": "foster cross-cultural empathy",
+          "zh": "增进跨文化共情",
+          "ex": "Translated literature and cinema foster cross-cultural empathy worldwide."
+        },
+        {
+          "id": "t07_c19",
+          "en": "preserve authenticity while embracing innovation",
+          "zh": "守正创新（保持本真同时拥抱创新）",
+          "ex": "The key lies in preserving authenticity while embracing contemporary innovation."
+        },
+        {
+          "id": "t07_c20",
+          "en": "breathe new life into",
+          "zh": "为……注入新生命力",
+          "ex": "Short-form documentaries have breathed new life into endangered folk operas."
+        },
+        {
+          "id": "t07_c21",
+          "en": "shared human heritage",
+          "zh": "人类共同文化遗产",
+          "ex": "Every distinctive tradition enriches shared human heritage."
+        }
+      ],
+      "arguments": [
+        {
+          "dimension": "核心价值 / 正面意义",
+          "points": [
+            "1. **筑牢身份认同与精神底气**：在全球化浪潮中，传统文化帮助青年回答“我们从何而来”，抵御文化虚无感与审美趋同（*anchor personal identity against global homogenization*）。",
+            "2. **提供当代生活智慧与跨文化桥梁**：传统哲学中的“和而不同”“天人合一”与精湛美学，既能丰富现代精神生活，也能成为平等对话世界的名片（*serve as a bridge for respectful global dialogue*）。"
+          ]
+        },
+        {
+          "dimension": "深层原因",
+          "points": [
+            "1. **快节奏现代生活引发的“寻根”渴望**：工业标准化与碎片信息让年轻人重新向往有温度、有故事的手作、茶道、节庆与古典美学。",
+            "2. **数字媒介降低接触门槛**：博物馆数字化、国风文创、沉浸式演艺打破了传统文化“高冷陈旧”的刻板印象。"
+          ]
+        },
+        {
+          "dimension": "潜在隐忧 / 反面局限",
+          "points": [
+            "1. **过度商业化与符号拼贴**：只借“国潮”外壳营销而忽视内在精神与品质，反而透支大众好感（*superficial branding risks diluting cultural depth*）。",
+            "2. **走向盲目排外或固步自封**：把文化自信曲解为拒绝吸收外来优秀成果，违背中华文明历来开放包容的传统。"
+          ]
+        },
+        {
+          "dimension": "多主体落地对策",
+          "points": [
+            "1. **青年层面**：从走马观花转向深度体验与经典阅读，善用新媒体和外语能力做理性、有温度的文化传播者。",
+            "2. **社会与教育层面**：推进“守正创新”，完善非遗传承人保障机制，推动传统美学自然融入校园教育与公共空间。",
+            "---"
+          ]
+        }
+      ],
+      "sentences": [
+        {
+          "id": "t07_s01",
+          "tag": "全球化与文化认同破题",
+          "en": "In an increasingly interconnected world threatened by cultural homogenization, traditional heritage provides the younger generation with an indispensable anchor of identity and self-assurance.",
+          "zh": "在一个日益互联、面临文化同质化威胁的世界里，传统文化遗产为年轻一代提供了不可或缺的身份认同与自信锚点。",
+          "note": "`threatened by cultural homogenization` + `an indispensable anchor of identity`，精准高端。"
+        },
+        {
+          "id": "t07_s02",
+          "tag": "文化自信的真正内涵",
+          "en": "Genuine cultural confidence stems not from blind pride or isolation, but from a clear-eyed appreciation of one's own roots paired with openness to other civilizations.",
+          "zh": "真正的文化自信并非源于盲目自大或闭关自守，而是源于对自身根脉的清醒珍视与对其他文明的开放包容。",
+          "note": "`not from A, but from B paired with C` 极佳的辩证界定句！"
+        },
+        {
+          "id": "t07_s03",
+          "tag": "传统不是陈旧包袱，而是活水资源",
+          "en": "Far from being a relic confined to dusty museum shelves, traditional culture remains a living reservoir of aesthetic refinement and philosophical wisdom.",
+          "zh": "传统文化绝非局限于尘封博物馆展柜中的遗物，而是蕴藏着美学格调与哲学智慧的活水宝库。",
+          "note": "`Far from being a relic confined to...` 形象有力。"
+        },
+        {
+          "id": "t07_s04",
+          "tag": "守正创新：科技赋能活化",
+          "en": "By fusing time-honored craftsmanship with digital storytelling and contemporary design, young creators have transformed once-distant traditions into vibrant elements of everyday life.",
+          "zh": "通过将历史悠久的传统工艺与数字叙事及当代设计相融合，年轻创作者已将昔日遥远的传统转化为日常生活的鲜活元素。",
+          "note": "`fuse A with B` + `transform... into...` 完美描述文创与国潮。"
+        },
+        {
+          "id": "t07_s05",
+          "tag": "让步反驳 ★14分核心句",
+          "en": "Admittedly, adapting ancient traditions for modern audiences carries the risk of superficial commercialization; yet refusing to evolve altogether is an even faster route to cultural irrelevance.",
+          "zh": "诚然，让古老传统适应现代受众存在流于肤浅商业化的风险；然而完全拒绝演变，只会以更快的速度让文化走向无人问津。",
+          "note": "一句话精准拿捏“商业化风险 vs 固步自封”的张力！"
+        },
+        {
+          "id": "t07_s06",
+          "tag": "文明互鉴的全球视角",
+          "en": "A nation's cultural heritage gains its fullest vitality not when guarded behind closed walls, but when shared confidently in equal dialogue with the wider world.",
+          "zh": "一国的文化遗产并非在高墙之内固守时最具生命力，而是在与更广阔世界平等对话、自信分享时绽放光彩。",
+          "note": "`not when..., but when...` 节奏铿锵。"
+        },
+        {
+          "id": "t07_s07",
+          "tag": "精准举例",
+          "en": "A telling case in point is how museum digital collections, classical dance performances, and modernized traditional crafts have captured the imagination of Chinese undergraduates, turning heritage appreciation into a spontaneous lifestyle trend.",
+          "zh": "一个颇具说服力的例子是，博物馆数字藏品、古典舞演出与现代化的传统手工艺如何俘获了中国大学生的想象力，使欣赏传统成为一种自发的生活潮流。",
+          "note": "`captured the imagination of` 极其地道的英语习惯搭配。"
+        },
+        {
+          "id": "t07_s08",
+          "tag": "落地路径：深度理解 + 国际表达",
+          "en": "Sustaining this momentum requires moving beyond fleeting visual trends toward deeper historical literacy, while empowering young bilingual voices to communicate traditional values with nuance and authenticity.",
+          "zh": "延续这一势头需要超越昙花一现的视觉风潮、走向更深厚的历史素养，同时赋能掌握双语的青年群体，以细腻真实的方式传递传统价值。",
+          "note": "`fleeting visual trends` vs `deeper historical literacy` 精准对比。"
+        },
+        {
+          "id": "t07_s09",
+          "tag": "收尾升华",
+          "en": "Ultimately, only by honoring our cultural roots while embracing open-minded innovation can the younger generation carry timeless wisdom forward into a globalized future.",
+          "zh": "归根结底，唯有在珍视文化根脉的同时拥抱开放创新，年轻一代才能将历久弥新的智慧带向全球化的未来。",
+          "note": "精准呼应 2026.6 传统文化与青年自信主题。"
+        }
+      ],
+      "evidence": [
+        {
+          "title": "博物馆数字化与沉浸式文创（适用于传统活化/青年文化自信）",
+          "text": "Major museums across China—from the Palace Museum to the Dunhuang Academy—have opened high-resolution digital archives and creative exhibitions, enabling millions of young viewers to experience millennia-old art interactively."
+        },
+        {
+          "title": "年轻非遗传承人借助短视频破圈（适用于非遗保护/创新传播）",
+          "text": "By documenting delicate processes such as bamboo weaving, lacquerware, and embroidery online, young craftspeople have not only secured sustainable livelihoods for endangered trades, but also inspired renewed public respect for patience and skill."
+        },
+        {
+          "title": "中国美学与文学作品出海（适用于全球化与文明互鉴）",
+          "text": "From animated films rooted in classic mythology to contemporary design blending traditional ink aesthetics with modern media, Chinese cultural works increasingly engage international audiences through universal human emotions. ---"
+        }
+      ],
+      "essay": {
+        "prompt": "**模拟真题（2026.6 真实风格：传统文化与文化自信）**：\n*Directions: Write an essay on the vital role of traditional culture in cultivating cultural confidence among the younger generation amid growing globalization.*",
+        "paragraphs": [
+          "Amid growing globalization and rapid cultural exchange, traditional culture plays a pivotal role in cultivating genuine cultural confidence among the younger generation. As globalized media increasingly blurs regional distinctions, reconnecting with one's own heritage has become essential for building a grounded sense of identity.",
+          "Foremost among the contributions of traditional culture is the spiritual anchor it provides. Millennia of classical literature, folk festivals, and philosophical wisdom—such as harmony in diversity and respect for nature—remind young people of the enduring values embedded in their collective memory. Equally important, modern creative adaptations have demonstrated that heritage is far from obsolete. From digital Dunhuang archives to contemporary designs inspired by time-honored craftsmanship, young creators are breathing new life into ancient aesthetics and sharing them confidently on the global stage. Admittedly, rapid popularization sometimes risks superficial commercialization; yet rather than shunning modern formats, the wiser path is to preserve cultural depth while embracing thoughtful innovation.",
+          "Nurturing lasting cultural confidence therefore requires both education and openness. Schools should foster deeper engagement with classical heritage, while young adults ought to approach traditions with critical curiosity—honoring their roots while engaging in respectful dialogue with other civilizations. Ultimately, only when heritage is lived, understood, and innovatively renewed can true cultural confidence flourish."
+        ],
+        "wordCount": "211 words",
+        "dissection": [
+          "**首段（44词）**：紧扣“全球化 + 传统文化 + 青年文化自信”，点明在全球媒介模糊地域差异的背景下，文化根脉是身份基石。",
+          "**主体段（111词）**：两层立论（精神锚点与哲学智慧 + 敦煌数字档案/手工艺创新活化走向世界）+ 精炼**让步反驳**（`Admittedly, rapid popularization sometimes risks superficial commercialization; yet...`），无懈可击。",
+          "**尾段（56词）**：教育深度参与 + 青年开放思辨与文明互鉴 + `Only when... can...` 升华收尾。"
+        ]
+      },
+      "translationTitle": "七、 顺手拿下六级翻译 · 非遗、节庆与中华文化超级热词库",
+      "translations": [
+        {
+          "id": "t07_tr01",
+          "zh": "清明节 / 端午节 / 中秋节",
+          "en": "Qingming Festival (Tomb-Sweeping Day) / Dragon Boat Festival / Mid-Autumn Festival"
+        },
+        {
+          "id": "t07_tr02",
+          "zh": "春节 / 贴春联 / 守岁",
+          "en": "Spring Festival / put up Spring Festival couplets / stay up on New Year's Eve"
+        },
+        {
+          "id": "t07_tr03",
+          "zh": "景泰蓝 / 青花瓷 / 刺绣",
+          "en": "cloisonné / blue-and-white porcelain / embroidery"
+        },
+        {
+          "id": "t07_tr04",
+          "zh": "皮影戏 / 剪纸 / 京剧",
+          "en": "shadow puppetry / paper-cutting / Peking Opera"
+        },
+        {
+          "id": "t07_tr05",
+          "zh": "四大发明",
+          "en": "the Four Great Inventions (papermaking, printing, gunpowder, compass)"
+        },
+        {
+          "id": "t07_tr06",
+          "zh": "丝绸之路",
+          "en": "the Silk Road"
+        },
+        {
+          "id": "t07_tr07",
+          "zh": "书法与水墨画",
+          "en": "calligraphy and ink-wash painting"
+        },
+        {
+          "id": "t07_tr08",
+          "zh": "中医药 / 针灸",
+          "en": "Traditional Chinese Medicine (TCM) / acupuncture"
+        },
+        {
+          "id": "t07_tr09",
+          "zh": "茶道 / 茶文化",
+          "en": "the art of tea / tea culture"
+        },
+        {
+          "id": "t07_tr10",
+          "zh": "古典园林",
+          "en": "classical Chinese gardens"
+        },
+        {
+          "id": "t07_tr11",
+          "zh": "文化瑰宝 / 璀璨明珠",
+          "en": "cultural treasure / radiant gem"
+        },
+        {
+          "id": "t07_tr12",
+          "zh": "源远流长、博大精深",
+          "en": "long-standing and profound"
+        },
+        {
+          "id": "t07_tr13",
+          "zh": "申遗成功 / 世界文化遗产",
+          "en": "be inscribed on the UNESCO World Heritage List"
+        },
+        {
+          "id": "t07_tr14",
+          "zh": "薪火相传",
+          "en": "pass the torch from generation to generation"
+        }
+      ],
+      "translationDrills": [
+        {
+          "zh": "清明节是中国最重要的传统节日之一，距今已有两千多年的历史。在这一天，人们不仅祭扫先人、寄托哀思，还会外出踏青，感受春日的勃勃生机。",
+          "analysis": "“距今已有两千多年的历史”用介词短语 `with a history of over 2,000 years` 或分词 `boasting...` 并入第一句；第二句用 `not only..., but also...` 串联两大习俗；“寄托哀思”意译为 `honor their ancestors and express remembrance`，“踏青”译为 `go on spring outings`。",
+          "en": "Qingming Festival is one of China's most important traditional festivals, boasting a history of over 2,000 years. On this day, people not only sweep tombs to honor their ancestors and express remembrance, but also go on spring outings to embrace the vibrant vitality of spring."
+        },
+        {
+          "zh": "作为中华文明的瑰宝，中医药在数千年的临床实践中形成了独特的理论体系，如今正借助现代科研手段加速走向世界，为全人类健康贡献力量。",
+          "analysis": "首句“作为……”介词开篇，主干 `has developed a distinctive theoretical system`；后半段“如今正借助……加速走向世界，为……贡献力量”用 `and is now accelerating its global outreach through modern scientific research, contributing to the health of all humanity` 流畅衔接。",
+          "en": "As a treasure of Chinese civilization, Traditional Chinese Medicine has developed a distinctive theoretical system through millennia of clinical practice, and is now accelerating its global outreach through modern scientific research, contributing to the health of all humanity."
+        }
+      ]
+    },
+    {
       "id": "09_经济消费与商业创新",
       "index": 9,
+      "stableId": 9,
       "shortTitle": "经济消费与商业创新",
       "title": "主题 09：经济消费、商业伦理与创新创业（Economy, Consumption & Innovation）",
-      "heat": "★★★★☆（2025.12 命中“创新精神与鼓励创新”，理性消费/数字经济/诚信商业亦是常青热点，与六级经济翻译高度重合）",
+      "heat": "★★★★☆（考频第 9 · 创新/消费轮考｜📌 押题预测 76%：理性消费与高质量发展翻译常客）",
+      "examHits": "轮考常青",
+      "predictProb": "76%",
+      "predictTag": "📌 创新消费常青",
+      "predictTier": "base",
+      "predictNote": "2025.12 命中创新精神，下场写作重点防范“大学生冲动消费 vs 理性消费”与商业诚信；经济/高铁/数字经济/跨境电商均为翻译高频。",
       "trends": [
         "* **近 5 年真题映射**：",
         "* `2025.12`：创新精神的重要性及如何鼓励创新（*the importance of innovation and measures to encourage it*）。",
@@ -3848,9 +3902,15 @@
     {
       "id": "10_名言哲理与万能思辨库",
       "index": 10,
+      "stableId": 10,
       "shortTitle": "名言哲理与万能思辨库",
       "title": "主题 10：名言哲理与万能思辨库（Quotes, Values & Universal Dialectics）",
-      "heat": "★★★★☆（2025.12 刚考“微笑是人与人之间最短的距离”，也是六级历年最容易让人“不知道写什么”的兜底保命模块！）",
+      "heat": "★★★★☆（考频第 10 · 突袭保命域｜🛡️ 押题预测 74%：防冷门名言突袭 + 全域思辨赋能）",
+      "examHits": "突袭兜底",
+      "predictProb": "74%",
+      "predictTag": "🛡️ 防突袭保命域",
+      "predictTier": "base",
+      "predictNote": "虽非每场必考（2025.12 刚考“微笑是最短距离”），但撞上最易无话可写；内含 6 大二元思辨母题，可直接给前 9 大主题提供 14 分深度论据。",
       "trends": [
         "* **典型真题与常考母题**：",
         "* `2025.12`：*A smile is the shortest distance between two people.*（微笑与善意沟通）",
@@ -4791,16 +4851,7 @@
     ],
     "outlines": [
       {
-        "topic": "1. 科技AI与数字素养",
-        "collocs": [
-          "digital literacy",
-          "information cocoons",
-          "cognitive offloading"
-        ],
-        "angle": "提效减负 vs 削弱深度思考与隐私风险 → 工具为人服务，需批判审视与监管边界"
-      },
-      {
-        "topic": "2. 独立学习与个人成长",
+        "topic": "1. 独立学习与个人成长（预测 96% · 考频第1）",
         "collocs": [
           "lifelong learning",
           "self-discipline",
@@ -4809,7 +4860,16 @@
         "angle": "知识半衰期缩短，课堂只能给起点 → 自主学习+夯实基础+心理韧性才是长期护城河"
       },
       {
-        "topic": "3. 大学教育与职业发展",
+        "topic": "2. 科技AI与数字素养（预测 95% · 头号风口）",
+        "collocs": [
+          "digital literacy",
+          "information cocoons",
+          "cognitive offloading"
+        ],
+        "angle": "提效减负 vs 削弱深度思考与隐私风险 → 工具为人服务，需批判审视与监管边界"
+      },
+      {
+        "topic": "3. 大学教育与职业发展（预测 92% · 连续高频）",
         "collocs": [
           "career readiness",
           "bridge theory and practice",
@@ -4818,7 +4878,7 @@
         "angle": "学历贬值与岗位迭代加速 → 结合专业基础、社会实践与软技能，实现知行合一"
       },
       {
-        "topic": "4. 人际沟通与团队亲情",
+        "topic": "4. 人际沟通与团队亲情（预测 86% · 稳定常考）",
         "collocs": [
           "constructive dialogue",
           "mutual respect",
@@ -4827,34 +4887,7 @@
         "angle": "个体边界增强但情感疏离加剧 → 求同存异的协作与真诚感恩是信任与成长的基石"
       },
       {
-        "topic": "5. 心理健康与现代生活",
-        "collocs": [
-          "emotional resilience",
-          "digital detox",
-          "work-life balance"
-        ],
-        "angle": "快节奏与信息过载透支身心 → 心理健康与体魄同等重要，需主动断联、运动与社会支持"
-      },
-      {
-        "topic": "6. 城市化环保与生态",
-        "collocs": [
-          "reconnect with nature",
-          "low-carbon lifestyle",
-          "ecological balance"
-        ],
-        "angle": "钢筋水泥隔绝自然、推高压力与碳排 → 亲近自然治愈身心，绿色习惯与制度并行"
-      },
-      {
-        "topic": "7. 传统文化与全球化",
-        "collocs": [
-          "cultural confidence",
-          "intangible cultural heritage",
-          "blend tradition with modernity"
-        ],
-        "angle": "全球化不是文化趋同 → 传统赋予身份认同，借数字创意活化传承并在互鉴中走向世界"
-      },
-      {
-        "topic": "8. 社会治理与青年责任",
+        "topic": "5. 社会治理与青年责任（预测 85% · 上升最快）",
         "collocs": [
           "civic responsibility",
           "silver economy",
@@ -4863,7 +4896,34 @@
         "angle": "社会进步依赖代际接力 → 青年担当破除利己冷漠，赋能银发群体经验再创造社会价值"
       },
       {
-        "topic": "9. 经济消费与商业创新",
+        "topic": "6. 心理健康与现代生活（预测 84% · ⚡轮动押题）",
+        "collocs": [
+          "emotional resilience",
+          "digital detox",
+          "work-life balance"
+        ],
+        "angle": "快节奏与信息过载透支身心 → 心理健康与体魄同等重要，需主动断联、运动与社会支持"
+      },
+      {
+        "topic": "7. 城市化环保与生态（预测 82% · 译写双热）",
+        "collocs": [
+          "reconnect with nature",
+          "low-carbon lifestyle",
+          "ecological balance"
+        ],
+        "angle": "钢筋水泥隔绝自然、推高压力与碳排 → 亲近自然治愈身心，绿色习惯与制度并行"
+      },
+      {
+        "topic": "8. 传统文化与全球化（写作78% / 翻译98%第1）",
+        "collocs": [
+          "cultural confidence",
+          "intangible cultural heritage",
+          "blend tradition with modernity"
+        ],
+        "angle": "全球化不是文化趋同 → 传统赋予身份认同，借数字创意活化传承并在互鉴中走向世界"
+      },
+      {
+        "topic": "9. 经济消费与商业创新（预测 76% · 创新消费）",
         "collocs": [
           "rational consumption",
           "corporate social responsibility",
@@ -4872,7 +4932,7 @@
         "angle": "消费主义制造焦虑，短视损害信任 → 理性消费回归实用，包容试错与诚信共筑创新生态"
       },
       {
-        "topic": "10. 名言哲理与思辨",
+        "topic": "10. 名言哲理与思辨（预测 74% · 防突袭兜底）",
         "collocs": [
           "timeless wisdom",
           "embrace setbacks",

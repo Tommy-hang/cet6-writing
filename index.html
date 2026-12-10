@@ -395,8 +395,18 @@
       border-color: var(--indigo); background: var(--indigo-soft);
       box-shadow: 0 6px 18px -10px color-mix(in srgb, var(--indigo) 45%, transparent);
     }
-    .topic-chip-top { display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-weight: 850; color: var(--indigo); }
+    .topic-chip-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; font-size: 11px; font-weight: 850; color: var(--indigo); }
+    .topic-chip-pred { font-size: 10.5px; font-weight: 800; padding: 1px 6px; border-radius: 999px; background: var(--terra-soft); color: var(--terra); white-space: nowrap; }
+    .topic-chip-pred.tier-mid { background: var(--indigo-soft); color: var(--indigo); }
+    .topic-chip-pred.tier-trans { background: var(--emerald-soft); color: var(--emerald); }
+    .topic-chip-pred.tier-base { background: var(--surface-2); color: var(--muted); }
     .topic-chip-name { font-size: 13.8px; font-weight: 800; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .topic-chip-sub { font-size: 11px; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+    .predict-callout {
+      margin-top: 8px; padding: 8px 12px; border-radius: 10px;
+      background: var(--terra-soft); border-left: 3px solid var(--terra);
+      font-size: calc(12.8px * var(--fs)); color: var(--text-2); line-height: 1.55;
+    }
 
     /* Sub-workspace Container */
     .studio-panel {
@@ -840,7 +850,7 @@
       <!-- Tablet-Friendly Compact Scrollable Topic Ribbon (+ Expand Grid Toggle) -->
       <div class="topic-selector-wrap">
         <div class="topic-sel-bar">
-          <span style="font-size:12.5px;font-weight:800;color:var(--muted);">十大高频主题（左右滑动快切）</span>
+          <span style="font-size:12.5px;font-weight:800;color:var(--muted);">十大主题 · 按近 6 年考频与下场押题预测排序（左右滑动快切）</span>
           <button class="act-btn" id="btn-toggle-topic-grid" style="min-height:30px;padding:3px 10px;">⊞ 展开十主题总览</button>
         </div>
         <div class="topic-strip" id="topic-strip"></div>
@@ -848,12 +858,14 @@
 
       <div class="studio-panel">
         <div class="studio-head">
-          <div>
-            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
-              <span class="pill pill-indigo" id="topic-badge">主题 01</span>
-              <span class="pill pill-amber" id="topic-heat">★★★★★</span>
+          <div style="flex:1;min-width:240px;">
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:5px;">
+              <span class="pill pill-indigo" id="topic-badge">TOP 01</span>
+              <span class="pill pill-terra" id="topic-predict-pill">预测 96%</span>
+              <span class="pill pill-amber" id="topic-heat">近6年7次</span>
             </div>
             <h2 class="studio-title" id="topic-title">加载中...</h2>
+            <div class="predict-callout" id="topic-predict-note" style="display:none;"></div>
           </div>
           <div style="display:flex;gap:7px;flex-wrap:wrap;">
             <button class="btn btn-terra btn-sm" id="btn-drill-this-topic">🎯 专刷本主题抽卡</button>
@@ -1399,12 +1411,12 @@
     document.querySelectorAll(".nav-tab, .bnav-btn").forEach(b => b.onclick = () => switchView(b.dataset.view));
     document.getElementById("brand-home").onclick = () => switchView("topics");
 
-    // Populate individual topic decks into Drill dropdown
+    // Populate individual topic decks into Drill dropdown (frequency-ranked)
     const topicGroup = document.getElementById("drill-topic-group");
     DATA.topics.forEach((t, idx) => {
       const opt = document.createElement("option");
       opt.value = `topic_${idx}`;
-      opt.textContent = `主题 ${String(t.index).padStart(2, "0")} · ${t.shortTitle}`;
+      opt.textContent = `TOP ${String(t.index).padStart(2, "0")} · ${t.shortTitle}${t.predictProb ? `（预测 ${t.predictProb}）` : ""}`;
       topicGroup.appendChild(opt);
     });
 
@@ -1433,14 +1445,16 @@
         const ids = [...t.collocations.map(x => x.id), ...t.sentences.map(x => x.id), ...t.translations.map(x => x.id)];
         const done = ids.filter(id => state.mastered[id]).length;
         const pct = ids.length ? Math.round(done / ids.length * 100) : 0;
+        const tierCls = t.predictTier === "high" || t.predictTier === "surge" ? "" : t.predictTier === "trans" ? "tier-trans" : t.predictTier === "base" ? "tier-base" : "tier-mid";
         const el = document.createElement("button");
         el.className = `topic-chip ${idx === curTopicIdx ? "active" : ""}`;
         el.innerHTML = `
           <div class="topic-chip-top">
-            <span>TOPIC ${String(t.index).padStart(2, "0")}</span>
-            <span>${pct}%</span>
+            <span>TOP ${String(t.index).padStart(2, "0")}</span>
+            <span class="topic-chip-pred ${tierCls}">${esc(t.predictProb ? `预测 ${t.predictProb}` : `${pct}%`)}</span>
           </div>
           <div class="topic-chip-name">${esc(t.shortTitle)}</div>
+          <div class="topic-chip-sub"><span>${esc(t.examHits || "")}</span><span>已背 ${pct}%</span></div>
           <div class="bar-track" style="height:5px;"><div class="bar-fill" style="width:${pct}%"></div></div>
         `;
         el.onclick = () => selectTopic(idx);
@@ -1489,10 +1503,18 @@
     function renderTopicStage() {
       const t = DATA.topics[curTopicIdx];
       if (!t) return;
-      document.getElementById("topic-badge").textContent = `主题 ${String(t.index).padStart(2, "0")}`;
-      document.getElementById("focus-topic-label").textContent = `主题 ${String(t.index).padStart(2, "0")} · ${t.shortTitle}`;
-      document.getElementById("topic-heat").textContent = t.heat.replace(/（.*）/, "").trim() || "★★★★★";
+      document.getElementById("topic-badge").textContent = `考频 TOP ${String(t.index).padStart(2, "0")}`;
+      document.getElementById("topic-predict-pill").textContent = `${t.predictTag || "核心预测"} · ${t.predictProb || ""}`;
+      document.getElementById("focus-topic-label").textContent = `TOP ${String(t.index).padStart(2, "0")} · ${t.shortTitle}`;
+      document.getElementById("topic-heat").textContent = `${t.examHits || "高频"} · ${(t.heat || "").replace(/（.*）/, "").trim() || "★★★★★"}`;
       document.getElementById("topic-title").textContent = t.title;
+      const pBox = document.getElementById("topic-predict-note");
+      if (t.predictNote) {
+        pBox.style.display = "block";
+        pBox.innerHTML = `<b>🎯 押题预测：</b>${esc(t.predictNote)}`;
+      } else {
+        pBox.style.display = "none";
+      }
 
       const stage = document.getElementById("topic-stage");
       stage.innerHTML = "";
@@ -1779,7 +1801,7 @@
 
         const dBox = document.getElementById("tr-drills");
         t.translationDrills.forEach((d, idx) => {
-          const draftKey = `td_${t.index}_${idx}`;
+          const draftKey = `td_${t.stableId || t.index}_${idx}`;
           const savedVal = (state.drafts && state.drafts[draftKey]) || "";
           const box = document.createElement("div");
           box.className = "trans-card";

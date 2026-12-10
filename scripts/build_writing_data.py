@@ -218,13 +218,45 @@ def parse_phrasebank_01(path: Path) -> dict:
     }
 
 
+# Stable legacy ID prefix map so reordering topics by exam frequency never breaks user localStorage progress
+LEGACY_ID_MAP = {
+    "科技AI与数字素养": 1,
+    "独立学习与个人成长": 2,
+    "大学教育与职业发展": 3,
+    "人际沟通与团队亲情": 4,
+    "心理健康与现代生活": 5,
+    "城市化环保与可持续发展": 6,
+    "传统文化与全球化": 7,
+    "社会治理人口与青年责任": 8,
+    "经济消费与商业创新": 9,
+    "名言哲理与万能思辨库": 10,
+}
+
+TOPIC_PREDICTION_META = {
+    "独立学习与个人成长": {"hits": "近6年7次", "prob": "96%", "tag": "🔥 必背头号基石", "tier": "high"},
+    "科技AI与数字素养": {"hits": "近6年5次", "prob": "95%", "tag": "🔥 时代头号风口", "tier": "high"},
+    "大学教育与职业发展": {"hits": "近6年5次", "prob": "92%", "tag": "🔥 连续高频命中", "tier": "high"},
+    "人际沟通与团队亲情": {"hits": "近6年5次", "prob": "86%", "tag": "⭐ 稳定高频赛道", "tier": "mid"},
+    "社会治理人口与青年责任": {"hits": "近6年4次", "prob": "85%", "tag": "⭐ 强势上升赛道", "tier": "mid"},
+    "心理健康与现代生活": {"hits": "空窗3年", "prob": "84%", "tag": "⚡ 轮动反弹押题", "tier": "surge"},
+    "城市化环保与可持续发展": {"hits": "近6年3次", "prob": "82%", "tag": "⭐ 译写双热赛道", "tier": "mid"},
+    "传统文化与全球化": {"hits": "翻译第1", "prob": "写78%/译98%", "tag": "🏆 翻译必背榜首", "tier": "trans"},
+    "经济消费与商业创新": {"hits": "轮考常青", "prob": "76%", "tag": "📌 创新消费常青", "tier": "base"},
+    "名言哲理与万能思辨库": {"hits": "突袭兜底", "prob": "74%", "tag": "🛡️ 防突袭保命域", "tier": "base"},
+}
+
+
 def parse_topic_file(path: Path, idx: int) -> dict:
     text = path.read_text(encoding="utf-8")
     title_m = re.search(r"^#\s+(.+)$", text, re.M)
     full_title = title_m.group(1).strip() if title_m else path.stem
     short_title = re.sub(r"^\d+_", "", path.stem)
+    stable_id_num = LEGACY_ID_MAP.get(short_title, idx)
+    pred_meta = TOPIC_PREDICTION_META.get(short_title, {"hits": "高频", "prob": "80%", "tag": "核心主题", "tier": "mid"})
     heat_m = re.search(r"\*\*命题热度\*\*：(.+)", text)
     heat = heat_m.group(1).strip() if heat_m else "★★★★★"
+    pred_m = re.search(r"\*\*下场押题预测\*\*：(.+)", text)
+    predict_note = pred_m.group(1).strip() if pred_m else ""
 
     secs = split_sections_h2(text)
     sec_map = {}
@@ -242,7 +274,7 @@ def parse_topic_file(path: Path, idx: int) -> dict:
     for ci, cols in enumerate(parse_table_rows(sec2_body)[1:], 1):
         if len(cols) >= 3:
             collocations.append({
-                "id": f"t{idx:02d}_c{ci:02d}",
+                "id": f"t{stable_id_num:02d}_c{ci:02d}",
                 "en": strip_bold_italic(cols[0]),
                 "zh": cols[1],
                 "ex": strip_bold_italic(cols[2]),
@@ -293,7 +325,7 @@ def parse_topic_file(path: Path, idx: int) -> dict:
                 zh = ln.strip("（）")
         if en:
             sentences.append({
-                "id": f"t{idx:02d}_s{len(sentences)+1:02d}",
+                "id": f"t{stable_id_num:02d}_s{len(sentences)+1:02d}",
                 "tag": tag,
                 "en": en,
                 "zh": zh,
@@ -352,7 +384,7 @@ def parse_topic_file(path: Path, idx: int) -> dict:
         for j in range(0, len(cols) - 1, 2):
             if cols[j] and cols[j + 1]:
                 trans_terms.append({
-                    "id": f"t{idx:02d}_tr{len(trans_terms)+1:02d}",
+                    "id": f"t{stable_id_num:02d}_tr{len(trans_terms)+1:02d}",
                     "zh": strip_bold_italic(cols[j]),
                     "en": strip_bold_italic(cols[j + 1]),
                 })
@@ -376,9 +408,15 @@ def parse_topic_file(path: Path, idx: int) -> dict:
     return {
         "id": path.stem,
         "index": idx,
+        "stableId": stable_id_num,
         "shortTitle": short_title,
         "title": full_title,
         "heat": heat,
+        "examHits": pred_meta["hits"],
+        "predictProb": pred_meta["prob"],
+        "predictTag": pred_meta["tag"],
+        "predictTier": pred_meta["tier"],
+        "predictNote": predict_note,
         "trends": trends,
         "collocations": collocations,
         "arguments": arguments,
