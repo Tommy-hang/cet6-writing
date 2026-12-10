@@ -2,7 +2,11 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="CET-6 写作" />
+  <meta name="theme-color" id="meta-theme-color" content="#faf8f5" />
   <title>CET-6 WritingStudio · 六级高分写作与翻译语料精背馆</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='%233730a3'/><stop offset='100%' stop-color='%23c2410c'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Georgia,serif' font-weight='700' font-size='28'>W6</text></svg>" />
   <style>
@@ -26,12 +30,45 @@
       --amber-soft: #fffbeb;
       --rose: #be123c;
       --rose-soft: #fff1f2;
+      --portal-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.11), rgba(124, 58, 237, 0.11));
+      --portal-border: rgba(37, 99, 235, 0.28);
+      --portal-text: #1d4ed8;
       --serif: Georgia, "Times New Roman", "Songti SC", serif;
-      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
       --mono: Consolas, "SFMono-Regular", monospace;
       --shadow: 0 12px 32px -14px rgba(28, 25, 23, 0.12);
       --radius: 16px;
+      --fs: 1;
+      --header-h: 58px;
+      --bottom-h: 64px;
     }
+
+    [data-theme="sepia"] {
+      --bg: #f3ead8;
+      --surface: #fbf6ea;
+      --surface-2: #ebe0ca;
+      --surface-3: #e2d4b8;
+      --border: #d8c8aa;
+      --text: #2a2117;
+      --text-2: #4c3d2d;
+      --muted: #786754;
+      --indigo: #312e81;
+      --indigo-soft: #e6e8f8;
+      --indigo-hover: #242166;
+      --terra: #b43c0c;
+      --terra-soft: #f9e8dc;
+      --emerald: #0a6d4d;
+      --emerald-soft: #dfefe8;
+      --amber: #a14c07;
+      --amber-soft: #f8e9cc;
+      --rose: #ad1237;
+      --rose-soft: #f8dfe4;
+      --portal-bg: linear-gradient(135deg, rgba(36, 82, 181, 0.12), rgba(109, 40, 217, 0.1));
+      --portal-border: rgba(36, 82, 181, 0.32);
+      --portal-text: #1e429f;
+      --shadow: 0 12px 30px -14px rgba(58, 41, 18, 0.16);
+    }
+
     [data-theme="dark"] {
       --bg: #0f1117;
       --surface: #171a23;
@@ -42,7 +79,7 @@
       --text-2: #d6d3cd;
       --muted: #9ca3af;
       --indigo: #818cf8;
-      --indigo-soft: rgba(129, 140, 248, 0.14);
+      --indigo-soft: rgba(129, 140, 248, 0.15);
       --indigo-hover: #6366f1;
       --terra: #fb923c;
       --terra-soft: rgba(251, 146, 60, 0.14);
@@ -52,83 +89,263 @@
       --amber-soft: rgba(251, 191, 36, 0.14);
       --rose: #fb7185;
       --rose-soft: rgba(251, 113, 133, 0.14);
+      --portal-bg: linear-gradient(135deg, rgba(96, 165, 250, 0.18), rgba(167, 139, 250, 0.16));
+      --portal-border: rgba(96, 165, 250, 0.35);
+      --portal-text: #bfdbfe;
       --shadow: 0 16px 38px -14px rgba(0, 0, 0, 0.6);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: var(--sans);
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
       min-height: 100vh;
-      transition: background 0.25s, color 0.25s;
+      min-height: 100dvh;
+      overflow-x: clip;
+      transition: background 0.24s ease, color 0.24s ease;
     }
 
-    /* Sticky Editorial Header */
+    button, a, input, select, label, textarea { touch-action: manipulation; }
+    button:active:not(:disabled) { transform: scale(0.97); }
+
+    /* ================= STICKY EDITORIAL HEADER ================= */
     header {
       position: sticky; top: 0; z-index: 60;
       background: color-mix(in srgb, var(--surface) 90%, transparent);
-      backdrop-filter: blur(14px);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid var(--border);
+      padding-top: env(safe-area-inset-top);
     }
     .nav-inner {
-      max-width: 1240px; margin: 0 auto; padding: 11px 20px;
-      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      max-width: 1240px; margin: 0 auto; padding: 9px 16px;
+      min-height: var(--header-h);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 17px; letter-spacing: -0.3px; }
+    .brand {
+      display: flex; align-items: center; gap: 9px; font-weight: 850; font-size: 16.5px;
+      letter-spacing: -0.3px; flex-shrink: 0; cursor: pointer;
+    }
     .brand-mark {
       background: linear-gradient(135deg, #3730a3, #c2410c);
       color: #fff; font-family: var(--serif); font-size: 13px; font-weight: 700;
       padding: 4px 10px; border-radius: 9px; letter-spacing: 0.4px;
     }
-    .nav-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+    .nav-tabs { display: flex; gap: 3px; align-items: center; }
     .nav-tab {
       border: 1px solid transparent; background: transparent; color: var(--muted);
-      padding: 7px 13px; border-radius: 10px; font-size: 13.5px; font-weight: 700;
-      cursor: pointer; transition: all 0.16s; display: inline-flex; align-items: center; gap: 5px;
+      padding: 7px 11px; border-radius: 10px; font-size: 13.5px; font-weight: 750;
+      cursor: pointer; transition: all 0.15s; display: inline-flex; align-items: center; gap: 5px;
+      white-space: nowrap;
     }
-    .nav-tab:hover { background: var(--surface-2); color: var(--text); }
     .nav-tab.active {
       background: var(--indigo-soft); color: var(--indigo);
       border-color: color-mix(in srgb, var(--indigo) 26%, transparent);
     }
     .badge-mini {
-      font-size: 11px; padding: 1px 6px; border-radius: 999px;
-      background: var(--terra-soft); color: var(--terra); font-weight: 800;
+      font-size: 10.5px; padding: 1px 6px; border-radius: 999px;
+      background: var(--terra-soft); color: var(--terra); font-weight: 850;
     }
-    .nav-actions { display: flex; gap: 7px; align-items: center; }
+    .nav-actions { display: flex; gap: 7px; align-items: center; flex-shrink: 0; }
+    .portal-btn {
+      background: var(--portal-bg);
+      border: 1px solid var(--portal-border);
+      color: var(--portal-text);
+      padding: 7px 12px; border-radius: 10px; font-size: 13px; font-weight: 800;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 5px;
+      white-space: nowrap; transition: all 0.15s; min-height: 36px;
+    }
+    .focus-toggle-btn {
+      border: 1px solid color-mix(in srgb, var(--indigo) 32%, var(--border));
+      background: var(--indigo-soft); color: var(--indigo);
+      padding: 7px 12px; border-radius: 10px; font-size: 13px; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; min-height: 36px; white-space: nowrap;
+      transition: all 0.15s;
+    }
     .icon-btn {
       border: 1px solid var(--border); background: var(--surface); color: var(--text);
-      padding: 6px 10px; border-radius: 9px; font-size: 12.5px; font-weight: 600;
+      padding: 7px 11px; border-radius: 10px; font-size: 13px; font-weight: 700;
       cursor: pointer; transition: all 0.15s; text-decoration: none;
-      display: inline-flex; align-items: center; gap: 4px;
+      display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+      min-height: 36px; white-space: nowrap;
     }
-    .icon-btn:hover { border-color: var(--indigo); color: var(--indigo); }
 
-    main { max-width: 1240px; margin: 0 auto; padding: 22px 20px 72px; }
-    .view { display: none; animation: fadeIn 0.22s ease; }
+    @media (hover: hover) {
+      .nav-tab:hover { background: var(--surface-2); color: var(--text); }
+      .icon-btn:hover { border-color: var(--indigo); color: var(--indigo); }
+      .portal-btn:hover { transform: translateY(-1px); filter: brightness(0.97); }
+      .focus-toggle-btn:hover { background: var(--indigo); color: #fff; }
+    }
+
+    /* ================= BOTTOM DOCK (TABLET PORTRAIT & MOBILE) ================= */
+    .bottom-nav {
+      display: none;
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 65;
+      background: color-mix(in srgb, var(--surface) 93%, transparent);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid var(--border);
+      padding: 5px 6px max(7px, env(safe-area-inset-bottom));
+      grid-template-columns: repeat(6, 1fr);
+      gap: 2px;
+    }
+    .bnav-btn {
+      border: none; background: transparent; color: var(--muted);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+      padding: 5px 2px; border-radius: 11px; cursor: pointer; font-size: 10.5px; font-weight: 750;
+      min-height: 48px; position: relative; transition: all 0.15s;
+    }
+    .bnav-btn .bnav-ico { font-size: 17px; line-height: 1.1; }
+    .bnav-btn.active { background: var(--indigo-soft); color: var(--indigo); }
+    .bnav-dot {
+      position: absolute; top: 3px; right: 6px;
+      font-size: 9.5px; padding: 0 5px; border-radius: 999px;
+      background: var(--terra); color: #fff; font-weight: 800; line-height: 15px;
+    }
+
+    /* ================= FOCUS MODE ================= */
+    .focus-top-line {
+      display: none; position: fixed; top: 0; left: 0; right: 0; height: 3.5px; z-index: 95;
+      background: color-mix(in srgb, var(--border) 60%, transparent);
+    }
+    .focus-top-line-fill {
+      height: 100%; width: 0%; background: linear-gradient(90deg, var(--indigo), var(--emerald));
+      transition: width 0.3s ease;
+    }
+    .focus-dock {
+      display: none;
+      position: fixed;
+      top: max(12px, env(safe-area-inset-top));
+      right: max(14px, env(safe-area-inset-right));
+      z-index: 90;
+      align-items: center; gap: 5px;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 7px;
+      box-shadow: 0 8px 28px -8px rgba(28, 25, 23, 0.24);
+    }
+    .focus-pill-btn {
+      border: none; background: transparent; color: var(--text-2);
+      padding: 6px 9px; border-radius: 999px; font-size: 12.5px; font-weight: 750;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 4px; min-height: 34px;
+    }
+    .focus-pill-btn.exit { background: var(--indigo); color: #fff; padding: 6px 13px; }
+    .focus-pill-btn.timer-on { background: var(--terra-soft); color: var(--terra); font-family: var(--mono); }
+
+    .focus-topic-bar {
+      display: none;
+      align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    body.focus-mode header,
+    body.focus-mode .bottom-nav,
+    body.focus-mode .hero-strip,
+    body.focus-mode .topic-selector-wrap,
+    body.focus-mode #drill-ctrl-bar,
+    body.focus-mode #btn-topic-focus,
+    body.focus-mode .kbd-hints {
+      display: none !important;
+    }
+    body.focus-mode .focus-dock { display: flex; }
+    body.focus-mode .focus-top-line { display: block; }
+    body.focus-mode #view-topics.active .focus-topic-bar { display: flex; }
+    body.focus-mode main {
+      max-width: 960px;
+      padding-top: max(62px, calc(env(safe-area-inset-top) + 54px));
+      padding-bottom: max(96px, calc(env(safe-area-inset-bottom) + 84px));
+    }
+    body.focus-mode .sticky-action-bar { bottom: max(12px, env(safe-area-inset-bottom)); }
+
+    /* ================= SETTINGS & TIMER SHEETS ================= */
+    .sheet-backdrop {
+      display: none; position: fixed; inset: 0; z-index: 120;
+      background: rgba(15, 17, 23, 0.44); backdrop-filter: blur(4px);
+      align-items: flex-start; justify-content: flex-end;
+      padding: max(16px, env(safe-area-inset-top)) 16px 16px;
+    }
+    .sheet-backdrop.open { display: flex; }
+    .sheet-panel {
+      width: min(380px, 100%);
+      max-height: calc(100dvh - 36px);
+      overflow-y: auto;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      box-shadow: 0 24px 56px -14px rgba(0, 0, 0, 0.34);
+      padding: 18px 20px 20px;
+      animation: sheetIn 0.18s ease;
+    }
+    @keyframes sheetIn { from { opacity: 0; transform: translateY(-8px) scale(0.98); } to { opacity: 1; transform: none; } }
+    .sheet-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px; }
+    .sheet-title { font-size: 16px; font-weight: 850; }
+    .sheet-sec { margin-bottom: 15px; padding-bottom: 14px; border-bottom: 1px solid var(--border); }
+    .sheet-sec:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+    .sheet-lbl { font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 8px; }
+    .seg-row { display: grid; gap: 6px; }
+    .seg-2 { grid-template-columns: repeat(2, 1fr); }
+    .seg-3 { grid-template-columns: repeat(3, 1fr); }
+    .seg-4 { grid-template-columns: repeat(4, 1fr); }
+    .seg-opt {
+      border: 1.5px solid var(--border); background: var(--surface-2); color: var(--text-2);
+      border-radius: 11px; padding: 9px 6px; font-size: 13px; font-weight: 750;
+      cursor: pointer; text-align: center; transition: all 0.15s; min-height: 40px;
+    }
+    .seg-opt.active { border-color: var(--indigo); background: var(--indigo-soft); color: var(--indigo); }
+
+    /* Floating Exam Timer Pill (shown when timer running & not in focus dock) */
+    .floating-timer {
+      display: none;
+      position: fixed;
+      left: 14px;
+      bottom: 84px;
+      z-index: 80;
+      align-items: center; gap: 8px;
+      background: color-mix(in srgb, var(--surface) 94%, transparent);
+      backdrop-filter: blur(14px);
+      border: 1.5px solid var(--terra);
+      border-radius: 999px;
+      padding: 6px 12px;
+      box-shadow: var(--shadow);
+      font-family: var(--mono);
+      font-weight: 850;
+      font-size: 14px;
+      color: var(--terra);
+      cursor: pointer;
+    }
+    .floating-timer.show { display: inline-flex; }
+    body.focus-mode .floating-timer { display: none !important; }
+
+    /* ================= MAIN CONTAINER ================= */
+    main { max-width: 1240px; margin: 0 auto; padding: 18px 18px 80px; }
+    .view { display: none; animation: fadeIn 0.2s ease; }
     .view.active { display: block; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 
     /* Shared UI primitives */
     .btn {
-      border: none; border-radius: 10px; padding: 9px 16px; font-size: 13.5px; font-weight: 700;
-      cursor: pointer; transition: all 0.15s; display: inline-flex; align-items: center; gap: 6px;
-      text-decoration: none;
+      border: none; border-radius: 11px; padding: 10px 16px; font-size: 13.5px; font-weight: 750;
+      cursor: pointer; transition: all 0.15s; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      text-decoration: none; min-height: 40px;
     }
     .btn-primary { background: var(--indigo); color: #fff; }
-    .btn-primary:hover { background: var(--indigo-hover); transform: translateY(-1px); }
     .btn-terra { background: var(--terra); color: #fff; }
-    .btn-terra:hover { opacity: 0.92; transform: translateY(-1px); }
     .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
-    .btn-outline:hover { border-color: var(--indigo); color: var(--indigo); }
-    .btn-sm { padding: 5px 11px; font-size: 12.5px; border-radius: 8px; }
-    .btn-xs { padding: 3px 8px; font-size: 12px; border-radius: 7px; }
+    .btn-sm { padding: 7px 12px; font-size: 13px; border-radius: 9px; min-height: 36px; }
+    .btn-xs { padding: 5px 10px; font-size: 12px; border-radius: 8px; min-height: 32px; }
+    @media (hover: hover) {
+      .btn-primary:hover { background: var(--indigo-hover); transform: translateY(-1px); }
+      .btn-terra:hover { opacity: 0.92; transform: translateY(-1px); }
+      .btn-outline:hover { border-color: var(--indigo); color: var(--indigo); }
+    }
 
     .pill {
       display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
-      font-size: 11.5px; font-weight: 700;
+      font-size: 11.5px; font-weight: 750;
     }
     .pill-indigo { background: var(--indigo-soft); color: var(--indigo); }
     .pill-terra { background: var(--terra-soft); color: var(--terra); }
@@ -143,132 +360,149 @@
     .hero-strip {
       background: linear-gradient(135deg, color-mix(in srgb, var(--indigo) 10%, var(--surface)), color-mix(in srgb, var(--terra) 8%, var(--surface)));
       border: 1px solid color-mix(in srgb, var(--indigo) 22%, var(--border));
-      border-radius: 20px; padding: 20px 24px; margin-bottom: 20px;
-      display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+      border-radius: 20px; padding: 18px 22px; margin-bottom: 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
     }
-    .hero-title { font-size: 21px; font-weight: 850; letter-spacing: -0.4px; }
+    .hero-title { font-size: 20px; font-weight: 850; letter-spacing: -0.4px; }
     .hero-sub { font-size: 13.5px; color: var(--text-2); margin-top: 3px; }
-    .kpi-row { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
-    .kpi { text-align: left; }
-    .kpi-num { font-size: 24px; font-weight: 850; line-height: 1.1; }
-    .kpi-lbl { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+    .kpi-row { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+    .kpi-num { font-size: 23px; font-weight: 850; line-height: 1.1; }
+    .kpi-lbl { font-size: 11.5px; color: var(--muted); font-weight: 700; }
 
-    /* Topic Selector Grid */
+    /* ================= TABLET-OPTIMIZED 10-TOPIC SELECTOR ================= */
+    .topic-selector-wrap { margin-bottom: 14px; }
+    .topic-sel-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px;
+    }
     .topic-strip {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
-      gap: 10px; margin-bottom: 20px;
+      display: flex; gap: 9px; overflow-x: auto; padding: 2px 2px 6px;
+      scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .topic-strip::-webkit-scrollbar { display: none; }
+    .topic-strip.expanded {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      overflow-x: visible;
     }
     .topic-chip {
       background: var(--surface); border: 1.5px solid var(--border); border-radius: 13px;
-      padding: 11px 13px; cursor: pointer; transition: all 0.16s; text-align: left;
+      padding: 10px 13px; cursor: pointer; transition: all 0.16s; text-align: left;
       display: flex; flex-direction: column; gap: 5px;
+      min-width: 175px; flex-shrink: 0; scroll-snap-align: start;
     }
-    .topic-chip:hover { border-color: var(--indigo); transform: translateY(-1px); }
+    .topic-strip.expanded .topic-chip { min-width: 0; }
     .topic-chip.active {
       border-color: var(--indigo); background: var(--indigo-soft);
       box-shadow: 0 6px 18px -10px color-mix(in srgb, var(--indigo) 45%, transparent);
     }
-    .topic-chip-top { display: flex; justify-content: space-between; align-items: center; font-size: 11.5px; font-weight: 800; color: var(--indigo); }
-    .topic-chip-name { font-size: 14px; font-weight: 800; color: var(--text); }
+    .topic-chip-top { display: flex; justify-content: space-between; align-items: center; font-size: 11px; font-weight: 850; color: var(--indigo); }
+    .topic-chip-name { font-size: 13.8px; font-weight: 800; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
     /* Sub-workspace Container */
     .studio-panel {
       background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
-      box-shadow: var(--shadow); padding: 22px 24px;
+      box-shadow: var(--shadow); padding: 20px 22px;
     }
     .studio-head {
-      display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; flex-wrap: wrap;
-      padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+      padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 14px;
     }
-    .studio-title { font-size: 20px; font-weight: 850; }
+    .studio-title { font-size: calc(19.5px * var(--fs)); font-weight: 850; line-height: 1.35; }
+
     .sub-tabs {
-      display: flex; gap: 6px; flex-wrap: wrap; background: var(--surface-2);
-      padding: 5px; border-radius: 12px; margin-bottom: 16px;
+      display: flex; gap: 5px; overflow-x: auto; background: var(--surface-2);
+      padding: 5px; border-radius: 13px; margin-bottom: 14px;
+      scrollbar-width: none; -webkit-overflow-scrolling: touch;
     }
+    .sub-tabs::-webkit-scrollbar { display: none; }
     .sub-tab {
-      border: none; background: transparent; color: var(--muted); padding: 7px 14px;
-      border-radius: 9px; font-size: 13.5px; font-weight: 700; cursor: pointer; transition: all 0.15s;
+      border: none; background: transparent; color: var(--muted); padding: 8px 14px;
+      border-radius: 9px; font-size: 13.5px; font-weight: 750; cursor: pointer; transition: all 0.15s;
+      white-space: nowrap; flex-shrink: 0; min-height: 36px;
     }
-    .sub-tab:hover { color: var(--text); }
-    .sub-tab.active { background: var(--surface); color: var(--indigo); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+    .sub-tab.active { background: var(--surface); color: var(--indigo); box-shadow: 0 2px 6px rgba(0,0,0,0.07); }
 
     /* Control / Filter Bar */
     .ctrl-bar {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
-      background: var(--surface-2); border-radius: 12px; padding: 10px 14px; margin-bottom: 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+      background: var(--surface-2); border-radius: 13px; padding: 10px 12px; margin-bottom: 14px;
     }
-    .ctrl-group { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-    .toggle-lbl {
-      font-size: 13px; font-weight: 600; color: var(--text-2);
-      display: inline-flex; align-items: center; gap: 5px; cursor: pointer; user-select: none;
+    .ctrl-group { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .toggle-pill {
+      border: 1px solid var(--border); background: var(--surface); color: var(--text-2);
+      padding: 6px 12px; border-radius: 999px; font-size: 12.8px; font-weight: 750;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 5px; min-height: 36px;
+      transition: all 0.15s; white-space: nowrap;
+    }
+    .toggle-pill.on {
+      background: var(--indigo-soft); color: var(--indigo);
+      border-color: color-mix(in srgb, var(--indigo) 38%, transparent);
     }
     .input-box, .select-box {
-      padding: 7px 12px; border-radius: 9px; border: 1px solid var(--border);
-      background: var(--surface); color: var(--text); font-size: 13.5px; outline: none;
+      padding: 8px 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 13.5px; outline: none; min-height: 38px;
     }
     .input-box:focus, .select-box:focus { border-color: var(--indigo); }
 
     /* Collocation Cards */
-    .colloc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+    .colloc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 12px; }
     .item-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 15px;
       padding: 15px 16px; transition: all 0.16s; position: relative;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 9px;
     }
-    .item-card:hover { border-color: color-mix(in srgb, var(--indigo) 55%, var(--border)); }
     .item-card.mastered { border-left: 4px solid var(--emerald); }
     .en-phrase {
-      font-family: var(--serif); font-size: 17px; font-weight: 700; color: var(--indigo);
-      line-height: 1.35;
+      font-family: var(--serif); font-size: calc(17.5px * var(--fs)); font-weight: 700; color: var(--indigo);
+      line-height: 1.38;
     }
-    .zh-meaning { font-size: 14px; font-weight: 700; color: var(--text); }
+    .zh-meaning { font-size: calc(14.5px * var(--fs)); font-weight: 750; color: var(--text); }
     .ex-line {
-      font-family: var(--serif); font-size: 14px; color: var(--text-2); font-style: italic;
-      background: var(--surface-2); padding: 8px 11px; border-radius: 9px; line-height: 1.55;
+      font-family: var(--serif); font-size: calc(14.5px * var(--fs)); color: var(--text-2); font-style: italic;
+      background: var(--surface-2); padding: 9px 12px; border-radius: 10px; line-height: 1.6;
     }
     .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 4px; flex-wrap: wrap; }
     .act-btn {
       border: 1px solid var(--border); background: var(--surface-2); color: var(--text-2);
-      padding: 3px 9px; border-radius: 7px; font-size: 12px; font-weight: 700; cursor: pointer;
-      transition: all 0.14s;
+      padding: 6px 11px; border-radius: 9px; font-size: 12.5px; font-weight: 750; cursor: pointer;
+      transition: all 0.14s; min-height: 34px; display: inline-flex; align-items: center; gap: 4px;
     }
-    .act-btn:hover { border-color: var(--indigo); color: var(--indigo); }
-    .act-btn.on-emerald { background: var(--emerald-soft); color: var(--emerald); border-color: color-mix(in srgb, var(--emerald) 35%, transparent); }
-    .act-btn.on-amber { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in srgb, var(--amber) 35%, transparent); }
+    .act-btn.on-emerald { background: var(--emerald-soft); color: var(--emerald); border-color: color-mix(in srgb, var(--emerald) 38%, transparent); }
+    .act-btn.on-amber { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in srgb, var(--amber) 38%, transparent); }
 
     /* Blur-to-Recall Mechanics */
     .blur-mask {
-      filter: blur(6px); user-select: none; cursor: pointer;
+      filter: blur(7px); user-select: none; cursor: pointer;
       transition: filter 0.2s ease; border-radius: 6px;
     }
     .revealed .blur-mask, .blur-mask.unblurred { filter: none; user-select: text; }
 
     /* Golden Sentence Cards */
-    .sent-list { display: flex; flex-direction: column; gap: 14px; }
+    .sent-list { display: flex; flex-direction: column; gap: 13px; }
     .sent-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 15px;
-      padding: 18px 20px; border-left: 4px solid var(--indigo); transition: all 0.15s;
+      padding: 17px 19px; border-left: 4px solid var(--indigo); transition: all 0.15s;
     }
     .sent-card.star-sent { border-left-color: var(--terra); }
     .sent-card.mastered { border-left-color: var(--emerald); }
     .sent-en {
-      font-family: var(--serif); font-size: 18px; line-height: 1.65; color: var(--text);
+      font-family: var(--serif); font-size: calc(18px * var(--fs)); line-height: 1.68; color: var(--text);
       margin: 10px 0 8px; cursor: pointer;
     }
-    .sent-zh { font-size: 14.5px; color: var(--text-2); font-weight: 500; }
+    .sent-zh { font-size: calc(14.5px * var(--fs)); color: var(--text-2); font-weight: 550; }
     .sent-note {
-      margin-top: 8px; font-size: 13px; color: var(--terra); background: var(--terra-soft);
-      padding: 7px 11px; border-radius: 9px; font-weight: 600;
+      margin-top: 9px; font-size: calc(13.2px * var(--fs)); color: var(--terra); background: var(--terra-soft);
+      padding: 8px 12px; border-radius: 10px; font-weight: 600;
     }
     .cloze-gap {
-      display: inline-block; padding: 0 7px; margin: 0 2px; border-radius: 6px;
-      background: var(--indigo-soft); color: transparent; border-bottom: 2px solid var(--indigo);
-      cursor: pointer; transition: all 0.18s; user-select: none;
+      display: inline-block; padding: 2px 9px; margin: 1px 2px; border-radius: 7px;
+      background: var(--indigo-soft); color: transparent; border-bottom: 2.5px solid var(--indigo);
+      cursor: pointer; transition: all 0.18s; user-select: none; min-width: 56px;
     }
     .cloze-gap.shown, .revealed .cloze-gap { color: var(--indigo); background: var(--emerald-soft); border-color: var(--emerald); }
 
     /* 4D Arguments Quadrant */
-    .quad-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; margin-bottom: 22px; }
+    .quad-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 13px; margin-bottom: 20px; }
     .quad-card {
       background: var(--surface-2); border: 1px solid var(--border); border-radius: 15px;
       padding: 16px 18px; border-top: 4px solid var(--indigo);
@@ -277,94 +511,112 @@
     .quad-card.q2 { border-top-color: var(--indigo); }
     .quad-card.q3 { border-top-color: var(--terra); }
     .quad-card.q4 { border-top-color: var(--amber); }
-    .quad-head { font-size: 15px; font-weight: 850; margin-bottom: 10px; }
-    .quad-pt { font-size: 13.5px; color: var(--text-2); margin-bottom: 8px; line-height: 1.6; }
+    .quad-head { font-size: 15px; font-weight: 850; margin-bottom: 9px; }
+    .quad-pt { font-size: calc(13.8px * var(--fs)); color: var(--text-2); margin-bottom: 8px; line-height: 1.62; }
 
     /* Editorial Model Essay Lab */
     .essay-box {
       background: color-mix(in srgb, var(--surface-2) 55%, var(--surface));
-      border: 1px solid var(--border); border-radius: 18px; padding: 26px 30px; margin-bottom: 18px;
+      border: 1px solid var(--border); border-radius: 18px; padding: 24px 28px; margin-bottom: 18px;
     }
     .essay-prompt {
-      font-size: 13.5px; color: var(--text-2); background: var(--surface);
+      font-size: calc(13.8px * var(--fs)); color: var(--text-2); background: var(--surface);
       border: 1px dashed var(--border); border-radius: 11px; padding: 12px 15px; margin-bottom: 18px;
     }
     .essay-para {
-      font-family: var(--serif); font-size: 18.5px; line-height: 1.85; color: var(--text);
+      font-family: var(--serif); font-size: calc(18.5px * var(--fs)); line-height: 1.88; color: var(--text);
       margin-bottom: 16px; text-indent: 1.6em;
     }
-    .essay-sent {
-      cursor: pointer; border-radius: 5px; padding: 1px 2px; transition: background 0.15s;
-    }
-    .essay-sent:hover { background: var(--indigo-soft); }
+    .essay-sent { cursor: pointer; border-radius: 5px; padding: 2px 3px; transition: background 0.15s; }
+    .essay-sent.speaking { background: var(--indigo-soft); }
+    @media (hover: hover) { .essay-sent:hover { background: var(--indigo-soft); } }
     .hl-kw {
-      background: color-mix(in srgb, var(--amber) 22%, transparent);
+      background: color-mix(in srgb, var(--amber) 24%, transparent);
       border-bottom: 2px solid var(--amber); padding: 0 3px; border-radius: 4px; font-weight: 700;
     }
     .dissect-list { display: flex; flex-direction: column; gap: 9px; }
     .dissect-item {
       background: var(--surface-2); border-radius: 11px; padding: 11px 14px;
-      font-size: 13.5px; color: var(--text-2); border-left: 3.5px solid var(--emerald);
+      font-size: calc(13.8px * var(--fs)); color: var(--text-2); border-left: 3.5px solid var(--emerald);
     }
 
     /* Anti-Cliche Upgrade Cards */
-    .upgrade-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 14px; margin-bottom: 26px; }
+    .upgrade-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 13px; margin-bottom: 24px; }
     .upgrade-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 15px;
       padding: 16px 18px; cursor: pointer; transition: all 0.16s;
     }
-    .upgrade-card:hover { border-color: var(--indigo); box-shadow: var(--shadow); }
     .up-bad {
       background: var(--rose-soft); color: var(--rose); padding: 9px 12px; border-radius: 9px;
-      font-family: var(--serif); font-size: 14.5px; text-decoration: line-through; margin: 8px 0;
+      font-family: var(--serif); font-size: calc(14.5px * var(--fs)); text-decoration: line-through; margin: 8px 0;
     }
     .up-good {
       background: var(--emerald-soft); color: var(--emerald); padding: 10px 12px; border-radius: 9px;
-      font-family: var(--serif); font-size: 15px; font-weight: 700; margin: 8px 0;
+      font-family: var(--serif); font-size: calc(15.2px * var(--fs)); font-weight: 700; margin: 8px 0;
     }
 
-    /* Immersive Flashcard Drill */
-    .drill-stage { max-width: 780px; margin: 0 auto; }
+    /* ================= IMMERSIVE FLASHCARD DRILL ================= */
+    .drill-stage { max-width: 800px; margin: 0 auto; }
     .drill-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 22px;
-      box-shadow: var(--shadow); padding: 32px 34px; min-height: 390px;
+      box-shadow: var(--shadow); padding: 28px 30px; min-height: 360px;
       display: flex; flex-direction: column; justify-content: space-between;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+      will-change: transform;
     }
-    .drill-front { font-size: 23px; font-weight: 800; line-height: 1.5; margin: 18px 0; }
-    .drill-front.serif { font-family: var(--serif); font-size: 24px; color: var(--indigo); }
+    .drill-card.swiping { transition: none; }
+    .drill-front { font-size: calc(22px * var(--fs)); font-weight: 800; line-height: 1.55; margin: 18px 0; }
+    .drill-front.serif { font-family: var(--serif); font-size: calc(23px * var(--fs)); color: var(--indigo); }
     .drill-reveal-zone {
-      border: 1.5px dashed var(--border); background: var(--surface-2); border-radius: 14px;
-      padding: 28px; text-align: center; cursor: pointer; margin: 16px 0;
+      border: 1.5px dashed var(--border); background: var(--surface-2); border-radius: 15px;
+      padding: 30px 20px; text-align: center; cursor: pointer; margin: 16px 0;
     }
-    .drill-reveal-zone:hover { border-color: var(--indigo); }
-    .drill-back {
-      border-top: 1px solid var(--border); padding-top: 18px; margin-top: 10px;
+    .drill-back { border-top: 1px solid var(--border); padding-top: 18px; margin-top: 10px; }
+
+    /* Sticky Action Tray */
+    .sticky-action-bar {
+      position: sticky;
+      bottom: 12px;
+      z-index: 40;
+      margin-top: 14px;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 10px 12px;
+      box-shadow: 0 12px 30px -10px rgba(28, 25, 23, 0.2);
     }
-    .rate-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+    .rate-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
     .rate-btn {
-      border: 1.5px solid transparent; border-radius: 12px; padding: 11px 10px;
-      font-weight: 800; font-size: 14px; cursor: pointer; transition: all 0.15s;
+      border: 1.5px solid transparent; border-radius: 12px; padding: 11px 6px;
+      font-weight: 800; font-size: 13.8px; cursor: pointer; transition: all 0.15s;
+      min-height: 54px; text-align: center;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
     }
-    .rate-hard { background: var(--rose-soft); color: var(--rose); border-color: color-mix(in srgb, var(--rose) 28%, transparent); }
-    .rate-hard:hover { background: var(--rose); color: #fff; }
-    .rate-mid { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in srgb, var(--amber) 28%, transparent); }
-    .rate-mid:hover { background: var(--amber); color: #fff; }
-    .rate-ok { background: var(--emerald-soft); color: var(--emerald); border-color: color-mix(in srgb, var(--emerald) 28%, transparent); }
-    .rate-ok:hover { background: var(--emerald); color: #fff; }
+    .rate-btn small { font-size: 11px; font-weight: 600; opacity: 0.85; margin-top: 2px; }
+    .rate-hard { background: var(--rose-soft); color: var(--rose); border-color: color-mix(in srgb, var(--rose) 30%, transparent); }
+    .rate-mid { background: var(--amber-soft); color: var(--amber); border-color: color-mix(in srgb, var(--amber) 30%, transparent); }
+    .rate-ok { background: var(--emerald-soft); color: var(--emerald); border-color: color-mix(in srgb, var(--emerald) 30%, transparent); }
+    @media (hover: hover) {
+      .rate-hard:hover { background: var(--rose); color: #fff; }
+      .rate-mid:hover { background: var(--amber); color: #fff; }
+      .rate-ok:hover { background: var(--emerald); color: #fff; }
+    }
 
     /* Translation Practice Workbench */
     .trans-card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
-      padding: 20px 22px; margin-bottom: 16px;
+      padding: 18px 20px; margin-bottom: 16px;
     }
     .trans-src {
       background: var(--surface-2); border-left: 4px solid var(--terra); border-radius: 10px;
-      padding: 13px 16px; font-size: 15px; line-height: 1.75; margin: 10px 0;
+      padding: 13px 16px; font-size: calc(15.2px * var(--fs)); line-height: 1.78; margin: 10px 0;
     }
     .trans-area {
-      width: 100%; min-height: 92px; padding: 12px 14px; border-radius: 11px;
+      width: 100%; min-height: 104px; padding: 12px 14px; border-radius: 12px;
       border: 1.5px solid var(--border); background: var(--bg); color: var(--text);
-      font-family: var(--serif); font-size: 15.5px; line-height: 1.65; resize: vertical; outline: none;
+      font-family: var(--serif); font-size: calc(16px * var(--fs)); line-height: 1.65; resize: vertical; outline: none;
     }
     .trans-area:focus { border-color: var(--indigo); }
     .trans-ref {
@@ -373,8 +625,9 @@
     }
     .trans-ref.open { display: block; }
 
-    /* Tables */
-    table.clean-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 8px; }
+    /* Responsive Tables */
+    .table-wrap { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 10px; }
+    table.clean-tbl { width: 100%; min-width: 520px; border-collapse: collapse; font-size: calc(13.8px * var(--fs)); margin-top: 6px; }
     table.clean-tbl th, table.clean-tbl td {
       border-bottom: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top;
     }
@@ -384,74 +637,214 @@
       background: var(--surface); border: 1px solid var(--border); border-radius: 5px;
       padding: 1px 6px; font-family: var(--mono); font-size: 11.5px;
     }
-    .toast {
-      position: fixed; bottom: 24px; right: 24px; z-index: 100;
-      background: var(--text); color: var(--surface); padding: 10px 18px; border-radius: 11px;
-      font-size: 13.5px; font-weight: 700; opacity: 0; transform: translateY(10px);
-      pointer-events: none; transition: all 0.22s;
+    .kbd-hints { font-size: 12px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 10px; }
+    .touch-hint { display: none; text-align: center; font-size: 12px; color: var(--muted); margin-top: 10px; font-weight: 600; }
+    @media (hover: none) and (pointer: coarse) {
+      .kbd-hints { display: none !important; }
+      .touch-hint { display: block; }
     }
-    .toast.show { opacity: 1; transform: translateY(0); }
 
-    @media (max-width: 680px) {
-      .studio-panel, .essay-box, .drill-card { padding: 18px 16px; }
+    .back-top-btn {
+      position: fixed; right: 16px; bottom: 84px; z-index: 55;
+      width: 42px; height: 42px; border-radius: 999px;
+      border: 1px solid var(--border); background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(12px); color: var(--text); font-size: 17px; font-weight: 800;
+      box-shadow: var(--shadow); cursor: pointer;
+      opacity: 0; pointer-events: none; transform: translateY(8px); transition: all 0.2s;
+    }
+    .back-top-btn.show { opacity: 1; pointer-events: auto; transform: none; }
+
+    .toast {
+      position: fixed; bottom: 86px; left: 50%; z-index: 150;
+      background: var(--text); color: var(--surface); padding: 10px 18px; border-radius: 999px;
+      font-size: 13.5px; font-weight: 700; opacity: 0; transform: translate(-50%, 10px);
+      pointer-events: none; transition: all 0.22s; white-space: nowrap; max-width: 92vw;
+      overflow: hidden; text-overflow: ellipsis;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+    }
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    @media (max-width: 940px) {
+      .nav-tabs { display: none; }
+      .bottom-nav { display: grid; }
+      main { padding: 14px 14px calc(var(--bottom-h) + 34px + env(safe-area-inset-bottom)); }
+      .sticky-action-bar { bottom: calc(var(--bottom-h) + 10px + env(safe-area-inset-bottom)); }
+      .back-top-btn, .floating-timer { bottom: calc(var(--bottom-h) + 16px + env(safe-area-inset-bottom)); }
+      .toast { bottom: calc(var(--bottom-h) + 18px + env(safe-area-inset-bottom)); }
+    }
+    @media (max-width: 640px) {
+      .brand-sub { display: none; }
+      .studio-panel, .essay-box, .drill-card { padding: 17px 15px; border-radius: 17px; }
       .colloc-grid, .upgrade-grid { grid-template-columns: 1fr; }
-      .rate-grid { grid-template-columns: 1fr; }
-      .essay-para { font-size: 16.5px; text-indent: 1.2em; }
+      .essay-para { font-size: calc(16.8px * var(--fs)); text-indent: 1.2em; }
+      .rate-btn { font-size: 12.8px; padding: 9px 4px; }
+      .rate-btn small { font-size: 10.5px; }
+      .portal-btn span.portal-full { display: none; }
     }
     @media print {
-      header, .ctrl-bar, .no-print, .act-btn { display: none !important; }
+      header, .bottom-nav, .focus-dock, .focus-top-line, .ctrl-bar, .no-print, .act-btn, .back-top-btn, .floating-timer { display: none !important; }
       body { background: #fff; color: #000; }
       .studio-panel, .item-card, .sent-card { box-shadow: none; break-inside: avoid; }
     }
   </style>
 </head>
 <body>
+  <!-- Focus Mode Top Progress Line & Floating Control Capsule -->
+  <div class="focus-top-line"><div class="focus-top-line-fill" id="focus-line-fill"></div></div>
+  <div class="focus-dock" id="focus-dock" role="toolbar" aria-label="专注模式控制栏">
+    <button class="focus-pill-btn" id="focus-timer" title="考场倒计时器">⏱</button>
+    <button class="focus-pill-btn" id="focus-font" title="切换字号">Aa</button>
+    <button class="focus-pill-btn" id="focus-theme" title="切换护眼主题">🌙</button>
+    <button class="focus-pill-btn" id="focus-fs" title="切换全屏" style="display:none;">⛶</button>
+    <button class="focus-pill-btn exit" id="focus-exit" title="退出专注模式 (Esc)">✕ 退出专注</button>
+  </div>
+
+  <!-- Top Editorial Header -->
   <header>
     <div class="nav-inner">
-      <div class="brand">
+      <div class="brand" id="brand-home" title="回到十大主题精背">
         <span class="brand-mark">W6</span>
-        <span>CET-6 WritingStudio</span>
+        <span class="brand-sub">WritingStudio</span>
       </div>
-      <nav class="nav-tabs">
-        <button class="nav-tab active" data-view="topics">十大主题精背</button>
+      <nav class="nav-tabs" aria-label="主导航">
+        <button class="nav-tab active" data-view="topics">十大主题</button>
         <button class="nav-tab" data-view="drill">沉浸抽认卡</button>
-        <button class="nav-tab" data-view="phrasebank">反模板 &amp; 乐高积木</button>
-        <button class="nav-tab" data-view="translation">段落翻译总攻</button>
-        <button class="nav-tab" data-view="sprint48">48h 考前速查</button>
+        <button class="nav-tab" data-view="phrasebank">反模板积木</button>
+        <button class="nav-tab" data-view="translation">段落翻译</button>
+        <button class="nav-tab" data-view="sprint48">48h 速查</button>
         <button class="nav-tab" data-view="favorites">★ 本命库 <span class="badge-mini" id="fav-badge">0</span></button>
       </nav>
       <div class="nav-actions">
-        <a class="icon-btn" href="https://tommy-hang.github.io/cet6-vocabulary/" target="_blank" rel="noopener" title="配套六级1600词库">1600词库</a>
-        <button class="icon-btn" id="btn-export" title="导出背诵进度与本命库">导出</button>
-        <button class="icon-btn" id="btn-import" title="恢复进度 JSON">导入</button>
-        <input type="file" id="import-file" accept=".json" style="display:none" />
-        <button class="icon-btn" id="btn-theme" title="切换日间纸感 / 夜间护眼主题">🌙</button>
+        <a class="portal-btn" href="https://tommy-hang.github.io/cet6-vocabulary/" target="_blank" rel="noopener" title="直通配套六级 1600 核心拓展词库">
+          📖 <span>1600</span><span class="portal-full">词库</span> ↗
+        </a>
+        <button class="focus-toggle-btn" id="btn-focus" title="隐藏菜单栏进入专注模式 (Shift+F)">🧘 专注</button>
+        <button class="icon-btn" id="btn-settings" title="外观、字号、考场计时与进度备份" aria-label="设置与计时">⚙️</button>
       </div>
     </div>
   </header>
 
+  <!-- Settings, Exam Timer & Backup Sheet -->
+  <div class="sheet-backdrop" id="settings-sheet" role="dialog" aria-modal="true" aria-label="外观、计时器与备份">
+    <div class="sheet-panel">
+      <div class="sheet-head">
+        <span class="sheet-title">⚙️ 外观 · 计时器 · 备份</span>
+        <button class="icon-btn" id="btn-close-settings" style="min-height:32px;padding:4px 10px;">✕</button>
+      </div>
+
+      <div class="sheet-sec">
+        <div class="sheet-lbl">⏱ 考场模拟倒计时器</div>
+        <div style="background:var(--surface-2);border-radius:13px;padding:12px 14px;text-align:center;margin-bottom:8px;">
+          <div id="timer-display" style="font-family:var(--mono);font-size:30px;font-weight:850;color:var(--indigo);letter-spacing:1px;">30:00</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:2px;" id="timer-label">写作标准实战（30 分钟）</div>
+        </div>
+        <div class="seg-row seg-3" style="margin-bottom:8px;">
+          <button class="seg-opt" data-tpreset="30" data-tname="写作标准实战（30 分钟）">30m 写作</button>
+          <button class="seg-opt" data-tpreset="15" data-tname="段落翻译实战（15 分钟）">15m 翻译</button>
+          <button class="seg-opt" data-tpreset="25" data-tname="番茄专注背诵（25 分钟）">25m 番茄</button>
+        </div>
+        <div class="seg-row seg-2">
+          <button class="btn btn-primary btn-sm" id="btn-timer-toggle">▶ 开始计时</button>
+          <button class="btn btn-outline btn-sm" id="btn-timer-reset">↺ 重置</button>
+        </div>
+      </div>
+
+      <div class="sheet-sec">
+        <div class="sheet-lbl">护眼阅读主题</div>
+        <div class="seg-row seg-3" id="set-theme-row">
+          <button class="seg-opt" data-theme-val="light">☀️ 纸感白</button>
+          <button class="seg-opt" data-theme-val="sepia">📜 羊皮纸</button>
+          <button class="seg-opt" data-theme-val="dark">🌙 暗夜</button>
+        </div>
+      </div>
+
+      <div class="sheet-sec">
+        <div class="sheet-lbl">阅读与范文字号</div>
+        <div class="seg-row seg-4" id="set-fs-row">
+          <button class="seg-opt" data-fs-val="0.94">紧凑</button>
+          <button class="seg-opt" data-fs-val="1">标准</button>
+          <button class="seg-opt" data-fs-val="1.1">大字</button>
+          <button class="seg-opt" data-fs-val="1.22">超大</button>
+        </div>
+      </div>
+
+      <div class="sheet-sec">
+        <div class="sheet-lbl">英文跟读口音与语速</div>
+        <div class="seg-row seg-2" id="set-accent-row" style="margin-bottom:8px;">
+          <button class="seg-opt" data-acc-val="en-GB">🇬🇧 英音</button>
+          <button class="seg-opt" data-acc-val="en-US">🇺🇸 美音</button>
+        </div>
+        <div class="seg-row seg-3" id="set-rate-row">
+          <button class="seg-opt" data-rate-val="0.78">0.78× 慢读</button>
+          <button class="seg-opt" data-rate-val="0.94">0.94× 标准</button>
+          <button class="seg-opt" data-rate-val="1.1">1.1× 流畅</button>
+        </div>
+      </div>
+
+      <div class="sheet-sec">
+        <div class="sheet-lbl">进度与本命库备份（含翻译草稿）</div>
+        <div class="seg-row seg-2">
+          <button class="btn btn-outline btn-sm" id="btn-export">📤 导出 JSON</button>
+          <button class="btn btn-outline btn-sm" id="btn-import">📥 导入恢复</button>
+        </div>
+        <input type="file" id="import-file" accept=".json" style="display:none" />
+      </div>
+
+      <div class="sheet-sec">
+        <div class="sheet-lbl">直通姊妹站与 GitHub 仓库</div>
+        <div style="display:flex;flex-direction:column;gap:7px;">
+          <a class="portal-btn" href="https://tommy-hang.github.io/cet6-vocabulary/" target="_blank" rel="noopener" style="justify-content:center;">📖 CET-6 1600 核心拓展词汇库 ↗</a>
+          <div class="seg-row seg-2">
+            <a class="icon-btn" href="https://github.com/Tommy-hang/cet6-writing" target="_blank" rel="noopener">📦 写作仓库</a>
+            <a class="icon-btn" href="https://github.com/Tommy-hang/cet6-vocabulary" target="_blank" rel="noopener">📦 词汇仓库</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <main>
-    <!-- HERO PROGRESS STRIP (visible on Topics view) -->
+    <!-- 1. 10-TOPIC STUDIO -->
     <section id="view-topics" class="view active">
       <div class="hero-strip">
         <div>
           <div class="hero-title">六级高分写作 &amp; 翻译语料精背馆</div>
-          <div class="hero-sub">反模板学术表达 · 10 大主题 × 211 词伙 × 90 论证句 × 10 篇 14 分范文 × 204 翻译热词</div>
+          <div class="hero-sub">10 大主题 × 211 词伙 × 90 论证句 × 10 篇 14 分范文 × 204 翻译热词 · 点右上角「🧘 专注」可隐藏全部菜单栏</div>
         </div>
         <div class="kpi-row">
-          <div class="kpi">
-            <div class="kpi-num" style="color:var(--emerald)"><span id="kpi-mastered">0</span><span style="font-size:13px;color:var(--muted);font-weight:600"> / <span id="kpi-total">0</span></span></div>
-            <div class="kpi-lbl">语料已背熟</div>
+          <div>
+            <div class="kpi-num" style="color:var(--emerald)"><span id="kpi-mastered">0</span><span style="font-size:13px;color:var(--muted);font-weight:700"> / <span id="kpi-total">0</span></span></div>
+            <div class="kpi-lbl">已背熟语料</div>
           </div>
-          <div class="kpi">
+          <div>
+            <div class="kpi-num" style="color:var(--indigo)"><span id="kpi-today">0</span></div>
+            <div class="kpi-lbl">今日复习 · 连 <b id="kpi-streak">0</b> 天</div>
+          </div>
+          <div>
             <div class="kpi-num" style="color:var(--terra)" id="kpi-favs">0</div>
             <div class="kpi-lbl">收入本命库</div>
           </div>
-          <button class="btn btn-primary" id="btn-quick-drill">⚡ 开启沉浸背诵抽认卡</button>
+          <button class="btn btn-primary" id="btn-quick-drill">⚡ 开启沉浸抽认卡</button>
         </div>
       </div>
 
-      <div class="topic-strip" id="topic-strip"></div>
+      <!-- Focus Mode Slim Topic Switcher -->
+      <div class="focus-topic-bar">
+        <div style="display:flex;align-items:center;gap:6px;">
+          <button class="icon-btn" id="focus-prev-topic" style="min-height:34px;padding:4px 10px;">‹ 上一主题</button>
+          <span class="pill pill-indigo" id="focus-topic-label">主题 01</span>
+          <button class="icon-btn" id="focus-next-topic" style="min-height:34px;padding:4px 10px;">下一主题 ›</button>
+        </div>
+      </div>
+
+      <!-- Tablet-Friendly Compact Scrollable Topic Ribbon (+ Expand Grid Toggle) -->
+      <div class="topic-selector-wrap">
+        <div class="topic-sel-bar">
+          <span style="font-size:12.5px;font-weight:800;color:var(--muted);">十大高频主题（左右滑动快切）</span>
+          <button class="act-btn" id="btn-toggle-topic-grid" style="min-height:30px;padding:3px 10px;">⊞ 展开十主题总览</button>
+        </div>
+        <div class="topic-strip" id="topic-strip"></div>
+      </div>
 
       <div class="studio-panel">
         <div class="studio-head">
@@ -462,17 +855,18 @@
             </div>
             <h2 class="studio-title" id="topic-title">加载中...</h2>
           </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button class="btn btn-terra btn-sm" id="btn-drill-this-topic">🎯 专刷本主题抽认卡</button>
+          <div style="display:flex;gap:7px;flex-wrap:wrap;">
+            <button class="btn btn-terra btn-sm" id="btn-drill-this-topic">🎯 专刷本主题抽卡</button>
+            <button class="btn btn-outline btn-sm" id="btn-topic-focus">🧘 专注精读</button>
           </div>
         </div>
 
         <div class="sub-tabs" id="topic-subtabs">
           <button class="sub-tab active" data-sub="collocs">1. 高分词伙</button>
-          <button class="sub-tab" data-sub="sentences">2. 9 句学术论证句</button>
-          <button class="sub-tab" data-sub="arguments">3. 四维论点 &amp; 论据</button>
-          <button class="sub-tab" data-sub="essay">4. 14 分范文精读</button>
-          <button class="sub-tab" data-sub="translation">5. 本主题翻译联动</button>
+          <button class="sub-tab" data-sub="sentences">2. 9 句论证句</button>
+          <button class="sub-tab" data-sub="arguments">3. 四维论点论据</button>
+          <button class="sub-tab" data-sub="essay">4. 14 分范文</button>
+          <button class="sub-tab" data-sub="translation">5. 主题翻译联动</button>
         </div>
 
         <div id="topic-stage"></div>
@@ -481,44 +875,58 @@
 
     <!-- 2. IMMERSIVE ACTIVE-RECALL FLASHCARD DRILL -->
     <section id="view-drill" class="view">
-      <div class="ctrl-bar" style="margin-bottom:18px;">
+      <div class="ctrl-bar" id="drill-ctrl-bar" style="margin-bottom:16px;">
         <div class="ctrl-group">
           <select class="select-box" id="drill-deck">
-            <option value="all_collocs">全部 211 条高分词伙</option>
-            <option value="all_sents">全部 90 句学术论证句</option>
-            <option value="golden24">考前 48h · 24 句黄金功能积木</option>
-            <option value="upgrades15">15 组反模板「低分→14分」升级</option>
-            <option value="all_trans">全部 204 组六级翻译高频词</option>
-            <option value="favorites">★ 我的本命收藏夹</option>
+            <optgroup label="全库专项卡组">
+              <option value="all_collocs">全部 211 条高分词伙</option>
+              <option value="all_sents">全部 90 句学术论证句</option>
+              <option value="golden24">考前 48h · 24 句黄金功能积木</option>
+              <option value="upgrades15">15 组反模板「低分→14分」升级</option>
+              <option value="all_trans">全部 204 组六级翻译高频词</option>
+              <option value="favorites">★ 我的本命收藏夹</option>
+            </optgroup>
+            <optgroup label="按单个主题专刷" id="drill-topic-group"></optgroup>
           </select>
           <select class="select-box" id="drill-dir">
             <option value="zh2en">看中背英（推荐考场输出）</option>
             <option value="en2zh">看英想中（快速识别强化）</option>
           </select>
-          <label class="toggle-lbl"><input type="checkbox" id="drill-only-unmastered" /> 仅刷未背熟</label>
-          <label class="toggle-lbl"><input type="checkbox" id="drill-shuffle" /> 随机乱序</label>
+          <button class="toggle-pill" id="btn-drill-unmastered">🎯 仅未背熟</button>
+          <button class="toggle-pill" id="btn-drill-shuffle">🔀 随机乱序</button>
         </div>
-        <button class="btn btn-primary btn-sm" id="btn-restart-drill">重新洗牌开刷</button>
+        <div class="ctrl-group">
+          <button class="btn btn-outline btn-sm" id="btn-drill-focus">🧘 专注刷卡</button>
+          <button class="btn btn-primary btn-sm" id="btn-restart-drill">重新洗牌</button>
+        </div>
       </div>
 
       <div class="drill-stage">
-        <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--muted);font-weight:700;margin-bottom:6px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--muted);font-weight:750;margin-bottom:6px;gap:8px;">
           <span id="drill-counter">第 1 / 1 张</span>
           <span id="drill-session-info">本轮背熟 0 · 需回炉 0</span>
         </div>
-        <div class="bar-track" style="margin-bottom:14px;"><div class="bar-fill" id="drill-bar" style="width:0%"></div></div>
+        <div class="bar-track" style="margin-bottom:12px;"><div class="bar-fill" id="drill-bar" style="width:0%"></div></div>
         <div class="drill-card" id="drill-card"></div>
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px;flex-wrap:wrap;">
+
+        <!-- Sticky Thumb Action Bar -->
+        <div class="sticky-action-bar" id="drill-sticky-bar"></div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:8px;">
           <button class="btn btn-outline btn-sm" id="drill-prev">← 上一张</button>
-          <div style="font-size:12px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;">
-            <span><kbd>Space</kbd> 揭晓答案</span>
-            <span><kbd>1</kbd> 需再背</span>
-            <span><kbd>2</kbd> 模糊</span>
-            <span><kbd>3</kbd> 已背熟</span>
-            <span><kbd>S</kbd> 朗读英文</span>
-            <span><kbd>F</kbd> 收藏</span>
-          </div>
+          <button class="btn btn-outline btn-sm" id="drill-undo" disabled style="opacity:0.45;">↩ 撤回</button>
           <button class="btn btn-outline btn-sm" id="drill-next">下一张 →</button>
+        </div>
+        <div class="touch-hint">轻触卡片翻面 · 左右滑动切换上下张 · 点击「🧘 专注」隐藏菜单栏</div>
+        <div class="kbd-hints">
+          <span><kbd>Space</kbd> 揭晓</span>
+          <span><kbd>1</kbd> 回炉</span>
+          <span><kbd>2</kbd> 模糊</span>
+          <span><kbd>3</kbd> 背熟</span>
+          <span><kbd>S</kbd> 朗读</span>
+          <span><kbd>F</kbd> 收藏</span>
+          <span><kbd>Z</kbd> 撤回</span>
+          <span><kbd>Shift+F</kbd> 专注</span>
         </div>
       </div>
     </section>
@@ -526,10 +934,10 @@
     <!-- 3. ANTI-CLICHE UPGRADES & ACADEMIC PHRASEBANK -->
     <section id="view-phrasebank" class="view">
       <div class="sub-tabs" id="pb-tabs">
-        <button class="sub-tab active" data-pb="upgrades">反模板红黑榜（15 组升级）</button>
-        <button class="sub-tab" data-pb="lego">7 大学术功能“乐高积木”</button>
-        <button class="sub-tab" data-pb="words">词品升级表 &amp; 6 大零失误句式</button>
-        <button class="sub-tab" data-pb="blueprints">四大题型蓝图 &amp; 30 分钟 SOP</button>
+        <button class="sub-tab active" data-pb="upgrades">反模板红黑榜 (15 组)</button>
+        <button class="sub-tab" data-pb="lego">7 大学术“乐高积木”</button>
+        <button class="sub-tab" data-pb="words">词品升级 &amp; 6 大句式</button>
+        <button class="sub-tab" data-pb="blueprints">四大题型 &amp; 30m SOP</button>
       </div>
       <div id="pb-stage"></div>
     </section>
@@ -537,9 +945,9 @@
     <!-- 4. PARAGRAPH TRANSLATION ARENA -->
     <section id="view-translation" class="view">
       <div class="sub-tabs" id="tr-tabs">
-        <button class="sub-tab active" data-tr="passages">3 篇真题级段落精译实战台</button>
-        <button class="sub-tab" data-tr="themes">五大中国主题核心热词表</button>
-        <button class="sub-tab" data-tr="techniques">汉译英 5 大救命技法 &amp; 10 句串联模板</button>
+        <button class="sub-tab active" data-tr="passages">3 篇真题级段落精译</button>
+        <button class="sub-tab" data-tr="themes">五大中国主题热词</button>
+        <button class="sub-tab" data-tr="techniques">5 大救命技法 &amp; 10 句模板</button>
       </div>
       <div id="tr-stage"></div>
     </section>
@@ -554,7 +962,7 @@
       <div class="hero-strip no-print">
         <div>
           <div class="hero-title">★ 我的考场本命语料库</div>
-          <div class="hero-sub">你在十大主题、功能积木与翻译库中点击 ★ 收藏的精华内容都会自动汇总在这里，支持专刷抽认卡或一键打印成考前 2 页纸。</div>
+          <div class="hero-sub">在十大主题、功能积木与翻译库中点击 ★ 收藏的精华都会自动汇总在这里，支持专刷抽卡或一键打印。</div>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button class="btn btn-primary" id="btn-drill-favs">⚡ 专刷我的本命库</button>
@@ -565,7 +973,19 @@
     </section>
   </main>
 
-  <div class="toast" id="toast"></div>
+  <!-- Mobile & Tablet Portrait Bottom Navigation Dock -->
+  <nav class="bottom-nav" aria-label="底部快捷导航">
+    <button class="bnav-btn active" data-view="topics"><span class="bnav-ico">🗂️</span><span>主题</span></button>
+    <button class="bnav-btn" data-view="drill"><span class="bnav-ico">🃏</span><span>抽卡</span></button>
+    <button class="bnav-btn" data-view="phrasebank"><span class="bnav-ico">🧱</span><span>积木</span></button>
+    <button class="bnav-btn" data-view="translation"><span class="bnav-ico">🌐</span><span>翻译</span></button>
+    <button class="bnav-btn" data-view="sprint48"><span class="bnav-ico">⚡</span><span>48h</span></button>
+    <button class="bnav-btn" data-view="favorites"><span class="bnav-ico">★</span><span>本命</span><span class="bnav-dot" id="bnav-fav-dot" style="display:none;">0</span></button>
+  </nav>
+
+  <button class="floating-timer" id="floating-timer" title="点击打开计时器设置">⏱ <span id="floating-timer-txt">30:00</span></button>
+  <button class="back-top-btn" id="btn-top" aria-label="回到顶部" title="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="./data/writing_corpus_bundle.js"></script>
   <script>
@@ -573,12 +993,22 @@
     const STORAGE_KEY = "cet6_writing_studio_v1";
     const DATA = window.CET6_WRITING_STUDIO || { topics: [], guide: {}, phrasebank: {}, translationArena: {}, sprint48: {} };
 
+    const todayStr = () => {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    };
+
     function defaultState() {
       return {
-        theme: "light",
-        mastered: {},     // id -> true
-        favs: {},         // id -> { id, type, label, en, zh, extra }
-        checklist: {},    // idx -> true
+        theme: "light",      // light | sepia | dark
+        fontScale: 1,        // 0.94 | 1 | 1.1 | 1.22
+        accent: "en-GB",     // en-GB | en-US
+        speechRate: 0.94,    // 0.78 | 0.94 | 1.1
+        mastered: {},        // id -> true
+        favs: {},            // id -> { id, type, label, en, zh, extra }
+        checklist: {},       // idx -> true
+        drafts: {},          // draftKey -> user text
+        daily: {},           // 'YYYY-MM-DD' -> review actions count
         lastTopic: 0,
       };
     }
@@ -596,6 +1026,7 @@
     let curTopicSub = "collocs";
     let curPbTab = "upgrades";
     let curTrTab = "passages";
+    let topicGridExpanded = false;
 
     // Topic sub-controls
     let maskEn = false;
@@ -610,7 +1041,21 @@
     let drillQueue = [];
     let drillPos = 0;
     let drillFlipped = false;
+    let drillOnlyUnmastered = false;
+    let drillShuffle = false;
     let drillSession = { ok: 0, retry: 0 };
+    let drillUndoStack = [];
+
+    // Focus & WakeLock & Voices
+    let focusActive = false;
+    let wakeLock = null;
+    let cachedVoices = [];
+
+    // Exam Timer
+    let timerTotalSec = 30 * 60;
+    let timerRemainSec = 30 * 60;
+    let timerRunning = false;
+    let timerInterval = null;
 
     function esc(s) {
       return String(s || "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[m]));
@@ -629,16 +1074,42 @@
       el.textContent = msg;
       el.classList.add("show");
       clearTimeout(el._t);
-      el._t = setTimeout(() => el.classList.remove("show"), 1900);
+      el._t = setTimeout(() => el.classList.remove("show"), 2000);
     }
 
-    function speak(text, rate = 0.94) {
+    function preserveScroll(fn) {
+      const y = window.scrollY;
+      fn();
+      requestAnimationFrame(() => window.scrollTo(0, y));
+    }
+
+    // ================= ENHANCED TTS =================
+    function refreshVoices() {
+      if ("speechSynthesis" in window) cachedVoices = window.speechSynthesis.getVoices() || [];
+    }
+    if ("speechSynthesis" in window) {
+      refreshVoices();
+      window.speechSynthesis.onvoiceschanged = refreshVoices;
+    }
+
+    function pickBestVoice(lang) {
+      if (!cachedVoices.length) refreshVoices();
+      const lower = lang.toLowerCase();
+      const exact = cachedVoices.filter(v => (v.lang || "").toLowerCase().replace("_", "-") === lower);
+      const preferred = exact.find(v => /enhanced|premium|daniel|samantha|serena|kate|google|natural/i.test(v.name));
+      return preferred || exact[0] || cachedVoices.find(v => (v.lang || "").toLowerCase().startsWith("en")) || null;
+    }
+
+    function speak(text, rateOverride) {
       if (!("speechSynthesis" in window)) { toast("当前浏览器不支持语音朗读"); return; }
+      const lang = state.accent || "en-GB";
       try {
         window.speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(text);
-        u.lang = "en-GB";
-        u.rate = rate;
+        u.lang = lang;
+        u.rate = rateOverride || Number(state.speechRate) || 0.94;
+        const v = pickBestVoice(lang);
+        if (v) u.voice = v;
         window.speechSynthesis.speak(u);
       } catch {}
     }
@@ -649,9 +1120,35 @@
       }
     }
 
+    function recordDaily(delta = 1) {
+      const d = todayStr();
+      state.daily[d] = Math.max(0, (state.daily[d] || 0) + delta);
+    }
+
+    function calcStreak() {
+      let streak = 0;
+      const cur = new Date();
+      for (let i = 0; i < 365; i++) {
+        const d = `${cur.getFullYear()}-${String(cur.getMonth() + 1).padStart(2, "0")}-${String(cur.getDate()).padStart(2, "0")}`;
+        if ((state.daily[d] || 0) > 0) {
+          streak++;
+          cur.setDate(cur.getDate() - 1);
+        } else if (i === 0) {
+          cur.setDate(cur.getDate() - 1);
+        } else {
+          break;
+        }
+      }
+      return streak;
+    }
+
     function toggleMastered(id) {
-      if (state.mastered[id]) delete state.mastered[id];
-      else state.mastered[id] = true;
+      if (state.mastered[id]) {
+        delete state.mastered[id];
+      } else {
+        state.mastered[id] = true;
+        recordDaily(1);
+      }
       save();
       updateKpis();
     }
@@ -668,7 +1165,6 @@
       updateKpis();
     }
 
-    // Build master item count
     function getTotalTrackableCount() {
       let n = 0;
       for (const t of DATA.topics) {
@@ -684,29 +1180,190 @@
       const fCount = Object.keys(state.favs).length;
       document.getElementById("kpi-mastered").textContent = mCount;
       document.getElementById("kpi-total").textContent = getTotalTrackableCount();
+      document.getElementById("kpi-today").textContent = state.daily[todayStr()] || 0;
+      document.getElementById("kpi-streak").textContent = calcStreak();
       document.getElementById("kpi-favs").textContent = fCount;
       document.getElementById("fav-badge").textContent = fCount;
+      const dot = document.getElementById("bnav-fav-dot");
+      if (fCount > 0) { dot.style.display = "inline-block"; dot.textContent = fCount > 99 ? "99+" : String(fCount); }
+      else dot.style.display = "none";
     }
 
-    // Theme
-    function applyTheme() {
+    // ================= THEME, FONT & SETTINGS =================
+    const THEME_META = { light: "#faf8f5", sepia: "#f3ead8", dark: "#0f1117" };
+    const THEME_ICONS = { light: "☀️", sepia: "📜", dark: "🌙" };
+    const THEME_CYCLE = ["light", "sepia", "dark"];
+    const FS_CYCLE = [0.94, 1, 1.1, 1.22];
+
+    function applyPrefs() {
       document.documentElement.setAttribute("data-theme", state.theme);
-      document.getElementById("btn-theme").textContent = state.theme === "dark" ? "☀️" : "🌙";
+      document.documentElement.style.setProperty("--fs", String(state.fontScale || 1));
+      const meta = document.getElementById("meta-theme-color");
+      if (meta) meta.setAttribute("content", THEME_META[state.theme] || "#faf8f5");
+      document.getElementById("focus-theme").textContent = THEME_ICONS[state.theme] || "🌙";
+
+      document.querySelectorAll("#set-theme-row .seg-opt").forEach(b => b.classList.toggle("active", b.dataset.themeVal === state.theme));
+      document.querySelectorAll("#set-fs-row .seg-opt").forEach(b => b.classList.toggle("active", Number(b.dataset.fsVal) === Number(state.fontScale)));
+      document.querySelectorAll("#set-accent-row .seg-opt").forEach(b => b.classList.toggle("active", b.dataset.accVal === state.accent));
+      document.querySelectorAll("#set-rate-row .seg-opt").forEach(b => b.classList.toggle("active", Number(b.dataset.rateVal) === Number(state.speechRate)));
     }
-    document.getElementById("btn-theme").onclick = () => {
-      state.theme = state.theme === "dark" ? "light" : "dark";
-      save(); applyTheme();
+
+    const sheet = document.getElementById("settings-sheet");
+    document.getElementById("btn-settings").onclick = () => sheet.classList.add("open");
+    document.getElementById("btn-close-settings").onclick = () => sheet.classList.remove("open");
+    sheet.onclick = (e) => { if (e.target === sheet) sheet.classList.remove("open"); };
+
+    document.querySelectorAll("#set-theme-row .seg-opt").forEach(b => {
+      b.onclick = () => { state.theme = b.dataset.themeVal; save(); applyPrefs(); };
+    });
+    document.querySelectorAll("#set-fs-row .seg-opt").forEach(b => {
+      b.onclick = () => { state.fontScale = Number(b.dataset.fsVal); save(); applyPrefs(); };
+    });
+    document.querySelectorAll("#set-accent-row .seg-opt").forEach(b => {
+      b.onclick = () => { state.accent = b.dataset.accVal; save(); applyPrefs(); speak("Striking a delicate balance", state.speechRate); };
+    });
+    document.querySelectorAll("#set-rate-row .seg-opt").forEach(b => {
+      b.onclick = () => { state.speechRate = Number(b.dataset.rateVal); save(); applyPrefs(); toast(`语速已调整为 ${state.speechRate}×`); };
+    });
+    applyPrefs();
+
+    // ================= EXAM TIMER =================
+    function fmtTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function updateTimerUI() {
+      const str = fmtTime(timerRemainSec);
+      document.getElementById("timer-display").textContent = str;
+      document.getElementById("floating-timer-txt").textContent = str;
+      const ft = document.getElementById("floating-timer");
+      const fBtn = document.getElementById("focus-timer");
+      const activeShow = timerRunning || timerRemainSec !== timerTotalSec;
+      ft.classList.toggle("show", activeShow);
+      fBtn.classList.toggle("timer-on", timerRunning);
+      fBtn.textContent = timerRunning ? `⏱ ${str}` : "⏱";
+      document.getElementById("btn-timer-toggle").textContent = timerRunning ? "⏸ 暂停计时" : "▶ 开始计时";
+    }
+
+    function startExamTimer(minutes, label) {
+      if (typeof minutes === "number") {
+        clearInterval(timerInterval);
+        timerRunning = false;
+        timerTotalSec = minutes * 60;
+        timerRemainSec = minutes * 60;
+        if (label) document.getElementById("timer-label").textContent = label;
+      }
+      if (!timerRunning) {
+        timerRunning = true;
+        timerInterval = setInterval(() => {
+          if (timerRemainSec > 0) {
+            timerRemainSec--;
+            updateTimerUI();
+            if (timerRemainSec === 120) toast("⏱ 提醒：仅剩最后 2 分钟，请快速核查语法拼写！");
+          } else {
+            clearInterval(timerInterval);
+            timerRunning = false;
+            updateTimerUI();
+            toast("⏰ 倒计时结束！停止作答并对照高分范文/译文核查");
+          }
+        }, 1000);
+      } else {
+        clearInterval(timerInterval);
+        timerRunning = false;
+      }
+      updateTimerUI();
+    }
+
+    document.querySelectorAll("[data-tpreset]").forEach(b => {
+      b.onclick = () => {
+        clearInterval(timerInterval);
+        timerRunning = false;
+        const mins = Number(b.dataset.tpreset);
+        timerTotalSec = mins * 60;
+        timerRemainSec = mins * 60;
+        document.getElementById("timer-label").textContent = b.dataset.tname;
+        updateTimerUI();
+      };
+    });
+    document.getElementById("btn-timer-toggle").onclick = () => startExamTimer();
+    document.getElementById("btn-timer-reset").onclick = () => {
+      clearInterval(timerInterval);
+      timerRunning = false;
+      timerRemainSec = timerTotalSec;
+      updateTimerUI();
     };
-    applyTheme();
+    document.getElementById("floating-timer").onclick = () => sheet.classList.add("open");
+    document.getElementById("focus-timer").onclick = () => sheet.classList.add("open");
+    updateTimerUI();
+
+    // ================= FOCUS MODE & WAKE LOCK =================
+    async function requestWakeLock() {
+      if (!("wakeLock" in navigator) || !focusActive) return;
+      try {
+        wakeLock = await navigator.wakeLock.request("screen");
+        wakeLock.addEventListener("release", () => { wakeLock = null; });
+      } catch {}
+    }
+    async function releaseWakeLock() {
+      if (wakeLock) {
+        try { await wakeLock.release(); } catch {}
+        wakeLock = null;
+      }
+    }
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible" && focusActive) requestWakeLock();
+    });
+
+    const canFullscreen = !!(document.documentElement.requestFullscreen && document.fullscreenEnabled !== false);
+    const fsBtn = document.getElementById("focus-fs");
+    if (canFullscreen) {
+      fsBtn.style.display = "inline-flex";
+      fsBtn.onclick = () => {
+        if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+        else document.exitFullscreen().catch(() => {});
+      };
+    }
+
+    function setFocusMode(on, silent = false) {
+      focusActive = !!on;
+      document.body.classList.toggle("focus-mode", focusActive);
+      if (focusActive) {
+        requestWakeLock();
+        if (!silent) toast("已进入专注模式 · 点右上角或按 Esc 退出");
+      } else {
+        releaseWakeLock();
+        if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+        if (!silent) toast("已退出专注模式");
+      }
+    }
+
+    document.getElementById("btn-focus").onclick = () => setFocusMode(!focusActive);
+    document.getElementById("btn-topic-focus").onclick = () => setFocusMode(!focusActive);
+    document.getElementById("btn-drill-focus").onclick = () => setFocusMode(!focusActive);
+    document.getElementById("focus-exit").onclick = () => setFocusMode(false);
+    document.getElementById("focus-theme").onclick = () => {
+      const idx = (THEME_CYCLE.indexOf(state.theme) + 1) % THEME_CYCLE.length;
+      state.theme = THEME_CYCLE[idx];
+      save(); applyPrefs();
+      toast(state.theme === "sepia" ? "已切换暖羊皮纸护眼" : state.theme === "dark" ? "已切换暗夜护眼" : "已切换纸感白");
+    };
+    document.getElementById("focus-font").onclick = () => {
+      const idx = (FS_CYCLE.indexOf(Number(state.fontScale)) + 1) % FS_CYCLE.length;
+      state.fontScale = FS_CYCLE[idx];
+      save(); applyPrefs();
+      toast(`字号缩放 ${Math.round(state.fontScale * 100)}%`);
+    };
 
     // Export / Import
     document.getElementById("btn-export").onclick = () => {
       const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
-      a.download = "CET6_WritingStudio_进度与本命库.json";
+      a.download = `CET6_WritingStudio_进度备份_${todayStr()}.json`;
       a.click();
-      toast("已导出背诵进度与本命库");
+      toast("已导出背诵进度、本命库与翻译草稿");
     };
     document.getElementById("btn-import").onclick = () => document.getElementById("import-file").click();
     document.getElementById("import-file").onchange = (e) => {
@@ -717,18 +1374,21 @@
         try {
           const obj = JSON.parse(r.result);
           state = Object.assign(defaultState(), obj);
-          save(); applyTheme(); updateKpis(); renderTopicStrip(); renderTopicStage();
-          toast("进度恢复成功！");
+          save(); applyPrefs(); updateKpis(); renderTopicStrip(); renderTopicStage();
+          sheet.classList.remove("open");
+          toast("进度与草稿恢复成功！");
         } catch { toast("导入失败：JSON 格式无效"); }
       };
       r.readAsText(f);
+      e.target.value = "";
     };
 
-    // Navigation
+    // ================= NAVIGATION =================
     function switchView(name) {
       document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
       document.getElementById(`view-${name}`).classList.add("active");
-      document.querySelectorAll(".nav-tab").forEach(b => b.classList.toggle("active", b.dataset.view === name));
+      document.querySelectorAll(".nav-tab, .bnav-btn").forEach(b => b.classList.toggle("active", b.dataset.view === name));
+      window.scrollTo({ top: 0, behavior: "instant" });
       if (name === "topics") { renderTopicStrip(); renderTopicStage(); }
       if (name === "drill" && drillQueue.length === 0) initDrill();
       if (name === "phrasebank") renderPhrasebank();
@@ -736,12 +1396,39 @@
       if (name === "sprint48") renderSprint48();
       if (name === "favorites") renderFavorites();
     }
-    document.querySelectorAll(".nav-tab").forEach(b => b.onclick = () => switchView(b.dataset.view));
+    document.querySelectorAll(".nav-tab, .bnav-btn").forEach(b => b.onclick = () => switchView(b.dataset.view));
+    document.getElementById("brand-home").onclick = () => switchView("topics");
+
+    // Populate individual topic decks into Drill dropdown
+    const topicGroup = document.getElementById("drill-topic-group");
+    DATA.topics.forEach((t, idx) => {
+      const opt = document.createElement("option");
+      opt.value = `topic_${idx}`;
+      opt.textContent = `主题 ${String(t.index).padStart(2, "0")} · ${t.shortTitle}`;
+      topicGroup.appendChild(opt);
+    });
 
     // ================= 1. 10-TOPIC STUDIO =================
+    document.getElementById("btn-toggle-topic-grid").onclick = () => {
+      topicGridExpanded = !topicGridExpanded;
+      document.getElementById("topic-strip").classList.toggle("expanded", topicGridExpanded);
+      document.getElementById("btn-toggle-topic-grid").textContent = topicGridExpanded ? "▤ 收起为单行横滑" : "⊞ 展开十主题总览";
+    };
+
+    function selectTopic(idx) {
+      curTopicIdx = (idx + DATA.topics.length) % DATA.topics.length;
+      state.lastTopic = curTopicIdx;
+      save();
+      renderTopicStrip();
+      renderTopicStage();
+    }
+    document.getElementById("focus-prev-topic").onclick = () => selectTopic(curTopicIdx - 1);
+    document.getElementById("focus-next-topic").onclick = () => selectTopic(curTopicIdx + 1);
+
     function renderTopicStrip() {
       const box = document.getElementById("topic-strip");
       box.innerHTML = "";
+      let activeEl = null;
       DATA.topics.forEach((t, idx) => {
         const ids = [...t.collocations.map(x => x.id), ...t.sentences.map(x => x.id), ...t.translations.map(x => x.id)];
         const done = ids.filter(id => state.mastered[id]).length;
@@ -756,15 +1443,13 @@
           <div class="topic-chip-name">${esc(t.shortTitle)}</div>
           <div class="bar-track" style="height:5px;"><div class="bar-fill" style="width:${pct}%"></div></div>
         `;
-        el.onclick = () => {
-          curTopicIdx = idx;
-          state.lastTopic = idx;
-          save();
-          renderTopicStrip();
-          renderTopicStage();
-        };
+        el.onclick = () => selectTopic(idx);
         box.appendChild(el);
+        if (idx === curTopicIdx) activeEl = el;
       });
+      if (activeEl && !topicGridExpanded) {
+        try { activeEl.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" }); } catch {}
+      }
     }
 
     document.querySelectorAll("#topic-subtabs .sub-tab").forEach(b => {
@@ -776,7 +1461,6 @@
     });
 
     function clozeSentenceHtml(en) {
-      // Blank meaningful academic words (>= 6 chars, skipping first word)
       const tokens = en.split(/(\s+)/);
       let blanked = 0;
       return tokens.map((tok, i) => {
@@ -789,10 +1473,24 @@
       }).join("");
     }
 
+    function bindBatchReveal(containerSelector, cardSelector) {
+      const revBtn = document.getElementById("btn-batch-reveal");
+      const hideBtn = document.getElementById("btn-batch-hide");
+      if (revBtn) revBtn.onclick = () => {
+        document.querySelectorAll(`${containerSelector} ${cardSelector}`).forEach(el => el.classList.add("revealed"));
+        document.querySelectorAll(`${containerSelector} .cloze-gap`).forEach(el => el.classList.add("shown"));
+      };
+      if (hideBtn) hideBtn.onclick = () => {
+        document.querySelectorAll(`${containerSelector} ${cardSelector}`).forEach(el => el.classList.remove("revealed"));
+        document.querySelectorAll(`${containerSelector} .cloze-gap`).forEach(el => el.classList.remove("shown"));
+      };
+    }
+
     function renderTopicStage() {
       const t = DATA.topics[curTopicIdx];
       if (!t) return;
       document.getElementById("topic-badge").textContent = `主题 ${String(t.index).padStart(2, "0")}`;
+      document.getElementById("focus-topic-label").textContent = `主题 ${String(t.index).padStart(2, "0")} · ${t.shortTitle}`;
       document.getElementById("topic-heat").textContent = t.heat.replace(/（.*）/, "").trim() || "★★★★★";
       document.getElementById("topic-title").textContent = t.title;
 
@@ -803,22 +1501,28 @@
         stage.innerHTML = `
           <div class="ctrl-bar">
             <div class="ctrl-group">
-              <label class="toggle-lbl"><input type="checkbox" id="c-mask-en" ${maskEn ? "checked" : ""} /> 遮挡英文（看中背英）</label>
-              <label class="toggle-lbl"><input type="checkbox" id="c-mask-zh" ${maskZh ? "checked" : ""} /> 遮挡中文（看英想中）</label>
-              <label class="toggle-lbl"><input type="checkbox" id="c-unmastered" ${onlyUnmastered ? "checked" : ""} /> 仅看未背熟</label>
+              <button class="toggle-pill ${maskEn ? "on" : ""}" id="c-mask-en">🙈 遮挡英文（看中背英）</button>
+              <button class="toggle-pill ${maskZh ? "on" : ""}" id="c-mask-zh">🙈 遮挡中文（看英想中）</button>
+              <button class="toggle-pill ${onlyUnmastered ? "on" : ""}" id="c-unmastered">🎯 仅看未背熟</button>
             </div>
-            <span style="font-size:12.5px;color:var(--muted);">提示：开启遮挡后，点击卡片即可揭晓自查</span>
+            <div class="ctrl-group">
+              ${(maskEn || maskZh) ? `
+                <button class="act-btn" id="btn-batch-reveal">👁 全部揭晓</button>
+                <button class="act-btn" id="btn-batch-hide">🙈 重置遮挡</button>
+              ` : `<span style="font-size:12.5px;color:var(--muted);">开启遮挡后，点击卡片即可单独揭晓自查</span>`}
+            </div>
           </div>
           <div class="colloc-grid" id="c-grid"></div>
         `;
-        document.getElementById("c-mask-en").onchange = (e) => { maskEn = e.target.checked; if (maskEn) maskZh = false; renderTopicStage(); };
-        document.getElementById("c-mask-zh").onchange = (e) => { maskZh = e.target.checked; if (maskZh) maskEn = false; renderTopicStage(); };
-        document.getElementById("c-unmastered").onchange = (e) => { onlyUnmastered = e.target.checked; renderTopicStage(); };
+        document.getElementById("c-mask-en").onclick = () => { maskEn = !maskEn; if (maskEn) maskZh = false; renderTopicStage(); };
+        document.getElementById("c-mask-zh").onclick = () => { maskZh = !maskZh; if (maskZh) maskEn = false; renderTopicStage(); };
+        document.getElementById("c-unmastered").onclick = () => { onlyUnmastered = !onlyUnmastered; renderTopicStage(); };
+        bindBatchReveal("#c-grid", ".item-card");
 
         const grid = document.getElementById("c-grid");
         const list = onlyUnmastered ? t.collocations.filter(x => !state.mastered[x.id]) : t.collocations;
         if (!list.length) {
-          grid.innerHTML = `<div style="padding:28px;color:var(--emerald);font-weight:700;">🎉 本主题高分词伙已全部标记背熟！</div>`;
+          grid.innerHTML = `<div style="padding:28px;color:var(--emerald);font-weight:750;">🎉 本主题高分词伙已全部标记背熟！</div>`;
           return;
         }
         list.forEach(c => {
@@ -833,7 +1537,7 @@
             </div>
             <div class="ex-line ${maskEn ? "blur-mask" : ""}">${esc(c.ex)}</div>
             <div class="card-foot">
-              <div style="display:flex;gap:5px;">
+              <div style="display:flex;gap:5px;flex-wrap:wrap;">
                 <button class="act-btn" data-say="${esc(c.en)}" title="朗读词伙">🔊 词伙</button>
                 <button class="act-btn" data-say="${esc(c.ex)}" title="朗读例句">🔊 例句</button>
                 <button class="act-btn" data-copy="${esc(c.en)}">复制</button>
@@ -844,22 +1548,21 @@
               </div>
             </div>
           `;
-          card.onclick = (e) => {
-            if (e.target.closest("button")) return;
-            card.classList.toggle("revealed");
-          };
+          card.onclick = (e) => { if (!e.target.closest("button")) card.classList.toggle("revealed"); };
           card.querySelectorAll("[data-say]").forEach(b => b.onclick = (e) => { e.stopPropagation(); speak(b.dataset.say); });
           card.querySelector("[data-copy]").onclick = (e) => { e.stopPropagation(); copyText(c.en); };
           card.querySelector("[data-fav]").onclick = (e) => {
             e.stopPropagation();
-            toggleFav({ id: c.id, type: "高分词伙", label: t.shortTitle, en: c.en, zh: c.zh, extra: c.ex });
-            renderTopicStage();
+            preserveScroll(() => {
+              toggleFav({ id: c.id, type: "高分词伙", label: t.shortTitle, en: c.en, zh: c.zh, extra: c.ex });
+              renderTopicStage();
+            });
           };
           card.querySelector("[data-done]").onclick = (e) => {
             e.stopPropagation();
-            toggleMastered(c.id);
-            renderTopicStrip();
-            renderTopicStage();
+            preserveScroll(() => {
+              toggleMastered(c.id); renderTopicStrip(); renderTopicStage();
+            });
           };
           grid.appendChild(card);
         });
@@ -867,17 +1570,31 @@
         stage.innerHTML = `
           <div class="ctrl-bar">
             <div class="ctrl-group">
-              <button class="btn btn-sm ${sentMode === "read" ? "btn-primary" : "btn-outline"}" data-sm="read">完整精读模式</button>
-              <button class="btn btn-sm ${sentMode === "zh2en" ? "btn-primary" : "btn-outline"}" data-sm="zh2en">看中背英（遮挡英文）</button>
-              <button class="btn btn-sm ${sentMode === "cloze" ? "btn-primary" : "btn-outline"}" data-sm="cloze">关键词挖空默背</button>
+              <button class="btn btn-sm ${sentMode === "read" ? "btn-primary" : "btn-outline"}" data-sm="read">完整精读</button>
+              <button class="btn btn-sm ${sentMode === "zh2en" ? "btn-primary" : "btn-outline"}" data-sm="zh2en">看中背英</button>
+              <button class="btn btn-sm ${sentMode === "cloze" ? "btn-primary" : "btn-outline"}" data-sm="cloze">关键词挖空</button>
+              <button class="toggle-pill ${onlyUnmastered ? "on" : ""}" id="s-unmastered">🎯 仅未背熟</button>
             </div>
-            <span style="font-size:12.5px;color:var(--muted);">点击模糊句或蓝色空格即可局部/整句揭晓</span>
+            <div class="ctrl-group">
+              ${sentMode !== "read" ? `
+                <button class="act-btn" id="btn-batch-reveal">👁 全部揭晓</button>
+                <button class="act-btn" id="btn-batch-hide">🙈 重置遮挡</button>
+              ` : `<span style="font-size:12.5px;color:var(--muted);">点击模糊句或空格即可逐项揭晓</span>`}
+            </div>
           </div>
           <div class="sent-list" id="s-list"></div>
         `;
         stage.querySelectorAll("[data-sm]").forEach(b => b.onclick = () => { sentMode = b.dataset.sm; renderTopicStage(); });
+        document.getElementById("s-unmastered").onclick = () => { onlyUnmastered = !onlyUnmastered; renderTopicStage(); };
+        bindBatchReveal("#s-list", ".sent-card");
+
         const listEl = document.getElementById("s-list");
-        t.sentences.forEach((s, i) => {
+        const sList = onlyUnmastered ? t.sentences.filter(s => !state.mastered[s.id]) : t.sentences;
+        if (!sList.length) {
+          listEl.innerHTML = `<div style="padding:28px;color:var(--emerald);font-weight:750;">🎉 本主题 9 句高分论证句已全部背熟！</div>`;
+          return;
+        }
+        sList.forEach((s, i) => {
           const isM = !!state.mastered[s.id];
           const isF = !!state.favs[s.id];
           const isStar = s.tag.includes("★") || s.tag.includes("让步");
@@ -887,12 +1604,12 @@
           card.innerHTML = `
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
               <span class="pill ${isStar ? "pill-terra" : "pill-indigo"}">${i + 1}. ${esc(s.tag)}</span>
-              <div style="display:flex;gap:5px;">
+              <div style="display:flex;gap:5px;flex-wrap:wrap;">
                 <button class="act-btn" data-say="1">🔊 朗读</button>
                 <button class="act-btn" data-slow="1">🐢 慢速</button>
                 <button class="act-btn" data-copy="1">复制</button>
                 <button class="act-btn ${isF ? "on-amber" : ""}" data-fav="1">${isF ? "★ 本命句" : "☆ 收本命"}</button>
-                <button class="act-btn ${isM ? "on-emerald" : ""}" data-done="1">${isM ? "✓ 已背熟" : "标熟"}</button>
+                <button class="act-btn ${isM ? "on-emerald" : ""}" data-done="1">${isM ? "✓ 已熟" : "标熟"}</button>
               </div>
             </div>
             <div class="sent-en ${sentMode === "zh2en" ? "blur-mask" : ""}">${enContent}</div>
@@ -903,15 +1620,19 @@
             if (e.target.classList.contains("cloze-gap")) return;
             card.classList.toggle("revealed");
           };
-          card.querySelector("[data-say]").onclick = () => speak(s.en, 0.94);
-          card.querySelector("[data-slow]").onclick = () => speak(s.en, 0.76);
+          card.querySelector("[data-say]").onclick = () => speak(s.en);
+          card.querySelector("[data-slow]").onclick = () => speak(s.en, 0.74);
           card.querySelector("[data-copy]").onclick = () => copyText(s.en);
           card.querySelector("[data-fav]").onclick = () => {
-            toggleFav({ id: s.id, type: "高分论证句", label: `${t.shortTitle} · ${s.tag}`, en: s.en, zh: s.zh, extra: s.note });
-            renderTopicStage();
+            preserveScroll(() => {
+              toggleFav({ id: s.id, type: "高分论证句", label: `${t.shortTitle} · ${s.tag}`, en: s.en, zh: s.zh, extra: s.note });
+              renderTopicStage();
+            });
           };
           card.querySelector("[data-done]").onclick = () => {
-            toggleMastered(s.id); renderTopicStrip(); renderTopicStage();
+            preserveScroll(() => {
+              toggleMastered(s.id); renderTopicStrip(); renderTopicStage();
+            });
           };
           listEl.appendChild(card);
         });
@@ -925,23 +1646,23 @@
 
         const evHtml = t.evidence.map((ev, i) => `
           <div class="item-card" style="margin-bottom:10px;">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
-              <div style="font-weight:800;font-size:14.5px;color:var(--indigo);">论据 ${i + 1} · ${esc(ev.title)}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <div style="font-weight:850;font-size:14.8px;color:var(--indigo);">论据 ${i + 1} · ${esc(ev.title)}</div>
               <button class="act-btn" data-say="${esc(ev.text)}">🔊 朗读</button>
             </div>
-            <div style="font-family:var(--serif);font-size:15.5px;color:var(--text-2);line-height:1.7;">${esc(ev.text)}</div>
+            <div style="font-family:var(--serif);font-size:calc(15.5px * var(--fs));color:var(--text-2);line-height:1.72;">${esc(ev.text)}</div>
           </div>
         `).join("");
 
-        const trendHtml = t.trends.map(tr => `<div style="font-size:13.5px;color:var(--text-2);margin-bottom:5px;">${mdInline(tr)}</div>`).join("");
+        const trendHtml = t.trends.map(tr => `<div style="font-size:calc(13.8px * var(--fs));color:var(--text-2);margin-bottom:5px;">${mdInline(tr)}</div>`).join("");
 
         stage.innerHTML = `
-          <h3 style="font-size:15.5px;font-weight:800;margin-bottom:12px;">考场 30 秒出提纲：多维分论点卡片</h3>
+          <h3 style="font-size:15.5px;font-weight:850;margin-bottom:12px;">考场 30 秒出提纲：多维分论点卡片</h3>
           <div class="quad-grid">${quadHtml}</div>
-          <h3 style="font-size:15.5px;font-weight:800;margin:18px 0 10px;">现代精炼论据素材库（直接嵌入主体段）</h3>
+          <h3 style="font-size:15.5px;font-weight:850;margin:18px 0 10px;">现代精炼论据素材库（直接嵌入主体段）</h3>
           <div>${evHtml}</div>
           <div style="margin-top:18px;background:var(--surface-2);padding:15px 18px;border-radius:14px;">
-            <div style="font-weight:800;font-size:14px;margin-bottom:8px;color:var(--terra);">近 5 年真题映射与高潜命题切入点</div>
+            <div style="font-weight:850;font-size:14px;margin-bottom:8px;color:var(--terra);">近 5 年真题映射与高潜命题切入点</div>
             ${trendHtml}
           </div>
         `;
@@ -954,60 +1675,73 @@
         const renderPara = (p) => {
           const clean = p.replace(/\*\*/g, "");
           if (essayCloze) return clozeSentenceHtml(clean);
-          // Split into clickable TTS sentences
           const sents = clean.match(/[^.!?]+[.!?]+(\s|$)/g) || [clean];
           return sents.map(sent => {
             let htmlS = esc(sent);
             if (essayHighlight) {
               htmlS = htmlS.replace(kwRegex, m => `<span class="hl-kw">${m}</span>`);
             }
-            return `<span class="essay-sent" data-say="${esc(sent.trim())}" title="点击朗读此句">${htmlS}</span>`;
+            return `<span class="essay-sent" data-say="${esc(sent.trim())}" title="轻触朗读此句">${htmlS}</span>`;
           }).join("");
         };
 
         stage.innerHTML = `
           <div class="ctrl-bar">
             <div class="ctrl-group">
-              <button class="btn btn-primary btn-sm" id="es-read-all">🔊 通篇朗读范文</button>
-              <button class="btn btn-outline btn-sm" id="es-stop">⏹ 停止朗读</button>
-              <button class="btn btn-outline btn-sm" id="es-copy">📋 复制范文</button>
+              <button class="btn btn-primary btn-sm" id="es-read-all">🔊 通篇朗读</button>
+              <button class="btn btn-outline btn-sm" id="es-stop">⏹ 停止</button>
+              <button class="btn btn-outline btn-sm" id="es-copy">📋 复制</button>
+              <button class="btn btn-outline btn-sm" id="es-timer">⏱ 30m 写作计时</button>
             </div>
             <div class="ctrl-group">
-              <label class="toggle-lbl"><input type="checkbox" id="es-hl" ${essayHighlight ? "checked" : ""} /> 高亮高级衔接与学术词</label>
-              <label class="toggle-lbl"><input type="checkbox" id="es-cloze" ${essayCloze ? "checked" : ""} /> 挖空背诵模式</label>
+              <button class="toggle-pill ${essayHighlight ? "on" : ""}" id="es-hl">✨ 高亮衔接词</button>
+              <button class="toggle-pill ${essayCloze ? "on" : ""}" id="es-cloze">🧩 挖空背诵</button>
+              ${essayCloze ? `<button class="act-btn" id="btn-batch-reveal">👁 全显</button><button class="act-btn" id="btn-batch-hide">🙈 重遮</button>` : ""}
               <span class="pill pill-emerald">${esc(es.wordCount || "~195 words")}</span>
             </div>
           </div>
-          <div class="essay-box">
+          <div class="essay-box" id="essay-box">
             <div class="essay-prompt">${mdInline(es.prompt)}</div>
             ${es.paragraphs.map(p => `<p class="essay-para">${renderPara(p)}</p>`).join("")}
-            <div style="font-size:12px;color:var(--muted);text-align:right;">提示：点击范文中任意一句即可单句朗读跟读；勾选「挖空背诵模式」测试整篇回想。</div>
+            <div style="font-size:12.5px;color:var(--muted);text-align:right;">提示：轻触范文中任意一句即可单句朗读跟读；开启「挖空背诵」可逐空默背。</div>
           </div>
-          <h3 style="font-size:15.5px;font-weight:800;margin-bottom:10px;">逐段 14 分亮点拆解</h3>
+          <h3 style="font-size:15.5px;font-weight:850;margin-bottom:10px;">逐段 14 分亮点拆解</h3>
           <div class="dissect-list">
             ${es.dissection.map(d => `<div class="dissect-item">${mdInline(d)}</div>`).join("")}
           </div>
         `;
-        document.getElementById("es-read-all").onclick = () => speak(fullText, 0.92);
+        document.getElementById("es-read-all").onclick = () => speak(fullText);
         document.getElementById("es-stop").onclick = () => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); };
         document.getElementById("es-copy").onclick = () => copyText(fullText);
-        document.getElementById("es-hl").onchange = (e) => { essayHighlight = e.target.checked; renderTopicStage(); };
-        document.getElementById("es-cloze").onchange = (e) => { essayCloze = e.target.checked; renderTopicStage(); };
-        stage.querySelectorAll(".essay-sent").forEach(sp => sp.onclick = () => speak(sp.dataset.say, 0.92));
+        document.getElementById("es-timer").onclick = () => { startExamTimer(30, "写作标准实战（30 分钟）"); toast("⏱ 30 分钟写作倒计时已启动"); };
+        document.getElementById("es-hl").onclick = () => { essayHighlight = !essayHighlight; renderTopicStage(); };
+        document.getElementById("es-cloze").onclick = () => { essayCloze = !essayCloze; renderTopicStage(); };
+        bindBatchReveal("#essay-box", ".essay-para");
+        stage.querySelectorAll(".essay-sent").forEach(sp => {
+          sp.onclick = () => {
+            stage.querySelectorAll(".essay-sent.speaking").forEach(x => x.classList.remove("speaking"));
+            sp.classList.add("speaking");
+            speak(sp.dataset.say);
+          };
+        });
       } else if (curTopicSub === "translation") {
         stage.innerHTML = `
           <div class="ctrl-bar">
             <div class="ctrl-group">
-              <span style="font-weight:800;font-size:14px;">${esc(t.translationTitle)}</span>
-              <label class="toggle-lbl"><input type="checkbox" id="tr-mask" ${maskEn ? "checked" : ""} /> 遮挡英文自测</label>
+              <span style="font-weight:850;font-size:14px;">${esc(t.translationTitle)}</span>
+              <button class="toggle-pill ${maskEn ? "on" : ""}" id="tr-mask">🙈 遮挡英文自测</button>
             </div>
-            <span style="font-size:12.5px;color:var(--muted);">点击词卡揭晓权威英译</span>
+            <div class="ctrl-group">
+              ${maskEn ? `<button class="act-btn" id="btn-batch-reveal">👁 全部揭晓</button><button class="act-btn" id="btn-batch-hide">🙈 重置遮挡</button>` : `<span style="font-size:12.5px;color:var(--muted);">点击词卡揭晓权威英译</span>`}
+            </div>
           </div>
           <div class="colloc-grid" id="tr-terms" style="margin-bottom:22px;"></div>
-          <h3 style="font-size:15.5px;font-weight:800;margin-bottom:12px;">高难度汉译英自测台（先试译，再展开拆解与参考译文）</h3>
+          <h3 style="font-size:15.5px;font-weight:850;margin-bottom:12px;">高难度汉译英自测台（自动保存草稿 · 边练边展开参考译文）</h3>
           <div id="tr-drills"></div>
         `;
-        document.getElementById("tr-mask").onchange = (e) => { maskEn = e.target.checked; renderTopicStage(); };
+        document.getElementById("tr-mask").onclick = () => { maskEn = !maskEn; renderTopicStage(); };
+        bindBatchReveal("#tr-terms", ".item-card");
+
         const tGrid = document.getElementById("tr-terms");
         t.translations.forEach(tr => {
           const isM = !!state.mastered[tr.id];
@@ -1016,7 +1750,7 @@
           card.className = `item-card ${isM ? "mastered" : ""}`;
           card.innerHTML = `
             <div class="zh-meaning">${esc(tr.zh)}</div>
-            <div class="en-phrase ${maskEn ? "blur-mask" : ""}" style="font-size:16px;">${esc(tr.en)}</div>
+            <div class="en-phrase ${maskEn ? "blur-mask" : ""}" style="font-size:calc(16px * var(--fs));">${esc(tr.en)}</div>
             <div class="card-foot">
               <button class="act-btn" data-say="${esc(tr.en)}">🔊 朗读</button>
               <div style="display:flex;gap:5px;">
@@ -1029,35 +1763,47 @@
           card.querySelector("[data-say]").onclick = (e) => { e.stopPropagation(); speak(tr.en); };
           card.querySelector("[data-fav]").onclick = (e) => {
             e.stopPropagation();
-            toggleFav({ id: tr.id, type: "翻译高频词", label: t.shortTitle, en: tr.en, zh: tr.zh, extra: "" });
-            renderTopicStage();
+            preserveScroll(() => {
+              toggleFav({ id: tr.id, type: "翻译高频词", label: t.shortTitle, en: tr.en, zh: tr.zh, extra: "" });
+              renderTopicStage();
+            });
           };
           card.querySelector("[data-done]").onclick = (e) => {
             e.stopPropagation();
-            toggleMastered(tr.id); renderTopicStrip(); renderTopicStage();
+            preserveScroll(() => {
+              toggleMastered(tr.id); renderTopicStrip(); renderTopicStage();
+            });
           };
           tGrid.appendChild(card);
         });
 
         const dBox = document.getElementById("tr-drills");
         t.translationDrills.forEach((d, idx) => {
+          const draftKey = `td_${t.index}_${idx}`;
+          const savedVal = (state.drafts && state.drafts[draftKey]) || "";
           const box = document.createElement("div");
           box.className = "trans-card";
           box.innerHTML = `
-            <div style="font-weight:800;font-size:14px;color:var(--indigo);">长难句演练 ${idx + 1}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+              <div style="font-weight:850;font-size:14.5px;color:var(--indigo);">长难句演练 ${idx + 1}</div>
+              <button class="act-btn" data-clear-draft="1">清空草稿</button>
+            </div>
             <div class="trans-src">${esc(d.zh)}</div>
-            <textarea class="trans-area" placeholder="在这里手打你的英文试译（练句干+降级结构）..."></textarea>
-            <div style="display:flex;gap:8px;margin-top:10px;">
+            <textarea class="trans-area" placeholder="在这里手打你的英文试译（输入会自动保存在本设备）...">${esc(savedVal)}</textarea>
+            <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
               <button class="btn btn-primary btn-sm" data-toggle-ref="1">展开拆解与参考译文</button>
               <button class="btn btn-outline btn-sm" data-say="${esc(d.en)}">🔊 朗读参考译文</button>
             </div>
             <div class="trans-ref">
-              <div style="font-size:13px;color:var(--terra);font-weight:700;margin-bottom:6px;">拆解思路：${mdInline(d.analysis)}</div>
-              <div style="font-family:var(--serif);font-size:16px;color:var(--text);line-height:1.7;">${esc(d.en)}</div>
+              <div style="font-size:13.5px;color:var(--terra);font-weight:750;margin-bottom:6px;">拆解思路：${mdInline(d.analysis)}</div>
+              <div style="font-family:var(--serif);font-size:calc(16.5px * var(--fs));color:var(--text);line-height:1.72;">${esc(d.en)}</div>
             </div>
           `;
+          const area = box.querySelector(".trans-area");
+          area.oninput = () => { state.drafts[draftKey] = area.value; save(); };
+          box.querySelector("[data-clear-draft]").onclick = () => { area.value = ""; delete state.drafts[draftKey]; save(); toast("草稿已清空"); };
           box.querySelector("[data-toggle-ref]").onclick = () => box.querySelector(".trans-ref").classList.toggle("open");
-          box.querySelector("[data-say]").onclick = () => speak(d.en, 0.92);
+          box.querySelector("[data-say]").onclick = () => speak(d.en);
           dBox.appendChild(box);
         });
       }
@@ -1069,20 +1815,23 @@
       switchView("drill");
     };
     document.getElementById("btn-drill-this-topic").onclick = () => {
-      const t = DATA.topics[curTopicIdx];
-      const items = [
-        ...t.collocations.map(c => ({ id: c.id, type: "高分词伙", label: t.shortTitle, en: c.en, zh: c.zh, extra: c.ex })),
-        ...t.sentences.map(s => ({ id: s.id, type: "高分论证句", label: `${t.shortTitle} · ${s.tag}`, en: s.en, zh: s.zh, extra: s.note })),
-        ...t.translations.map(tr => ({ id: tr.id, type: "翻译高频词", label: t.shortTitle, en: tr.en, zh: tr.zh, extra: "" })),
-      ];
-      startCustomDrill(items);
+      document.getElementById("drill-deck").value = `topic_${curTopicIdx}`;
+      initDrill();
       switchView("drill");
     };
 
     // ================= 2. IMMERSIVE ACTIVE-RECALL DRILL =================
     function buildDeckItems(deckKey) {
       let list = [];
-      if (deckKey === "all_collocs") {
+      if (deckKey.startsWith("topic_")) {
+        const idx = Number(deckKey.replace("topic_", ""));
+        const t = DATA.topics[idx];
+        if (t) {
+          t.collocations.forEach(c => list.push({ id: c.id, type: "高分词伙", label: t.shortTitle, en: c.en, zh: c.zh, extra: c.ex }));
+          t.sentences.forEach(s => list.push({ id: s.id, type: "高分论证句", label: `${t.shortTitle} · ${s.tag}`, en: s.en, zh: s.zh, extra: s.note }));
+          t.translations.forEach(tr => list.push({ id: tr.id, type: "翻译高频词", label: t.shortTitle, en: tr.en, zh: tr.zh, extra: "" }));
+        }
+      } else if (deckKey === "all_collocs") {
         DATA.topics.forEach(t => t.collocations.forEach(c => list.push({ id: c.id, type: "高分词伙", label: t.shortTitle, en: c.en, zh: c.zh, extra: c.ex })));
       } else if (deckKey === "all_sents") {
         DATA.topics.forEach(t => t.sentences.forEach(s => list.push({ id: s.id, type: "高分论证句", label: `${t.shortTitle} · ${s.tag}`, en: s.en, zh: s.zh, extra: s.note })));
@@ -1100,14 +1849,13 @@
     }
 
     function startCustomDrill(items) {
-      const onlyUn = document.getElementById("drill-only-unmastered").checked;
-      const shuf = document.getElementById("drill-shuffle").checked;
-      let q = onlyUn ? items.filter(x => !state.mastered[x.id]) : items.slice();
-      if (shuf) q.sort(() => Math.random() - 0.5);
+      let q = drillOnlyUnmastered ? items.filter(x => !state.mastered[x.id]) : items.slice();
+      if (drillShuffle) q.sort(() => Math.random() - 0.5);
       drillQueue = q;
       drillPos = 0;
       drillFlipped = false;
       drillSession = { ok: 0, retry: 0 };
+      drillUndoStack = [];
       renderDrillCard();
     }
 
@@ -1118,22 +1866,68 @@
 
     document.getElementById("drill-deck").onchange = initDrill;
     document.getElementById("drill-dir").onchange = renderDrillCard;
-    document.getElementById("drill-only-unmastered").onchange = initDrill;
-    document.getElementById("drill-shuffle").onchange = initDrill;
+    document.getElementById("btn-drill-unmastered").onclick = () => {
+      drillOnlyUnmastered = !drillOnlyUnmastered;
+      document.getElementById("btn-drill-unmastered").classList.toggle("on", drillOnlyUnmastered);
+      initDrill();
+    };
+    document.getElementById("btn-drill-shuffle").onclick = () => {
+      drillShuffle = !drillShuffle;
+      document.getElementById("btn-drill-shuffle").classList.toggle("on", drillShuffle);
+      initDrill();
+    };
     document.getElementById("btn-restart-drill").onclick = initDrill;
+
+    function updateDrillUndoBtn() {
+      const btn = document.getElementById("drill-undo");
+      btn.disabled = drillUndoStack.length === 0;
+      btn.style.opacity = drillUndoStack.length ? "1" : "0.45";
+    }
+
+    function performDrillUndo() {
+      if (!drillUndoStack.length) { toast("没有可撤回的评分"); return; }
+      const snap = drillUndoStack.pop();
+      if (snap.pushedRetry && drillQueue.length && drillQueue[drillQueue.length - 1].id === snap.id) {
+        drillQueue.pop();
+      }
+      if (snap.prevMastered) state.mastered[snap.id] = true;
+      else delete state.mastered[snap.id];
+      state.daily[snap.dayKey] = snap.prevDaily;
+      drillSession = snap.prevSession;
+      drillPos = snap.drillPos;
+      save(); updateKpis(); updateDrillUndoBtn();
+      renderDrillCard();
+      toast("已撤回上一张评分");
+    }
+    document.getElementById("drill-undo").onclick = performDrillUndo;
+
+    function renderDrillSticky(htmlStr) {
+      const bar = document.getElementById("drill-sticky-bar");
+      if (!htmlStr) { bar.style.display = "none"; bar.innerHTML = ""; }
+      else { bar.style.display = "block"; bar.innerHTML = htmlStr; }
+    }
 
     function renderDrillCard() {
       const card = document.getElementById("drill-card");
+      card.style.transform = "";
+      card.style.opacity = "";
       const total = drillQueue.length;
+      const pct = total ? Math.min(100, Math.round((drillPos + 1) / total * 100)) : 0;
       document.getElementById("drill-counter").textContent = total ? `第 ${Math.min(drillPos + 1, total)} / ${total} 张` : "队列为空";
       document.getElementById("drill-session-info").textContent = `本轮背熟 ${drillSession.ok} · 需回炉 ${drillSession.retry}`;
-      document.getElementById("drill-bar").style.width = total ? `${Math.min(100, Math.round((drillPos + 1) / total * 100))}%` : "0%";
+      document.getElementById("drill-bar").style.width = `${pct}%`;
+      document.getElementById("focus-line-fill").style.width = `${pct}%`;
+      updateDrillUndoBtn();
 
       if (!total) {
-        card.innerHTML = `<div style="margin:auto;text-align:center;padding:30px;"><h3>当前筛选队列暂无待背卡片</h3><p style="color:var(--muted);margin-top:8px;">请切换卡组、取消“仅刷未背熟”，或先到主题馆点击 ☆ 收藏本命表达。</p></div>`;
+        renderDrillSticky("");
+        card.onclick = null;
+        card.innerHTML = `<div style="margin:auto;text-align:center;padding:30px;"><h3>当前筛选队列暂无待背卡片</h3><p style="color:var(--muted);margin-top:8px;">请切换卡组、关闭“仅未背熟”，或先到主题馆点击 ☆ 收藏本命表达。</p></div>`;
         return;
       }
       if (drillPos >= total) {
+        renderDrillSticky("");
+        card.onclick = null;
         card.innerHTML = `
           <div style="margin:auto;text-align:center;padding:30px;">
             <div style="font-size:46px;">🏆</div>
@@ -1160,32 +1954,32 @@
               <span class="pill pill-amber">${esc(it.label)}</span>
               ${isM ? `<span class="pill pill-emerald">已背熟</span>` : ""}
             </div>
-            <button class="act-btn ${isF ? "on-amber" : ""}" id="dr-fav">${isF ? "★ 已收入本命库" : "☆ 收藏 (F)"}</button>
+            <button class="act-btn ${isF ? "on-amber" : ""}" id="dr-fav">${isF ? "★ 已藏" : "☆ 收藏"}</button>
           </div>
           <div class="drill-front ${frontIsZh ? "" : "serif"}">${esc(frontIsZh ? it.zh : it.en)}</div>
           <div class="drill-reveal-zone" id="dr-flip">
-            <div style="font-weight:800;font-size:15px;">先在脑中（或口头）完整说出对应${frontIsZh ? "英文高分表达" : "中文释义与用法"}</div>
-            <div style="font-size:13px;color:var(--muted);margin-top:4px;">点击此处或按 <kbd>Space</kbd> 揭晓答案与朗读</div>
+            <div style="font-weight:800;font-size:calc(15.5px * var(--fs));">先在脑中或口头说出完整${frontIsZh ? "英文高分表达" : "中文释义与用法"}</div>
+            <div style="font-size:13px;color:var(--muted);margin-top:4px;">轻触卡片任意处或点击下方按钮揭晓并朗读</div>
           </div>
           <div class="drill-back" id="dr-back" style="display:none;">
             <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
-              <div style="font-family:var(--serif);font-size:21px;font-weight:700;color:var(--indigo);line-height:1.55;">${esc(it.en)}</div>
-              <button class="btn btn-outline btn-sm" id="dr-say">🔊 朗读</button>
+              <div style="font-family:var(--serif);font-size:calc(21px * var(--fs));font-weight:700;color:var(--indigo);line-height:1.58;">${esc(it.en)}</div>
+              <button class="btn btn-outline btn-sm" id="dr-say" style="flex-shrink:0;">🔊 朗读</button>
             </div>
-            <div style="font-size:15px;color:var(--text-2);margin-top:8px;font-weight:600;">${esc(it.zh)}</div>
+            <div style="font-size:calc(15px * var(--fs));color:var(--text-2);margin-top:8px;font-weight:600;">${esc(it.zh)}</div>
             ${it.extra ? `<div class="sent-note" style="margin-top:10px;">${mdInline(it.extra)}</div>` : ""}
           </div>
         </div>
-        <div class="rate-grid" id="dr-rates" style="display:none;">
-          <button class="rate-btn rate-hard" data-r="hard">1 · 没背出（本轮回炉）</button>
-          <button class="rate-btn rate-mid" data-r="mid">2 · 有点卡壳（暂不标熟）</button>
-          <button class="rate-btn rate-ok" data-r="ok">3 · 秒出已背熟 ✓</button>
-        </div>
       `;
+      renderDrillSticky(`<button class="btn btn-primary" id="btn-drill-sticky-flip" style="width:100%;min-height:48px;font-size:15px;">👁 揭晓参考表达并朗读</button>`);
       document.getElementById("dr-flip").onclick = revealDrill;
-      document.getElementById("dr-say").onclick = () => speak(it.en);
-      document.getElementById("dr-fav").onclick = () => { toggleFav(it); renderDrillCard(); };
-      card.querySelectorAll("[data-r]").forEach(b => b.onclick = () => rateDrill(b.dataset.r));
+      document.getElementById("btn-drill-sticky-flip").onclick = revealDrill;
+      document.getElementById("dr-say").onclick = (e) => { e.stopPropagation(); speak(it.en); };
+      document.getElementById("dr-fav").onclick = (e) => { e.stopPropagation(); toggleFav(it); renderDrillCard(); };
+      card.onclick = (e) => {
+        if (drillFlipped || e.target.closest("button")) return;
+        revealDrill();
+      };
     }
 
     function revealDrill() {
@@ -1194,35 +1988,109 @@
       const it = drillQueue[drillPos];
       const f = document.getElementById("dr-flip");
       const b = document.getElementById("dr-back");
-      const r = document.getElementById("dr-rates");
       if (f) f.style.display = "none";
       if (b) b.style.display = "block";
-      if (r) r.style.display = "grid";
+      renderDrillSticky(`
+        <div class="rate-grid">
+          <button class="rate-btn rate-hard" data-r="hard">没背出<small>本轮回炉</small></button>
+          <button class="rate-btn rate-mid" data-r="mid">有点卡壳<small>暂不标熟</small></button>
+          <button class="rate-btn rate-ok" data-r="ok">秒出已熟 ✓<small>推进下张</small></button>
+        </div>
+      `);
+      document.querySelectorAll("#drill-sticky-bar [data-r]").forEach(btn => {
+        btn.onclick = () => rateDrill(btn.dataset.r);
+      });
       if (it) speak(it.en);
     }
 
     function rateDrill(r) {
       const it = drillQueue[drillPos];
       if (!it) return;
+      const d = todayStr();
+      const pushedRetry = r === "hard";
+      drillUndoStack.push({
+        drillPos,
+        id: it.id,
+        prevMastered: !!state.mastered[it.id],
+        dayKey: d,
+        prevDaily: state.daily[d] || 0,
+        prevSession: { ...drillSession },
+        pushedRetry,
+      });
+      if (drillUndoStack.length > 30) drillUndoStack.shift();
+
+      recordDaily(1);
       if (r === "ok") {
         state.mastered[it.id] = true;
         drillSession.ok++;
       } else {
         delete state.mastered[it.id];
         drillSession.retry++;
-        if (r === "hard") drillQueue.push(it);
+        if (pushedRetry) drillQueue.push(it);
       }
       save(); updateKpis();
       drillPos++;
       renderDrillCard();
+      window.scrollTo({ top: 0, behavior: "instant" });
     }
 
     document.getElementById("drill-prev").onclick = () => { if (drillPos > 0) { drillPos--; renderDrillCard(); } };
     document.getElementById("drill-next").onclick = () => { if (drillPos < drillQueue.length) { drillPos++; renderDrillCard(); } };
 
+    // Tablet Touch Swipe Gesture on Drill Card
+    (function bindDrillSwipe() {
+      const el = document.getElementById("drill-card");
+      let sx = 0, sy = 0, dx = 0, tracking = false, locked = false;
+      el.addEventListener("touchstart", (e) => {
+        if (e.touches.length !== 1) return;
+        sx = e.touches[0].clientX;
+        sy = e.touches[0].clientY;
+        dx = 0; tracking = true; locked = false;
+      }, { passive: true });
+      el.addEventListener("touchmove", (e) => {
+        if (!tracking) return;
+        const cx = e.touches[0].clientX - sx;
+        const cy = e.touches[0].clientY - sy;
+        if (!locked) {
+          if (Math.abs(cy) > Math.abs(cx) && Math.abs(cy) > 12) { tracking = false; return; }
+          if (Math.abs(cx) > 18 && Math.abs(cx) > Math.abs(cy) * 1.4) { locked = true; el.classList.add("swiping"); }
+        }
+        if (locked) {
+          dx = cx;
+          const damp = Math.max(-120, Math.min(120, dx * 0.65));
+          el.style.transform = `translateX(${damp}px)`;
+          el.style.opacity = String(Math.max(0.55, 1 - Math.abs(damp) / 260));
+        }
+      }, { passive: true });
+      el.addEventListener("touchend", () => {
+        if (!tracking) return;
+        tracking = false;
+        el.classList.remove("swiping");
+        if (locked && dx < -68 && drillPos < drillQueue.length - 1) {
+          drillPos++; renderDrillCard();
+        } else if (locked && dx > 68 && drillPos > 0) {
+          drillPos--; renderDrillCard();
+        } else {
+          el.style.transform = "";
+          el.style.opacity = "";
+        }
+      }, { passive: true });
+    })();
+
+    // Keyboard shortcuts
     document.addEventListener("keydown", (e) => {
-      if (!document.getElementById("view-drill").classList.contains("active")) return;
+      if (e.key === "Escape") {
+        if (sheet.classList.contains("open")) { sheet.classList.remove("open"); return; }
+        if (focusActive) { setFocusMode(false); return; }
+      }
       if (document.activeElement && ["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+      if (e.shiftKey && e.key.toLowerCase() === "f") {
+        e.preventDefault();
+        setFocusMode(!focusActive);
+        return;
+      }
+      if (!document.getElementById("view-drill").classList.contains("active")) return;
+      if (e.key.toLowerCase() === "z") { performDrillUndo(); return; }
       const it = drillQueue[drillPos];
       if (!it) return;
       if (e.code === "Space") { e.preventDefault(); if (!drillFlipped) revealDrill(); }
@@ -1251,12 +2119,17 @@
       if (curPbTab === "upgrades") {
         stage.innerHTML = `
           <div class="ctrl-bar">
-            <label class="toggle-lbl"><input type="checkbox" id="up-mask" ${upMaskGood ? "checked" : ""} /> 默认遮挡 14 分升级版（逼自己先想怎么改写，点击卡片揭晓）</label>
-            <span style="font-size:12.5px;color:var(--muted);">彻底戒掉全中国考生都在背的陈词滥调</span>
+            <div class="ctrl-group">
+              <button class="toggle-pill ${upMaskGood ? "on" : ""}" id="up-mask">🙈 遮挡 14 分升级版（先想再点卡片揭晓）</button>
+            </div>
+            <div class="ctrl-group">
+              ${upMaskGood ? `<button class="act-btn" id="btn-batch-reveal">👁 全部揭晓</button><button class="act-btn" id="btn-batch-hide">🙈 重置遮挡</button>` : `<span style="font-size:12.5px;color:var(--muted);">彻底戒掉全中国考生都在背的陈词滥调</span>`}
+            </div>
           </div>
           <div class="upgrade-grid" id="up-grid"></div>
         `;
-        document.getElementById("up-mask").onchange = (e) => { upMaskGood = e.target.checked; renderPhrasebank(); };
+        document.getElementById("up-mask").onclick = () => { upMaskGood = !upMaskGood; renderPhrasebank(); };
+        bindBatchReveal("#up-grid", ".upgrade-card");
         const grid = document.getElementById("up-grid");
         (DATA.guide.upgrades || []).forEach(u => {
           const isF = !!state.favs[u.id];
@@ -1264,7 +2137,7 @@
           const card = document.createElement("div");
           card.className = `upgrade-card ${isM ? "mastered" : ""}`;
           card.innerHTML = `
-            <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
               <span class="pill pill-indigo">${esc(u.category)}</span>
               <div style="display:flex;gap:5px;">
                 <button class="act-btn" data-say="${esc(u.good)}">🔊</button>
@@ -1274,7 +2147,7 @@
             </div>
             <div class="up-bad">❌ ${esc(u.bad)}</div>
             <div class="up-good ${upMaskGood ? "blur-mask" : ""}">✅ ${esc(u.good)}</div>
-            <div style="font-size:12.5px;color:var(--muted);">升级原理：${esc(u.principle)}</div>
+            <div style="font-size:12.8px;color:var(--muted);">升级原理：${esc(u.principle)}</div>
           `;
           card.onclick = (e) => { if (!e.target.closest("button")) card.classList.toggle("revealed"); };
           card.querySelector("[data-say]").onclick = (e) => { e.stopPropagation(); speak(u.good); };
@@ -1290,7 +2163,7 @@
         (DATA.phrasebank.modules || []).forEach(mod => {
           const sec = document.createElement("div");
           sec.className = "studio-panel";
-          sec.style.marginBottom = "18px";
+          sec.style.marginBottom = "16px";
           sec.innerHTML = `
             <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;color:var(--indigo);">${esc(mod.title)}</h3>
             <div class="sent-list">
@@ -1306,18 +2179,20 @@
                         <button class="act-btn ${isF ? "on-amber" : ""}" data-fav-id="${esc(it.id)}">${isF ? "★ 本命" : "☆ 收藏"}</button>
                       </div>
                     </div>
-                    <div class="sent-en" style="font-size:16.5px;margin:7px 0 4px;">${esc(it.en)}</div>
-                    ${it.zh ? `<div class="sent-zh" style="font-size:13.5px;">${esc(it.zh)}</div>` : ""}
+                    <div class="sent-en" style="font-size:calc(16.8px * var(--fs));margin:7px 0 4px;">${esc(it.en)}</div>
+                    ${it.zh ? `<div class="sent-zh" style="font-size:calc(13.8px * var(--fs));">${esc(it.zh)}</div>` : ""}
                   </div>
                 `;
               }).join("")}
             </div>
             ${mod.hedging && mod.hedging.length ? `
-              <h4 style="font-size:14px;font-weight:800;margin:16px 0 6px;color:var(--emerald);">学术严谨限定词（Hedging 工具包）</h4>
-              <table class="clean-tbl">
-                <thead><tr><th>功能</th><th>高分措辞</th><th>示范用法</th></tr></thead>
-                <tbody>${mod.hedging.map(h => `<tr><td><b>${esc(h.fn)}</b></td><td>${mdInline(h.phrases)}</td><td style="font-family:var(--serif)">${esc(h.ex)}</td></tr>`).join("")}</tbody>
-              </table>
+              <h4 style="font-size:14px;font-weight:850;margin:16px 0 6px;color:var(--emerald);">学术严谨限定词（Hedging 工具包）</h4>
+              <div class="table-wrap">
+                <table class="clean-tbl">
+                  <thead><tr><th>功能</th><th>高分措辞</th><th>示范用法</th></tr></thead>
+                  <tbody>${mod.hedging.map(h => `<tr><td><b>${esc(h.fn)}</b></td><td>${mdInline(h.phrases)}</td><td style="font-family:var(--serif)">${esc(h.ex)}</td></tr>`).join("")}</tbody>
+                </table>
+              </div>
             ` : ""}
           `;
           sec.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say));
@@ -1330,16 +2205,18 @@
         });
       } else if (curPbTab === "words") {
         stage.innerHTML = `
-          <div class="studio-panel" style="margin-bottom:18px;">
+          <div class="studio-panel" style="margin-bottom:16px;">
             <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;">14 组高频弱词 → 学术强词升级表</h3>
-            <table class="clean-tbl">
-              <thead><tr><th>中文含义</th><th>避免重复的基础词</th><th>六级高分精准替换（附搭配）</th></tr></thead>
-              <tbody>
-                ${(DATA.phrasebank.wordUpgrades || []).map(w => `
-                  <tr><td><b>${esc(w.zh)}</b></td><td style="color:var(--rose);text-decoration:line-through">${esc(w.basic)}</td><td>${mdInline(w.advanced)}</td></tr>
-                `).join("")}
-              </tbody>
-            </table>
+            <div class="table-wrap">
+              <table class="clean-tbl">
+                <thead><tr><th>中文含义</th><th>避免重复的基础词</th><th>六级高分精准替换（附搭配）</th></tr></thead>
+                <tbody>
+                  ${(DATA.phrasebank.wordUpgrades || []).map(w => `
+                    <tr><td><b>${esc(w.zh)}</b></td><td style="color:var(--rose);text-decoration:line-through">${esc(w.basic)}</td><td>${mdInline(w.advanced)}</td></tr>
+                  `).join("")}
+                </tbody>
+              </table>
+            </div>
           </div>
           <div class="studio-panel">
             <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;">考场 6 大“零失误”高分句式工具箱</h3>
@@ -1348,8 +2225,8 @@
                 <div class="sent-card">
                   <div style="font-weight:850;color:var(--indigo);margin-bottom:6px;">${i + 1}. ${esc(p.title)}</div>
                   ${p.examples.map(ex => `
-                    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;">
-                      <span style="font-family:var(--serif);font-size:16px;">${esc(ex)}</span>
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:7px;">
+                      <span style="font-family:var(--serif);font-size:calc(16px * var(--fs));">${esc(ex)}</span>
                       <button class="act-btn" data-say="${esc(ex)}">🔊</button>
                     </div>
                   `).join("")}
@@ -1361,7 +2238,7 @@
         stage.querySelectorAll("[data-say]").forEach(b => b.onclick = () => speak(b.dataset.say));
       } else if (curPbTab === "blueprints") {
         stage.innerHTML = `
-          <div class="studio-panel" style="margin-bottom:18px;">
+          <div class="studio-panel" style="margin-bottom:16px;">
             <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;color:var(--rose);">临考 4 条阅卷心理红线</h3>
             <div class="quad-grid" style="margin-bottom:0;">
               ${(DATA.guide.redlines || []).map((r, i) => `
@@ -1372,27 +2249,33 @@
               `).join("")}
             </div>
           </div>
-          <div class="studio-panel" style="margin-bottom:18px;">
+          <div class="studio-panel" style="margin-bottom:16px;">
             <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;">近 5 年六级四大高频题型结构蓝图</h3>
             <div class="sent-list">
               ${(DATA.guide.blueprints || []).map(b => `
                 <div class="sent-card">
                   <div style="font-weight:850;font-size:15.5px;color:var(--indigo);margin-bottom:8px;">${esc(b.title)}</div>
-                  ${b.lines.map(l => `<div style="font-size:13.5px;color:var(--text-2);margin-bottom:4px;">${mdInline(l)}</div>`).join("")}
+                  ${b.lines.map(l => `<div style="font-size:calc(13.8px * var(--fs));color:var(--text-2);margin-bottom:4px;">${mdInline(l)}</div>`).join("")}
                 </div>
               `).join("")}
             </div>
           </div>
           <div class="studio-panel">
-            <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;">考场 30 分钟实战 SOP</h3>
-            <table class="clean-tbl">
-              <thead><tr><th>阶段</th><th>时间分配</th><th>核心动作</th></tr></thead>
-              <tbody>
-                ${(DATA.guide.sop || []).map(s => `<tr><td><b>${esc(s.stage)}</b></td><td><span class="pill pill-terra">${esc(s.time)}</span></td><td>${mdInline(s.actions)}</td></tr>`).join("")}
-              </tbody>
-            </table>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+              <h3 style="font-size:16.5px;font-weight:850;">考场 30 分钟实战 SOP</h3>
+              <button class="btn btn-terra btn-sm" id="btn-sop-timer">⏱ 开启 30m 写作计时</button>
+            </div>
+            <div class="table-wrap">
+              <table class="clean-tbl">
+                <thead><tr><th>阶段</th><th>时间分配</th><th>核心动作</th></tr></thead>
+                <tbody>
+                  ${(DATA.guide.sop || []).map(s => `<tr><td><b>${esc(s.stage)}</b></td><td><span class="pill pill-terra">${esc(s.time)}</span></td><td>${mdInline(s.actions)}</td></tr>`).join("")}
+                </tbody>
+              </table>
+            </div>
           </div>
         `;
+        document.getElementById("btn-sop-timer").onclick = () => { startExamTimer(30, "写作标准实战（30 分钟）"); toast("⏱ 30 分钟写作计时已开始"); };
       }
     }
 
@@ -1411,43 +2294,70 @@
       stage.innerHTML = "";
 
       if (curTrTab === "passages") {
+        const bar = document.createElement("div");
+        bar.className = "ctrl-bar";
+        bar.innerHTML = `
+          <span style="font-size:13.5px;font-weight:750;color:var(--text-2);">📝 翻译草稿自动保存至本机，不怕平板后台刷新丢失</span>
+          <button class="btn btn-terra btn-sm" id="btn-tr-timer">⏱ 开启 15m 段落翻译倒计时</button>
+        `;
+        stage.appendChild(bar);
+        document.getElementById("btn-tr-timer").onclick = () => { startExamTimer(15, "段落翻译实战（15 分钟）"); toast("⏱ 15 分钟翻译倒计时已启动"); };
+
         (ta.passages || []).forEach((p, idx) => {
+          const draftKey = `tp_${idx}`;
+          const savedVal = (state.drafts && state.drafts[draftKey]) || "";
+          const initWords = (savedVal.trim().match(/\S+/g) || []).length;
           const box = document.createElement("div");
           box.className = "trans-card";
           box.innerHTML = `
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
               <h3 style="font-size:16.5px;font-weight:850;color:var(--indigo);">${esc(p.title)}</h3>
-              <span class="pill pill-amber">完整真题级段落演练</span>
+              <div style="display:flex;gap:6px;align-items:center;">
+                <span class="pill pill-amber">完整真题级段落演练</span>
+                <button class="act-btn" data-clear-draft="1">清空草稿</button>
+              </div>
             </div>
             <div class="trans-src">${esc(p.zh)}</div>
-            <textarea class="trans-area" placeholder="在此亲手翻译整段（建议 12–15 分钟内完成，注意拆分流水句、补主语与时态一致）..."></textarea>
+            <textarea class="trans-area" placeholder="在此亲手翻译整段（建议 12–15 分钟内完成，注意拆分流水句、补主语与时态一致）...">${esc(savedVal)}</textarea>
             <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;flex-wrap:wrap;gap:8px;">
-              <div style="display:flex;gap:8px;">
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
                 <button class="btn btn-primary btn-sm" data-open="1">查看拆解思路 &amp; 参考译文</button>
                 <button class="btn btn-outline btn-sm" data-say="${esc(p.en)}">🔊 朗读高分译文</button>
               </div>
-              <span class="wc-lbl" style="font-size:12.5px;color:var(--muted);font-weight:700;">已写 0 词</span>
+              <span class="wc-lbl" style="font-size:12.5px;color:var(--muted);font-weight:750;">已写 ${initWords} 词</span>
             </div>
             <div class="trans-ref">
-              <div style="font-size:13.5px;color:var(--terra);font-weight:700;margin-bottom:8px;">💡 拆解思路：${mdInline(p.analysis)}</div>
-              <div style="font-family:var(--serif);font-size:16.5px;line-height:1.8;color:var(--text);">${esc(p.en)}</div>
+              <div style="font-size:13.5px;color:var(--terra);font-weight:750;margin-bottom:8px;">💡 拆解思路：${mdInline(p.analysis)}</div>
+              <div style="font-family:var(--serif);font-size:calc(16.5px * var(--fs));line-height:1.82;color:var(--text);">${esc(p.en)}</div>
             </div>
           `;
           const area = box.querySelector(".trans-area");
           const wc = box.querySelector(".wc-lbl");
           area.oninput = () => {
+            state.drafts[draftKey] = area.value;
+            save();
             const words = (area.value.trim().match(/\S+/g) || []).length;
             wc.textContent = `已写 ${words} 词`;
           };
+          box.querySelector("[data-clear-draft]").onclick = () => {
+            area.value = "";
+            delete state.drafts[draftKey];
+            save();
+            wc.textContent = "已写 0 词";
+            toast("草稿已清空");
+          };
           box.querySelector("[data-open]").onclick = () => box.querySelector(".trans-ref").classList.toggle("open");
-          box.querySelector("[data-say]").onclick = () => speak(p.en, 0.92);
+          box.querySelector("[data-say]").onclick = () => speak(p.en);
           stage.appendChild(box);
         });
       } else if (curTrTab === "themes") {
         stage.innerHTML = `
           <div class="ctrl-bar">
-            <label class="toggle-lbl"><input type="checkbox" id="ta-mask" ${maskEn ? "checked" : ""} /> 遮挡英文自测（点击卡片揭晓）</label>
-            <input type="text" class="input-box" id="ta-search" placeholder="快速检索翻译热词（如 非遗 / 碳中和 / 航天）..." style="min-width:260px;" />
+            <div class="ctrl-group">
+              <button class="toggle-pill ${maskEn ? "on" : ""}" id="ta-mask">🙈 遮挡英文自测</button>
+              ${maskEn ? `<button class="act-btn" id="btn-batch-reveal">👁 全显</button><button class="act-btn" id="btn-batch-hide">🙈 重遮</button>` : ""}
+            </div>
+            <input type="text" class="input-box" id="ta-search" placeholder="检索翻译热词（如 非遗 / 碳中和 / 航天）..." style="min-width:220px;flex:1;max-width:340px;" />
           </div>
           <div id="ta-theme-box"></div>
         `;
@@ -1456,21 +2366,24 @@
           const box = document.getElementById("ta-theme-box");
           box.innerHTML = "";
           (ta.themes || []).forEach((th, ti) => {
-            const filtered = th.terms.filter(x => !q || x.zh.toLowerCase().includes(q) || x.en.toLowerCase().includes(q));
+            // Preserve canonical original index before filtering to avoid ID collision when searching
+            const filtered = th.terms
+              .map((x, origIdx) => ({ zh: x.zh, en: x.en, origIdx }))
+              .filter(x => !q || x.zh.toLowerCase().includes(q) || x.en.toLowerCase().includes(q));
             if (!filtered.length) return;
             const sec = document.createElement("div");
             sec.className = "studio-panel";
             sec.style.marginBottom = "16px";
             sec.innerHTML = `<h3 style="font-size:15.5px;font-weight:850;margin-bottom:12px;color:var(--indigo);">${esc(th.title)}</h3><div class="colloc-grid"></div>`;
             const grid = sec.querySelector(".colloc-grid");
-            filtered.forEach((tr, j) => {
-              const id = `ta_${ti}_${j}`;
+            filtered.forEach(tr => {
+              const id = `ta_${ti}_${tr.origIdx}`;
               const isF = !!state.favs[id];
               const card = document.createElement("div");
               card.className = "item-card";
               card.innerHTML = `
                 <div class="zh-meaning">${esc(tr.zh)}</div>
-                <div class="en-phrase ${maskEn ? "blur-mask" : ""}" style="font-size:15.5px;">${esc(tr.en)}</div>
+                <div class="en-phrase ${maskEn ? "blur-mask" : ""}" style="font-size:calc(15.8px * var(--fs));">${esc(tr.en)}</div>
                 <div class="card-foot">
                   <button class="act-btn" data-say="${esc(tr.en)}">🔊 朗读</button>
                   <button class="act-btn ${isF ? "on-amber" : ""}" data-fav="1">${isF ? "★ 已藏" : "☆ 收藏"}</button>
@@ -1488,18 +2401,19 @@
             box.appendChild(sec);
           });
         };
-        document.getElementById("ta-mask").onchange = (e) => { maskEn = e.target.checked; renderThemes(); };
+        document.getElementById("ta-mask").onclick = () => { maskEn = !maskEn; renderTranslation(); };
         document.getElementById("ta-search").oninput = renderThemes;
+        bindBatchReveal("#ta-theme-box", ".item-card");
         renderThemes();
       } else if (curTrTab === "techniques") {
         stage.innerHTML = `
-          <div class="studio-panel" style="margin-bottom:18px;">
+          <div class="studio-panel" style="margin-bottom:16px;">
             <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;color:var(--terra);">汉译英 5 大救命核心技法</h3>
             <div class="sent-list">
               ${(ta.techniques || []).map(tk => `
                 <div class="sent-card">
                   <div style="font-weight:850;font-size:15px;color:var(--indigo);margin-bottom:8px;">${esc(tk.title)}</div>
-                  ${tk.lines.map(l => `<div style="font-size:13.5px;color:var(--text-2);margin-bottom:5px;">${mdInline(l)}</div>`).join("")}
+                  ${tk.lines.map(l => `<div style="font-size:calc(13.8px * var(--fs));color:var(--text-2);margin-bottom:5px;">${mdInline(l)}</div>`).join("")}
                 </div>
               `).join("")}
             </div>
@@ -1513,7 +2427,7 @@
                     <span class="pill pill-emerald">${i + 1}. ${esc(p.label)}</span>
                     <button class="act-btn" data-say="${esc(p.en)}">🔊 朗读</button>
                   </div>
-                  <div class="sent-en" style="font-size:16px;margin:7px 0 0;">${esc(p.en)}</div>
+                  <div class="sent-en" style="font-size:calc(16px * var(--fs));margin:7px 0 0;">${esc(p.en)}</div>
                 </div>
               `).join("")}
             </div>
@@ -1531,25 +2445,26 @@
         <div class="hero-strip">
           <div>
             <div class="hero-title">⚡ 考前 48 小时速查一页纸</div>
-            <div class="hero-sub">24 句闭眼写零失误功能积木 · 十大主题 10 秒出分论点 · 40 个翻译救命热词 · 考前 5 分钟核对清单</div>
+            <div class="hero-sub">24 句闭眼写零失误功能积木 · 十大主题 10 秒出分论点 · 40 个翻译救命热词 · 交卷前 5 分钟核对清单</div>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <label class="icon-btn" style="cursor:pointer;"><input type="checkbox" id="sp-mask" ${maskEn ? "checked" : ""} /> 遮挡英文背诵</label>
+            <button class="toggle-pill ${maskEn ? "on" : ""}" id="sp-mask">🙈 遮挡英文背诵</button>
+            ${maskEn ? `<button class="act-btn" id="btn-batch-reveal">👁 全显</button><button class="act-btn" id="btn-batch-hide">🙈 重遮</button>` : ""}
             <button class="btn btn-primary btn-sm" id="sp-drill-24">🎯 专刷这 24 句</button>
           </div>
         </div>
 
-        <div class="studio-panel" style="margin-bottom:18px;">
+        <div class="studio-panel" style="margin-bottom:16px;">
           <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;color:var(--indigo);">一、考场 24 句万能“功能积木”</h3>
           ${(sp.golden24 || []).map(g => `
             <div style="margin-bottom:16px;">
-              <div style="font-weight:800;font-size:14px;color:var(--terra);margin-bottom:8px;">${esc(g.group)}</div>
+              <div style="font-weight:850;font-size:14px;color:var(--terra);margin-bottom:8px;">${esc(g.group)}</div>
               <div class="sent-list">
                 ${g.sentences.map(s => {
                   const id = `g24_${s.num}`;
                   const isF = !!state.favs[id];
                   return `
-                    <div class="sent-card" style="padding:11px 15px;" onclick="if(!event.target.closest('button'))this.classList.toggle('revealed')">
+                    <div class="sent-card sp-card" style="padding:12px 15px;" onclick="if(!event.target.closest('button'))this.classList.toggle('revealed')">
                       <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
                         <span style="font-size:12.5px;font-weight:800;color:var(--muted);">#${s.num} ${s.label ? "· " + esc(s.label) : ""}</span>
                         <div style="display:flex;gap:5px;">
@@ -1557,7 +2472,7 @@
                           <button class="act-btn ${isF ? "on-amber" : ""}" data-gfav="${s.num}">${isF ? "★" : "☆"}</button>
                         </div>
                       </div>
-                      <div class="sent-en ${maskEn ? "blur-mask" : ""}" style="font-size:16px;margin:5px 0 0;">${esc(s.en)}</div>
+                      <div class="sent-en ${maskEn ? "blur-mask" : ""}" style="font-size:calc(16.2px * var(--fs));margin:5px 0 0;">${esc(s.en)}</div>
                     </div>
                   `;
                 }).join("")}
@@ -1566,30 +2481,32 @@
           `).join("")}
         </div>
 
-        <div class="studio-panel" style="margin-bottom:18px;">
+        <div class="studio-panel" style="margin-bottom:16px;">
           <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;color:var(--indigo);">二、十大主题“考场 10 秒出分论点”速览表</h3>
-          <table class="clean-tbl">
-            <thead><tr><th>主题域</th><th>3 个王牌词伙</th><th>核心思辨角度</th></tr></thead>
-            <tbody>
-              ${(sp.outlines || []).map(o => `
-                <tr>
-                  <td><b>${esc(o.topic)}</b></td>
-                  <td>${o.collocs.map(c => `<span class="pill pill-indigo" style="margin:2px;">${esc(c)}</span>`).join("")}</td>
-                  <td>${esc(o.angle)}</td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
+          <div class="table-wrap">
+            <table class="clean-tbl">
+              <thead><tr><th>主题域</th><th>3 个王牌词伙</th><th>核心思辨角度</th></tr></thead>
+              <tbody>
+                ${(sp.outlines || []).map(o => `
+                  <tr>
+                    <td><b>${esc(o.topic)}</b></td>
+                    <td>${o.collocs.map(c => `<span class="pill pill-indigo" style="margin:2px;">${esc(c)}</span>`).join("")}</td>
+                    <td>${esc(o.angle)}</td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
         </div>
 
-        <div class="studio-panel" style="margin-bottom:18px;">
+        <div class="studio-panel" style="margin-bottom:16px;">
           <h3 style="font-size:16.5px;font-weight:850;margin-bottom:12px;color:var(--indigo);">三、六级翻译 40 个保命热词</h3>
           ${(sp.hot40 || []).map(cat => `
             <div style="margin-bottom:14px;">
-              <div style="font-weight:800;font-size:13.5px;color:var(--emerald);margin-bottom:6px;">${esc(cat.category)}</div>
+              <div style="font-weight:850;font-size:13.8px;color:var(--emerald);margin-bottom:6px;">${esc(cat.category)}</div>
               <div style="display:flex;flex-wrap:wrap;gap:8px;">
                 ${cat.pairs.map(p => `
-                  <div class="act-btn" style="padding:5px 10px;font-size:13px;" onclick="this.classList.toggle('revealed')">
+                  <div class="act-btn sp-card" style="padding:7px 11px;font-size:calc(13.2px * var(--fs));" onclick="this.classList.toggle('revealed')">
                     <b>${esc(p.zh)}</b>：<span class="${maskEn ? "blur-mask" : ""}" style="font-family:var(--serif);color:var(--indigo)">${esc(p.en)}</span>
                   </div>
                 `).join("")}
@@ -1601,14 +2518,15 @@
         <div class="studio-panel">
           <h3 style="font-size:16.5px;font-weight:850;margin-bottom:10px;color:var(--rose);">四、交卷前 5 分钟必查清单（可勾选练习）</h3>
           ${(sp.checklist || []).map((c, idx) => `
-            <label style="display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-radius:10px;background:var(--surface-2);margin-bottom:8px;cursor:pointer;">
-              <input type="checkbox" data-chk="${idx}" ${state.checklist[idx] ? "checked" : ""} style="margin-top:4px;" />
-              <span style="font-size:14px;"><b>${esc(c.title)}：</b>${mdInline(c.detail)}</span>
+            <label style="display:flex;align-items:flex-start;gap:10px;padding:11px 13px;border-radius:11px;background:var(--surface-2);margin-bottom:8px;cursor:pointer;">
+              <input type="checkbox" data-chk="${idx}" ${state.checklist[idx] ? "checked" : ""} style="margin-top:4px;width:18px;height:18px;flex-shrink:0;" />
+              <span style="font-size:calc(14.2px * var(--fs));"><b>${esc(c.title)}：</b>${mdInline(c.detail)}</span>
             </label>
           `).join("")}
         </div>
       `;
-      document.getElementById("sp-mask").onchange = (e) => { maskEn = e.target.checked; renderSprint48(); };
+      document.getElementById("sp-mask").onclick = () => { maskEn = !maskEn; renderSprint48(); };
+      bindBatchReveal("#sprint-stage", ".sp-card");
       document.getElementById("sp-drill-24").onclick = () => {
         document.getElementById("drill-deck").value = "golden24";
         initDrill(); switchView("drill");
@@ -1632,7 +2550,7 @@
       const favList = Object.values(state.favs);
       const stage = document.getElementById("fav-stage");
       if (!favList.length) {
-        stage.innerHTML = `<div class="studio-panel" style="text-align:center;padding:44px 20px;"><h3>你的考场本命库还是空的</h3><p style="color:var(--muted);margin-top:8px;">在「十大主题精背」「反模板 &amp; 乐高积木」或「48h 考前速查」中点击任意表达旁的 <b>☆ 收藏</b>，即可组装专属于你的考前精简背诵纸。</p></div>`;
+        stage.innerHTML = `<div class="studio-panel" style="text-align:center;padding:44px 20px;"><h3>你的考场本命库还是空的</h3><p style="color:var(--muted);margin-top:8px;">在「十大主题」「反模板积木」或「48h 速查」中点击任意表达旁的 <b>☆ 收藏</b>，即可组装专属于你的考前精简背诵纸。</p></div>`;
         return;
       }
       const grouped = {};
@@ -1651,9 +2569,9 @@
                     <button class="act-btn on-amber" data-rm="${esc(it.id)}">移除</button>
                   </div>
                 </div>
-                <div class="sent-en" style="font-size:16.5px;margin:7px 0 4px;">${esc(it.en)}</div>
-                <div class="sent-zh" style="font-size:13.5px;">${esc(it.zh)}</div>
-                ${it.extra ? `<div style="font-size:12.5px;color:var(--muted);margin-top:5px;">${mdInline(it.extra)}</div>` : ""}
+                <div class="sent-en" style="font-size:calc(16.8px * var(--fs));margin:7px 0 4px;">${esc(it.en)}</div>
+                <div class="sent-zh" style="font-size:calc(13.8px * var(--fs));">${esc(it.zh)}</div>
+                ${it.extra ? `<div style="font-size:12.8px;color:var(--muted);margin-top:5px;">${mdInline(it.extra)}</div>` : ""}
               </div>
             `).join("")}
           </div>
@@ -1668,6 +2586,13 @@
       document.getElementById("drill-deck").value = "favorites";
       initDrill(); switchView("drill");
     };
+
+    // ================= BACK TO TOP =================
+    const topBtn = document.getElementById("btn-top");
+    window.addEventListener("scroll", () => {
+      topBtn.classList.toggle("show", window.scrollY > 420);
+    }, { passive: true });
+    topBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
     // Boot
     updateKpis();
