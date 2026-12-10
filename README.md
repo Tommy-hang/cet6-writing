@@ -3,8 +3,8 @@
 > 面向临近 CET-6 考试的考生打造的高质感、反模板、交互式 **写作 + 段落翻译精背系统**，完整收录 **10 大主题语料库（211 条高分词伙 · 90 句学术论证句 · 10 篇 14 分示范范文 · 30 组现代论据）+ 15 组反模板红黑升级 + 8 大学术功能“乐高积木” + 204 组六级翻译高频热词 + 3 篇真题级段落精译实战 + 考前 48 小时一页纸**。
 
 🔗 **在线精背网页（GitHub Pages）**：<https://tommy-hang.github.io/cet6-writing/>  
-📖 **直通配套核心词库（在线网页 · 1,600 词）**：<https://tommy-hang.github.io/cet6-vocabulary/>  
-📦 **配套 1,600 核心词库仓库**：<https://github.com/Tommy-hang/cet6-vocabulary>
+🎯 **直通真题审题与高分逻辑精讲馆（在线网页）**：<https://tommy-hang.github.io/cet6-writing2/>（[仓库](https://github.com/Tommy-hang/cet6-writing2)）  
+📖 **直通配套核心词库（在线网页 · 1,600 词）**：<https://tommy-hang.github.io/cet6-vocabulary/>（[仓库](https://github.com/Tommy-hang/cet6-vocabulary)）
 
 ---
 
