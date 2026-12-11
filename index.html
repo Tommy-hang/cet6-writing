@@ -250,9 +250,15 @@
     body.focus-mode .topic-selector-wrap,
     body.focus-mode #drill-ctrl-bar,
     body.focus-mode #btn-topic-focus,
-    body.focus-mode .kbd-hints {
+    body.focus-mode .kbd-hints,
+    body.focus-mode .site-license-footer {
       display: none !important;
     }
+    .site-license-footer {
+      margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--border);
+      text-align: center; font-size: 11.5px; color: var(--muted); opacity: 0.72; line-height: 1.6;
+    }
+    .site-license-footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
     body.focus-mode .focus-dock { display: flex; }
     body.focus-mode .focus-top-line { display: block; }
     body.focus-mode #view-topics.active .focus-topic-bar { display: flex; }
@@ -986,6 +992,10 @@
       </div>
       <div id="fav-stage"></div>
     </section>
+
+    <footer class="site-license-footer">
+      © 2026 Tommy-hang · 教程语料采用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>（署名·非商用·禁演绎）· 网页代码保留所有权利 · <a href="https://github.com/Tommy-hang/cet6-writing/blob/main/LICENSE" target="_blank" rel="noopener">许可详情</a>
+    </footer>
   </main>
 
   <!-- Mobile & Tablet Portrait Bottom Navigation Dock -->

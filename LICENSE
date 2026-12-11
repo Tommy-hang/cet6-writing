@@ -1,0 +1,70 @@
+DUAL LICENSE & COPYRIGHT NOTICE
+Copyright (c) 2026 Tommy-hang (https://github.com/Tommy-hang/cet6-writing)
+
+This repository uses a dual licensing model to clearly protect both the
+educational content and the web application source code:
+
+===============================================================================
+1. EDUCATIONAL CONTENT & DATA — CC BY-NC-ND 4.0
+===============================================================================
+Scope:
+  - docs/
+  - data/
+  - README.md
+
+All original writing guides, anti-template upgrade pairs, academic phrasebank
+modules, ten-topic corpora, collocations, sample essays, translation analyses,
+48-hour sprint sheets, and structured datasets in the paths listed above are
+licensed under the:
+
+  Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+  License (CC BY-NC-ND 4.0)
+
+Full legal code:
+  https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+Human-readable summary:
+  https://creativecommons.org/licenses/by-nc-nd/4.0/
+中文协议说明:
+  https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans
+
+Under this license, you may share the original material in its unmodified form
+for non-commercial personal learning, provided that you:
+  - Attribution (BY): Give appropriate credit to the author (Tommy-hang) and
+    include a direct link to https://github.com/Tommy-hang/cet6-writing
+    and https://tommy-hang.github.io/cet6-writing/.
+  - NonCommercial (NC): You may NOT use the material for any commercial
+    purpose (including resale, paid courses, paid study groups, commercial
+    redistribution, or monetized traffic acquisition).
+  - NoDerivatives (ND): If you remix, transform, paraphrase, remove credits,
+    or repackage the material, you may NOT distribute the modified material.
+
+===============================================================================
+2. SOURCE CODE & BUILD SCRIPTS — ALL RIGHTS RESERVED
+===============================================================================
+Scope:
+  - index.html
+  - scripts/
+  - .github/
+
+Copyright (c) 2026 Tommy-hang. All Rights Reserved.
+
+Permission is granted for individual learners to freely access and use the
+hosted web application at https://tommy-hang.github.io/cet6-writing/ for
+personal, non-commercial study.
+
+Without prior written permission from the copyright holder, you may NOT copy,
+modify, merge, publish, re-host, distribute, sublicense, or sell copies of
+the source code, UI layout, or build scripts in this repository (beyond the
+standard viewing and forking rights explicitly granted by the GitHub Terms of
+Service).
+
+===============================================================================
+3. THIRD-PARTY EXAM PROMPTS DISCLAIMER
+===============================================================================
+All quoted past CET-6 writing and translation prompts remain the copyright of
+their original issuing authority (National Education Examinations Authority /
+教育部教育考试院) and are included solely for non-commercial educational
+commentary, research, and examination preparation.
+
+For licensing inquiries or written authorization requests, please contact the
+author via GitHub: https://github.com/Tommy-hang

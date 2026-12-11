@@ -71,3 +71,15 @@ cet6-writing/
 ```bash
 python scripts/build_writing_data.py
 ```
+
+---
+
+## 版权与许可协议（License & Copyright）
+
+[![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/Content%20License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans) ![Code: All Rights Reserved](https://img.shields.io/badge/Code-All%20Rights%20Reserved-red.svg)
+
+本项目采用 **双许可保护策略**（详见根目录 [LICENSE](LICENSE)）：
+
+- **教程与语料内容（`docs/`、`data/`、`README.md`）**：采用 **[CC BY-NC-ND 4.0（署名-非商业性使用-禁止演绎）](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hans)** 许可协议。欢迎个人备考者免费学习与原样分享（**必须署名 `Tommy-hang` 并附本仓库与站点链接**），**严禁任何形式的商业售卖、付费课程/付费群引流及未授权改写、洗稿或重新打包分发**。
+- **网页前端与脚本代码（`index.html`、`scripts/`、`.github/`）**：**Copyright © 2026 Tommy-hang. All Rights Reserved（保留所有权利）**。个人用户可通过官方站点免费在线使用；未经作者书面授权，禁止复制、修改、重新托管、二次分发或商用。
+- **真题原题归属声明**：本资料引用的历年 CET-6 真题原题干版权归原命题机构（教育部教育考试院）所有，仅用于非商业教学评析与备考学习。
